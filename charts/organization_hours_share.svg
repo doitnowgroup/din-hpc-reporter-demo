@@ -1,0 +1,670 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="498.24pt" height="1183.178799pt" viewBox="0 0 498.24 1183.178799" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-11T12:31:53.976338</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 1183.178799 
+L 498.24 1183.178799 
+L 498.24 0 
+L 0 0 
+L 0 1183.178799 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="tt2724"><title>life-sciences: 4,545,948.10 (34.0%)</title>
+    <path d="M 128.16 39.424519 
+C 106.819109 39.424519 85.864644 45.154907 67.493612 56.014871 
+C 49.12258 66.874835 34.000281 82.471086 23.712238 101.168406 
+C 13.424196 119.865727 8.342987 140.987003 9.00136 162.317736 
+C 9.659733 183.648469 16.033846 204.416176 27.455392 222.44343 
+L 79.035801 189.763575 
+C 73.464315 180.969792 70.354992 170.839204 70.033834 160.433968 
+C 69.712677 150.028733 72.191315 139.725671 77.209872 130.605027 
+C 82.22843 121.484383 89.605161 113.876456 98.56664 108.578912 
+C 107.528119 103.281369 117.749809 100.486058 128.16 100.486058 
+z
+" style="fill: #e6e6fa; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2725"><title>engineering: 3,483,185.91 (26.0%)</title>
+    <path d="M 27.455392 222.44343 
+C 36.185672 236.22291 47.651949 248.065032 61.142789 257.235043 
+C 74.633629 266.405053 89.864122 272.709293 105.889281 275.756611 
+C 121.91444 278.803928 138.395833 278.529968 154.310859 274.951728 
+C 170.225885 271.373489 185.238439 264.566537 198.417055 254.953216 
+L 162.431734 205.622008 
+C 156.003141 210.311432 148.679944 213.631896 140.916516 215.377379 
+C 133.153089 217.122862 125.113385 217.256501 117.296235 215.770005 
+C 109.479084 214.283508 102.049575 211.208269 95.468678 206.735093 
+C 88.88778 202.261918 83.294474 196.485273 79.035801 189.763575 
+z
+" style="fill: #fffacd; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2726"><title>earth-sciences: 3,361,739.50 (25.1%)</title>
+    <path d="M 198.417055 254.953216 
+C 211.133173 245.677271 221.887264 233.974164 230.057316 220.520797 
+C 238.227368 207.06743 243.652768 192.12828 246.019714 176.567419 
+C 248.38666 161.006557 247.64862 145.129893 243.848283 129.855723 
+C 240.047946 114.581553 233.260021 100.210149 223.877119 87.572745 
+L 174.851278 123.972997 
+C 179.428303 130.137584 182.739486 137.148025 184.593309 144.59884 
+C 186.447132 152.049655 186.807151 159.794369 185.652543 167.385033 
+C 184.497936 174.975697 181.851399 182.263087 177.866008 188.825705 
+C 173.880617 195.388324 168.634719 201.097156 162.431734 205.622008 
+z
+" style="fill: #aec6cf; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2727"><title>ai-research: 1,984,242.91 (14.8%)</title>
+    <path d="M 223.877119 87.572745 
+C 212.786745 72.635626 198.352303 60.49989 181.732424 52.139654 
+C 165.112545 43.779418 146.764137 39.424519 128.16 39.424519 
+L 128.16 100.486058 
+C 137.235189 100.486058 146.185632 102.610398 154.29289 106.688562 
+C 162.400148 110.766726 169.441339 116.686597 174.851278 123.972997 
+z
+" style="fill: #ffb6c1; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2"/>
+   <g id="text_1">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="46.690746" y="117.813601" transform="rotate(-0 46.690746 117.813601)">34.0%</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="110.788839" y="253.9924" transform="rotate(-0 110.788839 253.9924)">26.0%</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="220.090577" y="176.62483" transform="rotate(-0 220.090577 176.62483)">25.1%</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="169.946491" y="79.571173" transform="rotate(-0 169.946491 79.571173)">14.8%</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="128.16" y="19.79375" transform="rotate(-0 128.16 19.79375)">cpu · CPU-hours</text>
+   </g>
+   <g id="legend_1">
+    <g id="patch_2">
+     <path d="M 57.664687 386.81988 
+L 198.655313 386.81988 
+Q 200.655313 386.81988 200.655313 384.81988 
+L 200.655313 317.421442 
+Q 200.655313 315.421442 198.655313 315.421442 
+L 57.664687 315.421442 
+Q 55.664687 315.421442 55.664687 317.421442 
+L 55.664687 384.81988 
+Q 55.664687 386.81988 57.664687 386.81988 
+z
+" style="fill: #ffffff; opacity: 0.8; stroke: #cccccc; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_3">
+     <path d="M 59.664687 329.108942 
+L 79.664687 329.108942 
+L 79.664687 322.108942 
+L 59.664687 322.108942 
+z
+" style="fill: #e6e6fa; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="87.664687" y="329.108942" transform="rotate(-0 87.664687 329.108942)">life-sciences (34.0%)</text>
+    </g>
+    <g id="patch_4">
+     <path d="M 59.664687 346.208552 
+L 79.664687 346.208552 
+L 79.664687 339.208552 
+L 59.664687 339.208552 
+z
+" style="fill: #fffacd; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="87.664687" y="346.208552" transform="rotate(-0 87.664687 346.208552)">engineering (26.0%)</text>
+    </g>
+    <g id="patch_5">
+     <path d="M 59.664687 363.308161 
+L 79.664687 363.308161 
+L 79.664687 356.308161 
+L 59.664687 356.308161 
+z
+" style="fill: #aec6cf; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="87.664687" y="363.308161" transform="rotate(-0 87.664687 363.308161)">earth-sciences (25.1%)</text>
+    </g>
+    <g id="patch_6">
+     <path d="M 59.664687 380.40777 
+L 79.664687 380.40777 
+L 79.664687 373.40777 
+L 59.664687 373.40777 
+z
+" style="fill: #ffb6c1; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_9">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="87.664687" y="380.40777" transform="rotate(-0 87.664687 380.40777)">ai-research (14.8%)</text>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="tt2728"><title>ai-research: 414,560.41 (37.6%)</title>
+    <path d="M 370.08 39.424519 
+C 346.4117 39.424519 323.2711 46.47296 303.621659 59.667196 
+C 283.972218 72.861433 268.690128 91.613116 259.732464 113.520847 
+C 250.7748 135.428578 248.540995 159.515463 253.317117 182.696858 
+C 258.093238 205.878252 269.666314 227.12047 286.554258 243.703165 
+L 329.335736 200.134177 
+C 321.097714 192.045058 315.452311 181.683001 313.122496 170.375003 
+C 310.79268 159.067006 311.882342 147.317306 316.251934 136.630608 
+C 320.621526 125.94391 328.076204 116.796747 337.661297 110.360534 
+C 347.24639 103.924322 358.534488 100.486058 370.08 100.486058 
+z
+" style="fill: #ffb6c1; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2729"><title>life-sciences: 309,585.57 (28.1%)</title>
+    <path d="M 286.554258 243.703165 
+C 299.126004 256.047676 314.279456 265.453026 330.921017 271.240445 
+C 347.562578 277.027865 365.282048 279.054701 382.800647 277.17468 
+C 400.319245 275.294658 417.205154 269.554121 432.239749 260.367351 
+C 447.274343 251.180582 460.087035 238.774025 469.753154 224.043041 
+L 418.701051 190.543873 
+C 413.985871 197.729719 407.735777 203.781698 400.401829 208.263049 
+C 393.06788 212.7444 384.830851 215.544662 376.285193 216.461746 
+C 367.739536 217.378829 359.095891 216.390129 350.978057 213.566997 
+C 342.860223 210.743866 335.468295 206.15589 329.335736 200.134177 
+z
+" style="fill: #e6e6fa; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2730"><title>engineering: 190,319.43 (17.3%)</title>
+    <path d="M 469.753154 224.043041 
+C 481.662084 205.894055 488.390884 184.832479 489.210397 163.140622 
+C 490.02991 141.448764 484.909425 119.939525 474.403817 100.943724 
+L 420.969667 130.495426 
+C 426.094354 139.76167 428.592151 150.253982 428.192389 160.835376 
+C 427.792626 171.41677 424.510285 181.690709 418.701051 190.543873 
+z
+" style="fill: #fffacd; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2731"><title>earth-sciences: 186,766.69 (17.0%)</title>
+    <path d="M 474.403817 100.943724 
+C 464.096615 82.306674 448.981129 66.767722 430.635907 55.949641 
+C 412.290684 45.13156 391.377372 39.424519 370.08 39.424519 
+L 370.08 100.486058 
+C 380.468962 100.486058 390.670578 103.26998 399.619467 108.547093 
+C 408.568355 113.824205 415.941763 121.404182 420.969667 130.495426 
+z
+" style="fill: #aec6cf; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_3"/>
+   <g id="matplotlib.axis_4"/>
+   <g id="text_10">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="284.008922" y="127.448504" transform="rotate(-0 284.008922 127.448504)">37.6%</text>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="380.002104" y="255.098494" transform="rotate(-0 380.002104 255.098494)">28.1%</text>
+   </g>
+   <g id="text_12">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="463.00171" y="166.151929" transform="rotate(-0 463.00171 166.151929)">17.3%</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="417.313607" y="82.542964" transform="rotate(-0 417.313607 82.542964)">17.0%</text>
+   </g>
+   <g id="text_14">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="370.08" y="19.79375" transform="rotate(-0 370.08 19.79375)">fat · CPU-hours</text>
+   </g>
+   <g id="legend_2">
+    <g id="patch_7">
+     <path d="M 299.801094 386.81988 
+L 440.358906 386.81988 
+Q 442.358906 386.81988 442.358906 384.81988 
+L 442.358906 317.421442 
+Q 442.358906 315.421442 440.358906 315.421442 
+L 299.801094 315.421442 
+Q 297.801094 315.421442 297.801094 317.421442 
+L 297.801094 384.81988 
+Q 297.801094 386.81988 299.801094 386.81988 
+z
+" style="fill: #ffffff; opacity: 0.8; stroke: #cccccc; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_8">
+     <path d="M 301.801094 329.108942 
+L 321.801094 329.108942 
+L 321.801094 322.108942 
+L 301.801094 322.108942 
+z
+" style="fill: #ffb6c1; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_15">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="329.801094" y="329.108942" transform="rotate(-0 329.801094 329.108942)">ai-research (37.6%)</text>
+    </g>
+    <g id="patch_9">
+     <path d="M 301.801094 346.208552 
+L 321.801094 346.208552 
+L 321.801094 339.208552 
+L 301.801094 339.208552 
+z
+" style="fill: #e6e6fa; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_16">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="329.801094" y="346.208552" transform="rotate(-0 329.801094 346.208552)">life-sciences (28.1%)</text>
+    </g>
+    <g id="patch_10">
+     <path d="M 301.801094 363.308161 
+L 321.801094 363.308161 
+L 321.801094 356.308161 
+L 301.801094 356.308161 
+z
+" style="fill: #fffacd; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_17">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="329.801094" y="363.308161" transform="rotate(-0 329.801094 363.308161)">engineering (17.3%)</text>
+    </g>
+    <g id="patch_11">
+     <path d="M 301.801094 380.40777 
+L 321.801094 380.40777 
+L 321.801094 373.40777 
+L 301.801094 373.40777 
+z
+" style="fill: #aec6cf; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_18">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="329.801094" y="380.40777" transform="rotate(-0 329.801094 380.40777)">earth-sciences (17.0%)</text>
+    </g>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="tt2732"><title>ai-research: 8,636.68 (37.6%)</title>
+    <path d="M 128.16 434.003979 
+C 104.4917 434.003979 81.3511 441.05242 61.701659 454.246656 
+C 42.052218 467.440892 26.770128 486.192576 17.812464 508.100307 
+C 8.8548 530.008037 6.620995 554.094922 11.397117 577.276317 
+C 16.173238 600.457712 27.746314 621.69993 44.634258 638.282624 
+L 87.415736 594.713637 
+C 79.177714 586.624518 73.532311 576.26246 71.202496 564.954463 
+C 68.87268 553.646465 69.962342 541.896765 74.331934 531.210067 
+C 78.701526 520.523369 86.156204 511.376207 95.741297 504.939994 
+C 105.32639 498.503781 116.614488 495.065517 128.16 495.065517 
+z
+" style="fill: #ffb6c1; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2733"><title>life-sciences: 6,449.70 (28.1%)</title>
+    <path d="M 44.634258 638.282624 
+C 57.206004 650.627136 72.359456 660.032485 89.001017 665.819905 
+C 105.642578 671.607325 123.362048 673.63416 140.880647 671.754139 
+C 158.399245 669.874118 175.285154 664.13358 190.319749 654.946811 
+C 205.354343 645.760041 218.167035 633.353485 227.833154 618.6225 
+L 176.781051 585.123332 
+C 172.065871 592.309179 165.815777 598.361157 158.481829 602.842508 
+C 151.14788 607.323859 142.910851 610.124122 134.365193 611.041205 
+C 125.819536 611.958289 117.175891 610.969588 109.058057 608.146457 
+C 100.940223 605.323325 93.548295 600.73535 87.415736 594.713637 
+z
+" style="fill: #e6e6fa; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2734"><title>engineering: 3,964.99 (17.3%)</title>
+    <path d="M 227.833154 618.6225 
+C 239.742084 600.473515 246.470884 579.411938 247.290397 557.720081 
+C 248.10991 536.028224 242.989425 514.518985 232.483817 495.523183 
+L 179.049667 525.074885 
+C 184.174354 534.34113 186.672151 544.833442 186.272389 555.414835 
+C 185.872626 565.996229 182.590285 576.270169 176.781051 585.123332 
+z
+" style="fill: #fffacd; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2735"><title>earth-sciences: 3,890.97 (17.0%)</title>
+    <path d="M 232.483817 495.523183 
+C 222.176615 476.886133 207.061129 461.347181 188.715907 450.5291 
+C 170.370684 439.71102 149.457372 434.003979 128.16 434.003979 
+L 128.16 495.065517 
+C 138.548962 495.065517 148.750578 497.84944 157.699467 503.126552 
+C 166.648355 508.403665 174.021763 515.983641 179.049667 525.074885 
+z
+" style="fill: #aec6cf; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_5"/>
+   <g id="matplotlib.axis_6"/>
+   <g id="text_19">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="42.088922" y="522.027964" transform="rotate(-0 42.088922 522.027964)">37.6%</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="138.082104" y="649.677953" transform="rotate(-0 138.082104 649.677953)">28.1%</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="221.08171" y="560.731388" transform="rotate(-0 221.08171 560.731388)">17.3%</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="175.393607" y="477.122423" transform="rotate(-0 175.393607 477.122423)">17.0%</text>
+   </g>
+   <g id="text_23">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="128.16" y="414.373209" transform="rotate(-0 128.16 414.373209)">fat · GPU-hours</text>
+   </g>
+   <g id="legend_3">
+    <g id="patch_12">
+     <path d="M 57.881094 781.399339 
+L 198.438906 781.399339 
+Q 200.438906 781.399339 200.438906 779.399339 
+L 200.438906 712.000902 
+Q 200.438906 710.000902 198.438906 710.000902 
+L 57.881094 710.000902 
+Q 55.881094 710.000902 55.881094 712.000902 
+L 55.881094 779.399339 
+Q 55.881094 781.399339 57.881094 781.399339 
+z
+" style="fill: #ffffff; opacity: 0.8; stroke: #cccccc; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_13">
+     <path d="M 59.881094 723.688402 
+L 79.881094 723.688402 
+L 79.881094 716.688402 
+L 59.881094 716.688402 
+z
+" style="fill: #ffb6c1; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_24">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="87.881094" y="723.688402" transform="rotate(-0 87.881094 723.688402)">ai-research (37.6%)</text>
+    </g>
+    <g id="patch_14">
+     <path d="M 59.881094 740.788011 
+L 79.881094 740.788011 
+L 79.881094 733.788011 
+L 59.881094 733.788011 
+z
+" style="fill: #e6e6fa; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_25">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="87.881094" y="740.788011" transform="rotate(-0 87.881094 740.788011)">life-sciences (28.1%)</text>
+    </g>
+    <g id="patch_15">
+     <path d="M 59.881094 757.887621 
+L 79.881094 757.887621 
+L 79.881094 750.887621 
+L 59.881094 750.887621 
+z
+" style="fill: #fffacd; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_26">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="87.881094" y="757.887621" transform="rotate(-0 87.881094 757.887621)">engineering (17.3%)</text>
+    </g>
+    <g id="patch_16">
+     <path d="M 59.881094 774.98723 
+L 79.881094 774.98723 
+L 79.881094 767.98723 
+L 59.881094 767.98723 
+z
+" style="fill: #aec6cf; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_27">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="87.881094" y="774.98723" transform="rotate(-0 87.881094 774.98723)">earth-sciences (17.0%)</text>
+    </g>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="tt2736"><title>ai-research: 863,724.56 (66.3%)</title>
+    <path d="M 370.08 434.003979 
+C 349.286154 434.003979 328.849689 439.444351 310.80801 449.78272 
+C 292.766331 460.121089 277.7396 475.002086 267.225898 492.942157 
+C 256.712196 510.882227 251.072921 531.264703 250.870277 552.057562 
+C 250.667632 572.850421 255.908585 593.338933 266.07064 611.480507 
+C 276.232694 629.622081 290.966543 644.79312 308.803301 655.481155 
+C 326.64006 666.169191 346.96661 672.006834 367.756507 672.412103 
+C 388.546404 672.817373 409.085019 667.776338 427.324764 657.791563 
+C 445.564509 647.806787 460.878416 633.221486 471.73977 615.489734 
+L 419.670132 583.595154 
+C 414.37191 592.244789 406.901712 599.35957 398.004275 604.230192 
+C 389.106838 609.100814 379.088002 611.559856 368.946589 611.362163 
+C 358.805176 611.164471 348.889785 608.31684 340.188928 603.103164 
+C 331.48807 597.889489 324.300827 590.488981 319.343727 581.639433 
+C 314.386627 572.789885 311.830065 562.795489 311.928915 552.652631 
+C 312.027766 542.509773 314.778632 532.567102 319.907267 523.815848 
+C 325.035902 515.064594 332.366015 507.805571 341.166834 502.762464 
+C 349.967653 497.719357 359.93666 495.065517 370.08 495.065517 
+z
+" style="fill: #ffb6c1; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2737"><title>life-sciences: 292,340.30 (22.4%)</title>
+    <path d="M 471.73977 615.489734 
+C 486.511976 591.373304 492.2312 562.769887 487.868127 534.827377 
+C 483.505053 506.884868 469.338135 481.386565 447.91706 462.921523 
+L 408.049297 509.171636 
+C 418.498602 518.178974 425.409294 530.61717 427.537623 544.247663 
+C 429.665951 557.878155 426.876086 571.831042 419.670132 583.595154 
+z
+" style="fill: #e6e6fa; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2738"><title>earth-sciences: 85,009.66 (6.5%)</title>
+    <path d="M 447.91706 462.921523 
+C 441.745655 457.601749 435.045106 452.92864 427.920562 448.975527 
+C 420.796018 445.022415 413.284942 441.810086 405.505204 439.38895 
+L 387.360587 497.692333 
+C 391.155582 498.873374 394.819521 500.440364 398.294908 502.368712 
+C 401.770295 504.297059 405.038856 506.576625 408.049297 509.171636 
+z
+" style="fill: #aec6cf; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2739"><title>Others: 62,600.61 (4.8%)</title>
+    <path d="M 405.505204 439.38895 
+C 399.778538 437.606753 393.925537 436.259245 387.996075 435.35791 
+C 382.066612 434.456575 376.077577 434.003979 370.08 434.003979 
+L 370.08 495.065517 
+C 373.005647 495.065517 375.927128 495.286296 378.819549 495.725971 
+C 381.711969 496.165647 384.567092 496.822968 387.360587 497.692333 
+z
+" style="fill: #ffffff; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_7"/>
+   <g id="matplotlib.axis_8"/>
+   <g id="text_28">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="288.952699" y="602.66452" transform="rotate(-0 288.952699 602.66452)">66.3%</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="461.954739" y="542.875079" transform="rotate(-0 461.954739 542.875079)">22.4%</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="415.195638" y="475.910636" transform="rotate(-0 415.195638 475.910636)">6.5%</text>
+   </g>
+   <g id="text_31">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="370.08" y="414.373209" transform="rotate(-0 370.08 414.373209)">gpu · CPU-hours</text>
+   </g>
+   <g id="legend_4">
+    <g id="patch_17">
+     <path d="M 301.240156 781.399339 
+L 438.919844 781.399339 
+Q 440.919844 781.399339 440.919844 779.399339 
+L 440.919844 712.000902 
+Q 440.919844 710.000902 438.919844 710.000902 
+L 301.240156 710.000902 
+Q 299.240156 710.000902 299.240156 712.000902 
+L 299.240156 779.399339 
+Q 299.240156 781.399339 301.240156 781.399339 
+z
+" style="fill: #ffffff; opacity: 0.8; stroke: #cccccc; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_18">
+     <path d="M 303.240156 723.688402 
+L 323.240156 723.688402 
+L 323.240156 716.688402 
+L 303.240156 716.688402 
+z
+" style="fill: #ffb6c1; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_32">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="331.240156" y="723.688402" transform="rotate(-0 331.240156 723.688402)">ai-research (66.3%)</text>
+    </g>
+    <g id="patch_19">
+     <path d="M 303.240156 740.788011 
+L 323.240156 740.788011 
+L 323.240156 733.788011 
+L 303.240156 733.788011 
+z
+" style="fill: #e6e6fa; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_33">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="331.240156" y="740.788011" transform="rotate(-0 331.240156 740.788011)">life-sciences (22.4%)</text>
+    </g>
+    <g id="patch_20">
+     <path d="M 303.240156 757.887621 
+L 323.240156 757.887621 
+L 323.240156 750.887621 
+L 303.240156 750.887621 
+z
+" style="fill: #aec6cf; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_34">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="331.240156" y="757.887621" transform="rotate(-0 331.240156 757.887621)">earth-sciences (6.5%)</text>
+    </g>
+    <g id="patch_21">
+     <path d="M 303.240156 774.98723 
+L 323.240156 774.98723 
+L 323.240156 767.98723 
+L 303.240156 767.98723 
+z
+" style="fill: #ffffff; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_35">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="331.240156" y="774.98723" transform="rotate(-0 331.240156 774.98723)">Others (4.8%)</text>
+    </g>
+   </g>
+  </g>
+  <g id="axes_5">
+   <g id="tt2740"><title>ai-research: 107,965.57 (66.3%)</title>
+    <path d="M 128.16 828.583438 
+C 107.366154 828.583438 86.929689 834.02381 68.88801 844.36218 
+C 50.846331 854.700549 35.8196 869.581546 25.305898 887.521616 
+C 14.792196 905.461687 9.152921 925.844162 8.950277 946.637021 
+C 8.747632 967.42988 13.988585 987.918393 24.15064 1006.059966 
+C 34.312694 1024.20154 49.046543 1039.372579 66.883301 1050.060615 
+C 84.72006 1060.74865 105.04661 1066.586293 125.836507 1066.991563 
+C 146.626404 1067.396832 167.165019 1062.355798 185.404764 1052.371022 
+C 203.644509 1042.386247 218.958416 1027.800946 229.81977 1010.069194 
+L 177.750132 978.174613 
+C 172.45191 986.824249 164.981712 993.93903 156.084275 998.809652 
+C 147.186838 1003.680274 137.168002 1006.139315 127.026589 1005.941623 
+C 116.885176 1005.74393 106.969785 1002.8963 98.268928 997.682624 
+C 89.56807 992.468948 82.380827 985.068441 77.423727 976.218893 
+C 72.466627 967.369345 69.910065 957.374948 70.008915 947.23209 
+C 70.107766 937.089232 72.858632 927.146561 77.987267 918.395307 
+C 83.115902 909.644053 90.446015 902.385031 99.246834 897.341924 
+C 108.047653 892.298817 118.01666 889.644977 128.16 889.644977 
+z
+" style="fill: #ffb6c1; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2741"><title>life-sciences: 36,542.54 (22.4%)</title>
+    <path d="M 229.81977 1010.069194 
+C 244.591976 985.952764 250.3112 957.349346 245.948127 929.406837 
+C 241.585053 901.464327 227.418135 875.966025 205.99706 857.500982 
+L 166.129297 903.751096 
+C 176.578602 912.758433 183.489294 925.19663 185.617623 938.827122 
+C 187.745951 952.457615 184.956086 966.410501 177.750132 978.174613 
+z
+" style="fill: #e6e6fa; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2742"><title>earth-sciences: 10,626.21 (6.5%)</title>
+    <path d="M 205.99706 857.500982 
+C 199.825655 852.181209 193.125106 847.508099 186.000562 843.554987 
+C 178.876018 839.601874 171.364942 836.389545 163.585204 833.96841 
+L 145.440587 892.271792 
+C 149.235582 893.452834 152.899521 895.019823 156.374908 896.948171 
+C 159.850295 898.876519 163.118856 901.156084 166.129297 903.751096 
+z
+" style="fill: #aec6cf; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2743"><title>Others: 7,825.08 (4.8%)</title>
+    <path d="M 163.585204 833.96841 
+C 157.858538 832.186212 152.005537 830.838705 146.076075 829.937369 
+C 140.146612 829.036034 134.157577 828.583438 128.16 828.583438 
+L 128.16 889.644977 
+C 131.085647 889.644977 134.007128 889.865755 136.899549 890.305431 
+C 139.791969 890.745107 142.647092 891.402427 145.440587 892.271792 
+z
+" style="fill: #ffffff; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_9"/>
+   <g id="matplotlib.axis_10"/>
+   <g id="text_36">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="47.032699" y="997.24398" transform="rotate(-0 47.032699 997.24398)">66.3%</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="220.034739" y="937.454539" transform="rotate(-0 220.034739 937.454539)">22.4%</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="173.275638" y="870.490095" transform="rotate(-0 173.275638 870.490095)">6.5%</text>
+   </g>
+   <g id="text_39">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="128.16" y="808.952669" transform="rotate(-0 128.16 808.952669)">gpu · GPU-hours</text>
+   </g>
+   <g id="legend_5">
+    <g id="patch_22">
+     <path d="M 59.320156 1175.978799 
+L 196.999844 1175.978799 
+Q 198.999844 1175.978799 198.999844 1173.978799 
+L 198.999844 1106.580361 
+Q 198.999844 1104.580361 196.999844 1104.580361 
+L 59.320156 1104.580361 
+Q 57.320156 1104.580361 57.320156 1106.580361 
+L 57.320156 1173.978799 
+Q 57.320156 1175.978799 59.320156 1175.978799 
+z
+" style="fill: #ffffff; opacity: 0.8; stroke: #cccccc; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_23">
+     <path d="M 61.320156 1118.267861 
+L 81.320156 1118.267861 
+L 81.320156 1111.267861 
+L 61.320156 1111.267861 
+z
+" style="fill: #ffb6c1; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_40">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="89.320156" y="1118.267861" transform="rotate(-0 89.320156 1118.267861)">ai-research (66.3%)</text>
+    </g>
+    <g id="patch_24">
+     <path d="M 61.320156 1135.367471 
+L 81.320156 1135.367471 
+L 81.320156 1128.367471 
+L 61.320156 1128.367471 
+z
+" style="fill: #e6e6fa; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_41">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="89.320156" y="1135.367471" transform="rotate(-0 89.320156 1135.367471)">life-sciences (22.4%)</text>
+    </g>
+    <g id="patch_25">
+     <path d="M 61.320156 1152.46708 
+L 81.320156 1152.46708 
+L 81.320156 1145.46708 
+L 61.320156 1145.46708 
+z
+" style="fill: #aec6cf; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_42">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="89.320156" y="1152.46708" transform="rotate(-0 89.320156 1152.46708)">earth-sciences (6.5%)</text>
+    </g>
+    <g id="patch_26">
+     <path d="M 61.320156 1169.566689 
+L 81.320156 1169.566689 
+L 81.320156 1162.566689 
+L 61.320156 1162.566689 
+z
+" style="fill: #ffffff; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_43">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="89.320156" y="1169.566689" transform="rotate(-0 89.320156 1169.566689)">Others (4.8%)</text>
+    </g>
+   </g>
+  </g>
+  <g id="axes_6"/>
+ </g>
+</svg>

@@ -1,0 +1,1409 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="854.025937pt" height="348.48pt" viewBox="0 0 854.025937 348.48" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-11T12:31:33.399571</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 348.48 
+L 854.025937 348.48 
+L 854.025937 0 
+L 0 0 
+L 0 348.48 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 53.705469 294.450898 
+L 846.825937 294.450898 
+L 846.825937 110.7 
+L 53.705469 110.7 
+L 53.705469 294.450898 
+z
+" style="fill: none"/>
+   </g>
+   <g id="tt1400"><title>2026-06 — datasets: 288.81</title>
+    <path d="M 89.756399 294.450898 
+L 95.151776 294.450898 
+L 95.151776 240.836002 
+L 89.756399 240.836002 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt1401"><title>2026-07 — datasets: 298.91</title>
+    <path d="M 212.378611 294.450898 
+L 217.773989 294.450898 
+L 217.773989 238.961031 
+L 212.378611 238.961031 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt1402"><title>2026-08 — datasets: 309.02</title>
+    <path d="M 335.000824 294.450898 
+L 340.396201 294.450898 
+L 340.396201 237.084203 
+L 335.000824 237.084203 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt1403"><title>2026-09 — datasets: 319.13</title>
+    <path d="M 457.623036 294.450898 
+L 463.018413 294.450898 
+L 463.018413 235.207375 
+L 457.623036 235.207375 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt1404"><title>2026-10 — datasets: 329.24</title>
+    <path d="M 580.245248 294.450898 
+L 585.640625 294.450898 
+L 585.640625 233.330547 
+L 580.245248 233.330547 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt1405"><title>2026-11 — datasets: 339.35</title>
+    <path d="M 702.86746 294.450898 
+L 708.262838 294.450898 
+L 708.262838 231.45372 
+L 702.86746 231.45372 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt1406"><title>2026-06 — home: 88.15</title>
+    <path d="M 95.151776 294.450898 
+L 100.547154 294.450898 
+L 100.547154 278.086669 
+L 95.151776 278.086669 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #f4c28f"/>
+   </g>
+   <g id="tt1407"><title>2026-07 — home: 91.24</title>
+    <path d="M 217.773989 294.450898 
+L 223.169366 294.450898 
+L 223.169366 277.513039 
+L 217.773989 277.513039 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #f4c28f"/>
+   </g>
+   <g id="tt1408"><title>2026-08 — home: 94.32</title>
+    <path d="M 340.396201 294.450898 
+L 345.791578 294.450898 
+L 345.791578 276.941266 
+L 340.396201 276.941266 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #f4c28f"/>
+   </g>
+   <g id="tt1409"><title>2026-09 — home: 97.41</title>
+    <path d="M 463.018413 294.450898 
+L 468.413791 294.450898 
+L 468.413791 276.367636 
+L 463.018413 276.367636 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #f4c28f"/>
+   </g>
+   <g id="tt1410"><title>2026-10 — home: 100.49</title>
+    <path d="M 585.640625 294.450898 
+L 591.036003 294.450898 
+L 591.036003 275.795862 
+L 585.640625 275.795862 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #f4c28f"/>
+   </g>
+   <g id="tt1411"><title>2026-11 — home: 103.58</title>
+    <path d="M 708.262838 294.450898 
+L 713.658215 294.450898 
+L 713.658215 275.222233 
+L 708.262838 275.222233 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #f4c28f"/>
+   </g>
+   <g id="tt1412"><title>2026-06 — proj-agriculture: 69.69</title>
+    <path d="M 100.547154 294.450898 
+L 105.942531 294.450898 
+L 105.942531 281.513597 
+L 100.547154 281.513597 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #c9a7eb"/>
+   </g>
+   <g id="tt1413"><title>2026-07 — proj-agriculture: 72.13</title>
+    <path d="M 223.169366 294.450898 
+L 228.564743 294.450898 
+L 228.564743 281.060633 
+L 223.169366 281.060633 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #c9a7eb"/>
+   </g>
+   <g id="tt1414"><title>2026-08 — proj-agriculture: 74.57</title>
+    <path d="M 345.791578 294.450898 
+L 351.186956 294.450898 
+L 351.186956 280.60767 
+L 345.791578 280.60767 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #c9a7eb"/>
+   </g>
+   <g id="tt1415"><title>2026-09 — proj-agriculture: 77.01</title>
+    <path d="M 468.413791 294.450898 
+L 473.809168 294.450898 
+L 473.809168 280.154707 
+L 468.413791 280.154707 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #c9a7eb"/>
+   </g>
+   <g id="tt1416"><title>2026-10 — proj-agriculture: 79.45</title>
+    <path d="M 591.036003 294.450898 
+L 596.43138 294.450898 
+L 596.43138 279.701743 
+L 591.036003 279.701743 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #c9a7eb"/>
+   </g>
+   <g id="tt1417"><title>2026-11 — proj-agriculture: 81.88</title>
+    <path d="M 713.658215 294.450898 
+L 719.053592 294.450898 
+L 719.053592 279.250636 
+L 713.658215 279.250636 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #c9a7eb"/>
+   </g>
+   <g id="tt1418"><title>2026-06 — proj-air-quality: 71.30</title>
+    <path d="M 105.942531 294.450898 
+L 111.337909 294.450898 
+L 111.337909 281.214715 
+L 105.942531 281.214715 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #b8e096"/>
+   </g>
+   <g id="tt1419"><title>2026-07 — proj-air-quality: 73.79</title>
+    <path d="M 228.564743 294.450898 
+L 233.960121 294.450898 
+L 233.960121 280.75247 
+L 228.564743 280.75247 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #b8e096"/>
+   </g>
+   <g id="tt1420"><title>2026-08 — proj-air-quality: 76.29</title>
+    <path d="M 351.186956 294.450898 
+L 356.582333 294.450898 
+L 356.582333 280.288368 
+L 351.186956 280.288368 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #b8e096"/>
+   </g>
+   <g id="tt1421"><title>2026-09 — proj-air-quality: 78.79</title>
+    <path d="M 473.809168 294.450898 
+L 479.204545 294.450898 
+L 479.204545 279.824266 
+L 473.809168 279.824266 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #b8e096"/>
+   </g>
+   <g id="tt1422"><title>2026-10 — proj-air-quality: 81.28</title>
+    <path d="M 596.43138 294.450898 
+L 601.826757 294.450898 
+L 601.826757 279.362021 
+L 596.43138 279.362021 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #b8e096"/>
+   </g>
+   <g id="tt1423"><title>2026-11 — proj-air-quality: 83.78</title>
+    <path d="M 719.053592 294.450898 
+L 724.44897 294.450898 
+L 724.44897 278.897919 
+L 719.053592 278.897919 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #b8e096"/>
+   </g>
+   <g id="tt1424"><title>2026-06 — proj-batteries: 67.07</title>
+    <path d="M 111.337909 294.450898 
+L 116.733286 294.450898 
+L 116.733286 281.999975 
+L 111.337909 281.999975 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #a8e6cf"/>
+   </g>
+   <g id="tt1425"><title>2026-07 — proj-batteries: 69.42</title>
+    <path d="M 233.960121 294.450898 
+L 239.355498 294.450898 
+L 239.355498 281.56372 
+L 233.960121 281.56372 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #a8e6cf"/>
+   </g>
+   <g id="tt1426"><title>2026-08 — proj-batteries: 71.77</title>
+    <path d="M 356.582333 294.450898 
+L 361.97771 294.450898 
+L 361.97771 281.127464 
+L 356.582333 281.127464 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #a8e6cf"/>
+   </g>
+   <g id="tt1427"><title>2026-09 — proj-batteries: 74.12</title>
+    <path d="M 479.204545 294.450898 
+L 484.599923 294.450898 
+L 484.599923 280.691208 
+L 479.204545 280.691208 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #a8e6cf"/>
+   </g>
+   <g id="tt1428"><title>2026-10 — proj-batteries: 76.46</title>
+    <path d="M 601.826757 294.450898 
+L 607.222135 294.450898 
+L 607.222135 280.256809 
+L 601.826757 280.256809 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #a8e6cf"/>
+   </g>
+   <g id="tt1429"><title>2026-11 — proj-batteries: 78.81</title>
+    <path d="M 724.44897 294.450898 
+L 729.844347 294.450898 
+L 729.844347 279.820553 
+L 724.44897 279.820553 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #a8e6cf"/>
+   </g>
+   <g id="tt1430"><title>2026-06 — proj-catalysis: 54.70</title>
+    <path d="M 116.733286 294.450898 
+L 122.128663 294.450898 
+L 122.128663 284.296351 
+L 116.733286 284.296351 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #f7b7a3"/>
+   </g>
+   <g id="tt1431"><title>2026-07 — proj-catalysis: 56.61</title>
+    <path d="M 239.355498 294.450898 
+L 244.750875 294.450898 
+L 244.750875 283.941777 
+L 239.355498 283.941777 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #f7b7a3"/>
+   </g>
+   <g id="tt1432"><title>2026-08 — proj-catalysis: 58.53</title>
+    <path d="M 361.97771 294.450898 
+L 367.373088 294.450898 
+L 367.373088 283.585347 
+L 361.97771 283.585347 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #f7b7a3"/>
+   </g>
+   <g id="tt1433"><title>2026-09 — proj-catalysis: 60.44</title>
+    <path d="M 484.599923 294.450898 
+L 489.9953 294.450898 
+L 489.9953 283.230773 
+L 484.599923 283.230773 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #f7b7a3"/>
+   </g>
+   <g id="tt1434"><title>2026-10 — proj-catalysis: 62.36</title>
+    <path d="M 607.222135 294.450898 
+L 612.617512 294.450898 
+L 612.617512 282.874343 
+L 607.222135 282.874343 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #f7b7a3"/>
+   </g>
+   <g id="tt1435"><title>2026-11 — proj-catalysis: 64.27</title>
+    <path d="M 729.844347 294.450898 
+L 735.239724 294.450898 
+L 735.239724 282.519769 
+L 729.844347 282.519769 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #f7b7a3"/>
+   </g>
+   <g id="tt1436"><title>2026-06 — proj-cell-models: 45.11</title>
+    <path d="M 122.128663 294.450898 
+L 127.524041 294.450898 
+L 127.524041 286.076646 
+L 122.128663 286.076646 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #d5c6e0"/>
+   </g>
+   <g id="tt1437"><title>2026-07 — proj-cell-models: 46.69</title>
+    <path d="M 244.750875 294.450898 
+L 250.146253 294.450898 
+L 250.146253 285.783333 
+L 244.750875 285.783333 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #d5c6e0"/>
+   </g>
+   <g id="tt1438"><title>2026-08 — proj-cell-models: 48.27</title>
+    <path d="M 367.373088 294.450898 
+L 372.768465 294.450898 
+L 372.768465 285.490021 
+L 367.373088 285.490021 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #d5c6e0"/>
+   </g>
+   <g id="tt1439"><title>2026-09 — proj-cell-models: 49.84</title>
+    <path d="M 489.9953 294.450898 
+L 495.390677 294.450898 
+L 495.390677 285.198565 
+L 489.9953 285.198565 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #d5c6e0"/>
+   </g>
+   <g id="tt1440"><title>2026-10 — proj-cell-models: 51.42</title>
+    <path d="M 612.617512 294.450898 
+L 618.012889 294.450898 
+L 618.012889 284.905253 
+L 612.617512 284.905253 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #d5c6e0"/>
+   </g>
+   <g id="tt1441"><title>2026-11 — proj-cell-models: 53</title>
+    <path d="M 735.239724 294.450898 
+L 740.635102 294.450898 
+L 740.635102 284.61194 
+L 735.239724 284.61194 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #d5c6e0"/>
+   </g>
+   <g id="tt1442"><title>2026-06 — proj-coastal: 39.01</title>
+    <path d="M 127.524041 294.450898 
+L 132.919418 294.450898 
+L 132.919418 287.209054 
+L 127.524041 287.209054 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #b8e0d2"/>
+   </g>
+   <g id="tt1443"><title>2026-07 — proj-coastal: 40.37</title>
+    <path d="M 250.146253 294.450898 
+L 255.54163 294.450898 
+L 255.54163 286.956583 
+L 250.146253 286.956583 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #b8e0d2"/>
+   </g>
+   <g id="tt1444"><title>2026-08 — proj-coastal: 41.74</title>
+    <path d="M 372.768465 294.450898 
+L 378.163842 294.450898 
+L 378.163842 286.702255 
+L 372.768465 286.702255 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #b8e0d2"/>
+   </g>
+   <g id="tt1445"><title>2026-09 — proj-coastal: 43.10</title>
+    <path d="M 495.390677 294.450898 
+L 500.786055 294.450898 
+L 500.786055 286.449783 
+L 495.390677 286.449783 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #b8e0d2"/>
+   </g>
+   <g id="tt1446"><title>2026-10 — proj-coastal: 44.47</title>
+    <path d="M 618.012889 294.450898 
+L 623.408267 294.450898 
+L 623.408267 286.195456 
+L 618.012889 286.195456 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #b8e0d2"/>
+   </g>
+   <g id="tt1447"><title>2026-11 — proj-coastal: 45.83</title>
+    <path d="M 740.635102 294.450898 
+L 746.030479 294.450898 
+L 746.030479 285.942984 
+L 740.635102 285.942984 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #b8e0d2"/>
+   </g>
+   <g id="tt1448"><title>2026-06 — proj-displays: 56.96</title>
+    <path d="M 132.919418 294.450898 
+L 138.314795 294.450898 
+L 138.314795 283.876803 
+L 132.919418 283.876803 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #f6c6ea"/>
+   </g>
+   <g id="tt1449"><title>2026-07 — proj-displays: 58.95</title>
+    <path d="M 255.54163 294.450898 
+L 260.937007 294.450898 
+L 260.937007 283.507378 
+L 255.54163 283.507378 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #f6c6ea"/>
+   </g>
+   <g id="tt1450"><title>2026-08 — proj-displays: 60.95</title>
+    <path d="M 378.163842 294.450898 
+L 383.55922 294.450898 
+L 383.55922 283.136096 
+L 378.163842 283.136096 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #f6c6ea"/>
+   </g>
+   <g id="tt1451"><title>2026-09 — proj-displays: 62.94</title>
+    <path d="M 500.786055 294.450898 
+L 506.181432 294.450898 
+L 506.181432 282.766671 
+L 500.786055 282.766671 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #f6c6ea"/>
+   </g>
+   <g id="tt1452"><title>2026-10 — proj-displays: 64.94</title>
+    <path d="M 623.408267 294.450898 
+L 628.803644 294.450898 
+L 628.803644 282.39539 
+L 623.408267 282.39539 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #f6c6ea"/>
+   </g>
+   <g id="tt1453"><title>2026-11 — proj-displays: 66.93</title>
+    <path d="M 746.030479 294.450898 
+L 751.425856 294.450898 
+L 751.425856 282.025965 
+L 746.030479 282.025965 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #f6c6ea"/>
+   </g>
+   <g id="tt1454"><title>2026-06 — proj-edge-ai: 73</title>
+    <path d="M 138.314795 294.450898 
+L 143.710173 294.450898 
+L 143.710173 280.899126 
+L 138.314795 280.899126 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #c7e8f3"/>
+   </g>
+   <g id="tt1455"><title>2026-07 — proj-edge-ai: 75.56</title>
+    <path d="M 260.937007 294.450898 
+L 266.332385 294.450898 
+L 266.332385 280.423886 
+L 260.937007 280.423886 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #c7e8f3"/>
+   </g>
+   <g id="tt1456"><title>2026-08 — proj-edge-ai: 78.11</title>
+    <path d="M 383.55922 294.450898 
+L 388.954597 294.450898 
+L 388.954597 279.950502 
+L 383.55922 279.950502 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #c7e8f3"/>
+   </g>
+   <g id="tt1457"><title>2026-09 — proj-edge-ai: 80.67</title>
+    <path d="M 506.181432 294.450898 
+L 511.576809 294.450898 
+L 511.576809 279.475261 
+L 506.181432 279.475261 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #c7e8f3"/>
+   </g>
+   <g id="tt1458"><title>2026-10 — proj-edge-ai: 83.22</title>
+    <path d="M 628.803644 294.450898 
+L 634.199021 294.450898 
+L 634.199021 279.001878 
+L 628.803644 279.001878 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #c7e8f3"/>
+   </g>
+   <g id="tt1459"><title>2026-11 — proj-edge-ai: 85.78</title>
+    <path d="M 751.425856 294.450898 
+L 756.821234 294.450898 
+L 756.821234 278.526637 
+L 751.425856 278.526637 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #c7e8f3"/>
+   </g>
+   <g id="tt1460"><title>2026-06 — proj-electronics: 53.92</title>
+    <path d="M 143.710173 294.450898 
+L 149.10555 294.450898 
+L 149.10555 284.441151 
+L 143.710173 284.441151 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt1461"><title>2026-07 — proj-electronics: 55.80</title>
+    <path d="M 266.332385 294.450898 
+L 271.727762 294.450898 
+L 271.727762 284.092146 
+L 266.332385 284.092146 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt1462"><title>2026-08 — proj-electronics: 57.69</title>
+    <path d="M 388.954597 294.450898 
+L 394.349974 294.450898 
+L 394.349974 283.741285 
+L 388.954597 283.741285 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt1463"><title>2026-09 — proj-electronics: 59.58</title>
+    <path d="M 511.576809 294.450898 
+L 516.972187 294.450898 
+L 516.972187 283.390424 
+L 511.576809 283.390424 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt1464"><title>2026-10 — proj-electronics: 61.46</title>
+    <path d="M 634.199021 294.450898 
+L 639.594399 294.450898 
+L 639.594399 283.04142 
+L 634.199021 283.04142 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt1465"><title>2026-11 — proj-electronics: 63.35</title>
+    <path d="M 756.821234 294.450898 
+L 762.216611 294.450898 
+L 762.216611 282.690559 
+L 756.821234 282.690559 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt1466"><title>2026-06 — proj-epigenetics: 46.40</title>
+    <path d="M 149.10555 294.450898 
+L 154.500927 294.450898 
+L 154.500927 285.837169 
+L 149.10555 285.837169 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #f4c28f"/>
+   </g>
+   <g id="tt1467"><title>2026-07 — proj-epigenetics: 48.02</title>
+    <path d="M 271.727762 294.450898 
+L 277.123139 294.450898 
+L 277.123139 285.536431 
+L 271.727762 285.536431 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #f4c28f"/>
+   </g>
+   <g id="tt1468"><title>2026-08 — proj-epigenetics: 49.64</title>
+    <path d="M 394.349974 294.450898 
+L 399.745352 294.450898 
+L 399.745352 285.235693 
+L 394.349974 285.235693 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #f4c28f"/>
+   </g>
+   <g id="tt1469"><title>2026-09 — proj-epigenetics: 51.27</title>
+    <path d="M 516.972187 294.450898 
+L 522.367564 294.450898 
+L 522.367564 284.933099 
+L 516.972187 284.933099 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #f4c28f"/>
+   </g>
+   <g id="tt1470"><title>2026-10 — proj-epigenetics: 52.89</title>
+    <path d="M 639.594399 294.450898 
+L 644.989776 294.450898 
+L 644.989776 284.632361 
+L 639.594399 284.632361 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #f4c28f"/>
+   </g>
+   <g id="tt1471"><title>2026-11 — proj-epigenetics: 54.52</title>
+    <path d="M 762.216611 294.450898 
+L 767.611988 294.450898 
+L 767.611988 284.329766 
+L 762.216611 284.329766 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #f4c28f"/>
+   </g>
+   <g id="tt1472"><title>2026-06 — proj-genomics: 43</title>
+    <path d="M 154.500927 294.450898 
+L 159.896305 294.450898 
+L 159.896305 286.468347 
+L 154.500927 286.468347 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #c9a7eb"/>
+   </g>
+   <g id="tt1473"><title>2026-07 — proj-genomics: 44.50</title>
+    <path d="M 277.123139 294.450898 
+L 282.518517 294.450898 
+L 282.518517 286.189886 
+L 277.123139 286.189886 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #c9a7eb"/>
+   </g>
+   <g id="tt1474"><title>2026-08 — proj-genomics: 46.01</title>
+    <path d="M 399.745352 294.450898 
+L 405.140729 294.450898 
+L 405.140729 285.909569 
+L 399.745352 285.909569 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #c9a7eb"/>
+   </g>
+   <g id="tt1475"><title>2026-09 — proj-genomics: 47.51</title>
+    <path d="M 522.367564 294.450898 
+L 527.762941 294.450898 
+L 527.762941 285.631108 
+L 522.367564 285.631108 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #c9a7eb"/>
+   </g>
+   <g id="tt1476"><title>2026-10 — proj-genomics: 48.50</title>
+    <path d="M 644.989776 294.450898 
+L 650.385153 294.450898 
+L 650.385153 285.447323 
+L 644.989776 285.447323 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #c9a7eb"/>
+   </g>
+   <g id="tt1477"><title>2026-11 — proj-genomics: 48.50</title>
+    <path d="M 767.611988 294.450898 
+L 773.007366 294.450898 
+L 773.007366 285.447323 
+L 767.611988 285.447323 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #c9a7eb"/>
+   </g>
+   <g id="tt1478"><title>2026-06 — proj-materials: 53.40</title>
+    <path d="M 159.896305 294.450898 
+L 165.291682 294.450898 
+L 165.291682 284.537684 
+L 159.896305 284.537684 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #b8e096"/>
+   </g>
+   <g id="tt1479"><title>2026-07 — proj-materials: 55.27</title>
+    <path d="M 282.518517 294.450898 
+L 287.913894 294.450898 
+L 287.913894 284.190536 
+L 282.518517 284.190536 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #b8e096"/>
+   </g>
+   <g id="tt1480"><title>2026-08 — proj-materials: 57.14</title>
+    <path d="M 405.140729 294.450898 
+L 410.536106 294.450898 
+L 410.536106 283.843388 
+L 405.140729 283.843388 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #b8e096"/>
+   </g>
+   <g id="tt1481"><title>2026-09 — proj-materials: 59.01</title>
+    <path d="M 527.762941 294.450898 
+L 533.158319 294.450898 
+L 533.158319 283.496239 
+L 527.762941 283.496239 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #b8e096"/>
+   </g>
+   <g id="tt1482"><title>2026-10 — proj-materials: 60.88</title>
+    <path d="M 650.385153 294.450898 
+L 655.780531 294.450898 
+L 655.780531 283.149091 
+L 650.385153 283.149091 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #b8e096"/>
+   </g>
+   <g id="tt1483"><title>2026-11 — proj-materials: 62.75</title>
+    <path d="M 773.007366 294.450898 
+L 778.402743 294.450898 
+L 778.402743 282.801943 
+L 773.007366 282.801943 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #b8e096"/>
+   </g>
+   <g id="tt1484"><title>2026-06 — proj-nlp: 55.35</title>
+    <path d="M 165.291682 294.450898 
+L 170.687059 294.450898 
+L 170.687059 284.175685 
+L 165.291682 284.175685 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #a8e6cf"/>
+   </g>
+   <g id="tt1485"><title>2026-07 — proj-nlp: 57.29</title>
+    <path d="M 287.913894 294.450898 
+L 293.309271 294.450898 
+L 293.309271 283.815542 
+L 287.913894 283.815542 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #a8e6cf"/>
+   </g>
+   <g id="tt1486"><title>2026-08 — proj-nlp: 59.23</title>
+    <path d="M 410.536106 294.450898 
+L 415.931484 294.450898 
+L 415.931484 283.455399 
+L 410.536106 283.455399 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #a8e6cf"/>
+   </g>
+   <g id="tt1487"><title>2026-09 — proj-nlp: 61.17</title>
+    <path d="M 533.158319 294.450898 
+L 538.553696 294.450898 
+L 538.553696 283.095256 
+L 533.158319 283.095256 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #a8e6cf"/>
+   </g>
+   <g id="tt1488"><title>2026-10 — proj-nlp: 63.10</title>
+    <path d="M 655.780531 294.450898 
+L 661.175908 294.450898 
+L 661.175908 282.736969 
+L 655.780531 282.736969 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #a8e6cf"/>
+   </g>
+   <g id="tt1489"><title>2026-11 — proj-nlp: 65.04</title>
+    <path d="M 778.402743 294.450898 
+L 783.79812 294.450898 
+L 783.79812 282.376826 
+L 778.402743 282.376826 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #a8e6cf"/>
+   </g>
+   <g id="tt1490"><title>2026-06 — proj-remote-sensing: 75.25</title>
+    <path d="M 170.687059 294.450898 
+L 176.082437 294.450898 
+L 176.082437 280.481434 
+L 170.687059 280.481434 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #f7b7a3"/>
+   </g>
+   <g id="tt1491"><title>2026-07 — proj-remote-sensing: 77.88</title>
+    <path d="M 293.309271 294.450898 
+L 298.704649 294.450898 
+L 298.704649 279.993199 
+L 293.309271 279.993199 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #f7b7a3"/>
+   </g>
+   <g id="tt1492"><title>2026-08 — proj-remote-sensing: 80.52</title>
+    <path d="M 415.931484 294.450898 
+L 421.326861 294.450898 
+L 421.326861 279.503108 
+L 415.931484 279.503108 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #f7b7a3"/>
+   </g>
+   <g id="tt1493"><title>2026-09 — proj-remote-sensing: 83.15</title>
+    <path d="M 538.553696 294.450898 
+L 543.949073 294.450898 
+L 543.949073 279.014872 
+L 538.553696 279.014872 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #f7b7a3"/>
+   </g>
+   <g id="tt1494"><title>2026-10 — proj-remote-sensing: 85.78</title>
+    <path d="M 661.175908 294.450898 
+L 666.571286 294.450898 
+L 666.571286 278.526637 
+L 661.175908 278.526637 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #f7b7a3"/>
+   </g>
+   <g id="tt1495"><title>2026-11 — proj-remote-sensing: 88.42</title>
+    <path d="M 783.79812 294.450898 
+L 789.193498 294.450898 
+L 789.193498 278.036546 
+L 783.79812 278.036546 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #f7b7a3"/>
+   </g>
+   <g id="tt1496"><title>2026-06 — proj-retrieval: 65.92</title>
+    <path d="M 176.082437 294.450898 
+L 181.477814 294.450898 
+L 181.477814 282.213462 
+L 176.082437 282.213462 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #d5c6e0"/>
+   </g>
+   <g id="tt1497"><title>2026-07 — proj-retrieval: 68.23</title>
+    <path d="M 298.704649 294.450898 
+L 304.100026 294.450898 
+L 304.100026 281.784632 
+L 298.704649 281.784632 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #d5c6e0"/>
+   </g>
+   <g id="tt1498"><title>2026-08 — proj-retrieval: 70.54</title>
+    <path d="M 421.326861 294.450898 
+L 426.722238 294.450898 
+L 426.722238 281.355802 
+L 421.326861 281.355802 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #d5c6e0"/>
+   </g>
+   <g id="tt1499"><title>2026-09 — proj-retrieval: 72.84</title>
+    <path d="M 543.949073 294.450898 
+L 549.344451 294.450898 
+L 549.344451 280.928828 
+L 543.949073 280.928828 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #d5c6e0"/>
+   </g>
+   <g id="tt1500"><title>2026-10 — proj-retrieval: 75.15</title>
+    <path d="M 666.571286 294.450898 
+L 671.966663 294.450898 
+L 671.966663 280.499998 
+L 666.571286 280.499998 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #d5c6e0"/>
+   </g>
+   <g id="tt1501"><title>2026-11 — proj-retrieval: 77.46</title>
+    <path d="M 789.193498 294.450898 
+L 794.588875 294.450898 
+L 794.588875 280.071168 
+L 789.193498 280.071168 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #d5c6e0"/>
+   </g>
+   <g id="tt1502"><title>2026-06 — proj-seismic: 79.67</title>
+    <path d="M 181.477814 294.450898 
+L 186.873191 294.450898 
+L 186.873191 279.660902 
+L 181.477814 279.660902 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #b8e0d2"/>
+   </g>
+   <g id="tt1503"><title>2026-07 — proj-seismic: 82.46</title>
+    <path d="M 304.100026 294.450898 
+L 309.495403 294.450898 
+L 309.495403 279.142965 
+L 304.100026 279.142965 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #b8e0d2"/>
+   </g>
+   <g id="tt1504"><title>2026-08 — proj-seismic: 85.25</title>
+    <path d="M 426.722238 294.450898 
+L 432.117616 294.450898 
+L 432.117616 278.625027 
+L 426.722238 278.625027 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #b8e0d2"/>
+   </g>
+   <g id="tt1505"><title>2026-09 — proj-seismic: 88.04</title>
+    <path d="M 549.344451 294.450898 
+L 554.739828 294.450898 
+L 554.739828 278.107089 
+L 549.344451 278.107089 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #b8e0d2"/>
+   </g>
+   <g id="tt1506"><title>2026-10 — proj-seismic: 90.83</title>
+    <path d="M 671.966663 294.450898 
+L 677.36204 294.450898 
+L 677.36204 277.589152 
+L 671.966663 277.589152 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #b8e0d2"/>
+   </g>
+   <g id="tt1507"><title>2026-11 — proj-seismic: 93.62</title>
+    <path d="M 794.588875 294.450898 
+L 799.984252 294.450898 
+L 799.984252 277.071214 
+L 794.588875 277.071214 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #b8e0d2"/>
+   </g>
+   <g id="tt1508"><title>2026-06 — proj-weather: 60.04</title>
+    <path d="M 186.873191 294.450898 
+L 192.268569 294.450898 
+L 192.268569 283.30503 
+L 186.873191 283.30503 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #f6c6ea"/>
+   </g>
+   <g id="tt1509"><title>2026-07 — proj-weather: 62.14</title>
+    <path d="M 309.495403 294.450898 
+L 314.890781 294.450898 
+L 314.890781 282.915184 
+L 309.495403 282.915184 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #f6c6ea"/>
+   </g>
+   <g id="tt1510"><title>2026-08 — proj-weather: 64.25</title>
+    <path d="M 432.117616 294.450898 
+L 437.512993 294.450898 
+L 437.512993 282.523482 
+L 432.117616 282.523482 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #f6c6ea"/>
+   </g>
+   <g id="tt1511"><title>2026-09 — proj-weather: 66.35</title>
+    <path d="M 554.739828 294.450898 
+L 560.135205 294.450898 
+L 560.135205 282.133637 
+L 554.739828 282.133637 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #f6c6ea"/>
+   </g>
+   <g id="tt1512"><title>2026-10 — proj-weather: 68.45</title>
+    <path d="M 677.36204 294.450898 
+L 682.757418 294.450898 
+L 682.757418 281.743791 
+L 677.36204 281.743791 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #f6c6ea"/>
+   </g>
+   <g id="tt1513"><title>2026-11 — proj-weather: 70.55</title>
+    <path d="M 799.984252 294.450898 
+L 805.37963 294.450898 
+L 805.37963 281.353946 
+L 799.984252 281.353946 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #f6c6ea"/>
+   </g>
+   <g id="tt1514"><title>2026-06 — scratch: 702</title>
+    <path d="M 192.268569 294.450898 
+L 197.663946 294.450898 
+L 197.663946 164.131112 
+L 192.268569 164.131112 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #c7e8f3"/>
+   </g>
+   <g id="tt1515"><title>2026-07 — scratch: 726.57</title>
+    <path d="M 314.890781 294.450898 
+L 320.286158 294.450898 
+L 320.286158 159.56992 
+L 314.890781 159.56992 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #c7e8f3"/>
+   </g>
+   <g id="tt1516"><title>2026-08 — scratch: 751.14</title>
+    <path d="M 437.512993 294.450898 
+L 442.90837 294.450898 
+L 442.90837 155.008727 
+L 437.512993 155.008727 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #c7e8f3"/>
+   </g>
+   <g id="tt1517"><title>2026-09 — scratch: 775.71</title>
+    <path d="M 560.135205 294.450898 
+L 565.530583 294.450898 
+L 565.530583 150.447535 
+L 560.135205 150.447535 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #c7e8f3"/>
+   </g>
+   <g id="tt1518"><title>2026-10 — scratch: 800.28</title>
+    <path d="M 682.757418 294.450898 
+L 688.152795 294.450898 
+L 688.152795 145.886342 
+L 682.757418 145.886342 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #c7e8f3"/>
+   </g>
+   <g id="tt1519"><title>2026-11 — scratch: 824.85</title>
+    <path d="M 805.37963 294.450898 
+L 810.775007 294.450898 
+L 810.775007 141.32515 
+L 805.37963 141.32515 
+z
+" clip-path="url(#pc9d7476143)" style="fill: #c7e8f3"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m6f9b14395a" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m6f9b14395a" x="143.710173" y="294.450898" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="143.710173" y="312.107148" transform="rotate(-0 143.710173 312.107148)">2026-06</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m6f9b14395a" x="266.332385" y="294.450898" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="266.332385" y="312.107148" transform="rotate(-0 266.332385 312.107148)">2026-07</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m6f9b14395a" x="388.954597" y="294.450898" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="388.954597" y="312.107148" transform="rotate(-0 388.954597 312.107148)">2026-08</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m6f9b14395a" x="511.576809" y="294.450898" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="511.576809" y="312.107148" transform="rotate(-0 511.576809 312.107148)">2026-09</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m6f9b14395a" x="634.199021" y="294.450898" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="634.199021" y="312.107148" transform="rotate(-0 634.199021 312.107148)">2026-10</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m6f9b14395a" x="756.821234" y="294.450898" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="756.821234" y="312.107148" transform="rotate(-0 756.821234 312.107148)">2026-11</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 12px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="450.265703" y="338.385469" transform="rotate(-0 450.265703 338.385469)">Year-month</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_7">
+      <path d="M 53.705469 294.450898 
+L 846.825937 294.450898 
+" clip-path="url(#pc9d7476143)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <defs>
+       <path id="mdf5400cb77" d="M 0 0 
+L -3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mdf5400cb77" x="53.705469" y="294.450898" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="46.705469" y="299.779023" transform="rotate(-0 46.705469 299.779023)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_9">
+      <path d="M 53.705469 257.322754 
+L 846.825937 257.322754 
+" clip-path="url(#pc9d7476143)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#mdf5400cb77" x="53.705469" y="257.322754" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="46.705469" y="262.650879" transform="rotate(-0 46.705469 262.650879)">200</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_11">
+      <path d="M 53.705469 220.19461 
+L 846.825937 220.19461 
+" clip-path="url(#pc9d7476143)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#mdf5400cb77" x="53.705469" y="220.19461" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="46.705469" y="225.522735" transform="rotate(-0 46.705469 225.522735)">400</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_13">
+      <path d="M 53.705469 183.066466 
+L 846.825937 183.066466 
+" clip-path="url(#pc9d7476143)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#mdf5400cb77" x="53.705469" y="183.066466" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="46.705469" y="188.394591" transform="rotate(-0 46.705469 188.394591)">600</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_15">
+      <path d="M 53.705469 145.938322 
+L 846.825937 145.938322 
+" clip-path="url(#pc9d7476143)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#mdf5400cb77" x="53.705469" y="145.938322" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="46.705469" y="151.266447" transform="rotate(-0 46.705469 151.266447)">800</text>
+     </g>
+    </g>
+    <g id="text_13">
+     <text style="font-size: 12px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="18.825" y="202.575449" transform="rotate(-90 18.825 202.575449)">Used TiB</text>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 53.705469 294.450898 
+L 53.705469 110.7 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 846.825937 294.450898 
+L 846.825937 110.7 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 53.705469 294.450898 
+L 846.825937 294.450898 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 53.705469 110.7 
+L 846.825937 110.7 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 16px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="450.265703" y="22.7" transform="rotate(-0 450.265703 22.7)">Top quotas by used TiB</text>
+   </g>
+   <g id="legend_1">
+    <g id="patch_7">
+     <path d="M 146.603623 48.014147 
+L 166.595623 48.014147 
+L 166.595623 41.016947 
+L 146.603623 41.016947 
+z
+" style="fill: #a7c7e7"/>
+    </g>
+    <g id="text_15">
+     <text style="font-size: 9.996px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="174.592423" y="48.014147" transform="rotate(-0 174.592423 48.014147)">datasets</text>
+    </g>
+    <g id="patch_8">
+     <path d="M 146.603623 65.106916 
+L 166.595623 65.106916 
+L 166.595623 58.109716 
+L 146.603623 58.109716 
+z
+" style="fill: #f4c28f"/>
+    </g>
+    <g id="text_16">
+     <text style="font-size: 9.996px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="174.592423" y="65.106916" transform="rotate(-0 174.592423 65.106916)">home</text>
+    </g>
+    <g id="patch_9">
+     <path d="M 146.603623 82.199686 
+L 166.595623 82.199686 
+L 166.595623 75.202486 
+L 146.603623 75.202486 
+z
+" style="fill: #c9a7eb"/>
+    </g>
+    <g id="text_17">
+     <text style="font-size: 9.996px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="174.592423" y="82.199686" transform="rotate(-0 174.592423 82.199686)">proj-agriculture</text>
+    </g>
+    <g id="patch_10">
+     <path d="M 146.603623 99.292455 
+L 166.595623 99.292455 
+L 166.595623 92.295255 
+L 146.603623 92.295255 
+z
+" style="fill: #b8e096"/>
+    </g>
+    <g id="text_18">
+     <text style="font-size: 9.996px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="174.592423" y="99.292455" transform="rotate(-0 174.592423 99.292455)">proj-air-quality</text>
+    </g>
+    <g id="patch_11">
+     <path d="M 268.134678 48.014147 
+L 288.126678 48.014147 
+L 288.126678 41.016947 
+L 268.134678 41.016947 
+z
+" style="fill: #a8e6cf"/>
+    </g>
+    <g id="text_19">
+     <text style="font-size: 9.996px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="296.123478" y="48.014147" transform="rotate(-0 296.123478 48.014147)">proj-batteries</text>
+    </g>
+    <g id="patch_12">
+     <path d="M 268.134678 65.106916 
+L 288.126678 65.106916 
+L 288.126678 58.109716 
+L 268.134678 58.109716 
+z
+" style="fill: #f7b7a3"/>
+    </g>
+    <g id="text_20">
+     <text style="font-size: 9.996px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="296.123478" y="65.106916" transform="rotate(-0 296.123478 65.106916)">proj-catalysis</text>
+    </g>
+    <g id="patch_13">
+     <path d="M 268.134678 82.199686 
+L 288.126678 82.199686 
+L 288.126678 75.202486 
+L 268.134678 75.202486 
+z
+" style="fill: #d5c6e0"/>
+    </g>
+    <g id="text_21">
+     <text style="font-size: 9.996px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="296.123478" y="82.199686" transform="rotate(-0 296.123478 82.199686)">proj-cell-models</text>
+    </g>
+    <g id="patch_14">
+     <path d="M 268.134678 99.292455 
+L 288.126678 99.292455 
+L 288.126678 92.295255 
+L 268.134678 92.295255 
+z
+" style="fill: #b8e0d2"/>
+    </g>
+    <g id="text_22">
+     <text style="font-size: 9.996px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="296.123478" y="99.292455" transform="rotate(-0 296.123478 99.292455)">proj-coastal</text>
+    </g>
+    <g id="patch_15">
+     <path d="M 394.220162 48.014147 
+L 414.212162 48.014147 
+L 414.212162 41.016947 
+L 394.220162 41.016947 
+z
+" style="fill: #f6c6ea"/>
+    </g>
+    <g id="text_23">
+     <text style="font-size: 9.996px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="422.208962" y="48.014147" transform="rotate(-0 422.208962 48.014147)">proj-displays</text>
+    </g>
+    <g id="patch_16">
+     <path d="M 394.220162 65.106916 
+L 414.212162 65.106916 
+L 414.212162 58.109716 
+L 394.220162 58.109716 
+z
+" style="fill: #c7e8f3"/>
+    </g>
+    <g id="text_24">
+     <text style="font-size: 9.996px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="422.208962" y="65.106916" transform="rotate(-0 422.208962 65.106916)">proj-edge-ai</text>
+    </g>
+    <g id="patch_17">
+     <path d="M 394.220162 82.199686 
+L 414.212162 82.199686 
+L 414.212162 75.202486 
+L 394.220162 75.202486 
+z
+" style="fill: #a7c7e7"/>
+    </g>
+    <g id="text_25">
+     <text style="font-size: 9.996px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="422.208962" y="82.199686" transform="rotate(-0 422.208962 82.199686)">proj-electronics</text>
+    </g>
+    <g id="patch_18">
+     <path d="M 394.220162 99.292455 
+L 414.212162 99.292455 
+L 414.212162 92.295255 
+L 394.220162 92.295255 
+z
+" style="fill: #f4c28f"/>
+    </g>
+    <g id="text_26">
+     <text style="font-size: 9.996px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="422.208962" y="99.292455" transform="rotate(-0 422.208962 99.292455)">proj-epigenetics</text>
+    </g>
+    <g id="patch_19">
+     <path d="M 519.669962 48.014147 
+L 539.661962 48.014147 
+L 539.661962 41.016947 
+L 519.669962 41.016947 
+z
+" style="fill: #c9a7eb"/>
+    </g>
+    <g id="text_27">
+     <text style="font-size: 9.996px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="547.658762" y="48.014147" transform="rotate(-0 547.658762 48.014147)">proj-genomics</text>
+    </g>
+    <g id="patch_20">
+     <path d="M 519.669962 65.106916 
+L 539.661962 65.106916 
+L 539.661962 58.109716 
+L 519.669962 58.109716 
+z
+" style="fill: #b8e096"/>
+    </g>
+    <g id="text_28">
+     <text style="font-size: 9.996px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="547.658762" y="65.106916" transform="rotate(-0 547.658762 65.106916)">proj-materials</text>
+    </g>
+    <g id="patch_21">
+     <path d="M 519.669962 82.199686 
+L 539.661962 82.199686 
+L 539.661962 75.202486 
+L 519.669962 75.202486 
+z
+" style="fill: #a8e6cf"/>
+    </g>
+    <g id="text_29">
+     <text style="font-size: 9.996px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="547.658762" y="82.199686" transform="rotate(-0 547.658762 82.199686)">proj-nlp</text>
+    </g>
+    <g id="patch_22">
+     <path d="M 519.669962 99.292455 
+L 539.661962 99.292455 
+L 539.661962 92.295255 
+L 519.669962 92.295255 
+z
+" style="fill: #f7b7a3"/>
+    </g>
+    <g id="text_30">
+     <text style="font-size: 9.996px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="547.658762" y="99.292455" transform="rotate(-0 547.658762 99.292455)">proj-remote-sensing</text>
+    </g>
+    <g id="patch_23">
+     <path d="M 664.897785 48.014147 
+L 684.889785 48.014147 
+L 684.889785 41.016947 
+L 664.897785 41.016947 
+z
+" style="fill: #d5c6e0"/>
+    </g>
+    <g id="text_31">
+     <text style="font-size: 9.996px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="692.886585" y="48.014147" transform="rotate(-0 692.886585 48.014147)">proj-retrieval</text>
+    </g>
+    <g id="patch_24">
+     <path d="M 664.897785 65.106916 
+L 684.889785 65.106916 
+L 684.889785 58.109716 
+L 664.897785 58.109716 
+z
+" style="fill: #b8e0d2"/>
+    </g>
+    <g id="text_32">
+     <text style="font-size: 9.996px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="692.886585" y="65.106916" transform="rotate(-0 692.886585 65.106916)">proj-seismic</text>
+    </g>
+    <g id="patch_25">
+     <path d="M 664.897785 82.199686 
+L 684.889785 82.199686 
+L 684.889785 75.202486 
+L 664.897785 75.202486 
+z
+" style="fill: #f6c6ea"/>
+    </g>
+    <g id="text_33">
+     <text style="font-size: 9.996px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="692.886585" y="82.199686" transform="rotate(-0 692.886585 82.199686)">proj-weather</text>
+    </g>
+    <g id="patch_26">
+     <path d="M 664.897785 99.292455 
+L 684.889785 99.292455 
+L 684.889785 92.295255 
+L 664.897785 92.295255 
+z
+" style="fill: #c7e8f3"/>
+    </g>
+    <g id="text_34">
+     <text style="font-size: 9.996px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="692.886585" y="99.292455" transform="rotate(-0 692.886585 99.292455)">scratch</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pc9d7476143">
+   <rect x="53.705469" y="110.7" width="793.120469" height="183.750898"/>
+  </clipPath>
+ </defs>
+</svg>

@@ -1,0 +1,964 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="498.24pt" height="1447.314683pt" viewBox="0 0 498.24 1447.314683" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-11T12:31:50.521407</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 1447.314683 
+L 498.24 1447.314683 
+L 498.24 0 
+L 0 0 
+L 0 1447.314683 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="tt2665"><title>Others: 9,049,805.30 (67.7%)</title>
+    <path d="M 128.16 39.424519 
+C 106.91905 39.424519 86.059106 45.101362 67.747447 55.865241 
+C 49.435787 66.629121 34.329338 82.093887 23.997608 100.652802 
+C 13.665878 119.211716 8.479515 140.198985 8.977365 161.4341 
+C 9.475215 182.669215 15.639418 203.390374 26.829533 221.444716 
+C 38.019649 239.499059 53.834235 254.238892 72.630209 264.132796 
+C 91.426182 274.026699 112.529245 278.719733 133.746858 277.724306 
+C 154.96447 276.72888 175.535459 270.080703 193.322565 258.470501 
+C 211.109671 246.860298 225.474789 230.704581 234.925431 211.681875 
+L 180.240698 184.514036 
+C 175.630629 193.793405 168.623254 201.674242 159.946617 207.337756 
+C 151.26998 213.001269 141.235351 216.244282 130.885296 216.729856 
+C 120.535241 217.21543 110.241065 214.926145 101.072297 210.099851 
+C 91.903529 205.273557 84.189097 198.083394 78.730504 189.276398 
+C 73.271911 180.469401 70.264983 170.361519 70.022129 160.002926 
+C 69.779276 149.644334 72.309209 139.406642 77.349077 130.353513 
+C 82.388945 121.300383 89.757945 113.756595 98.690462 108.505922 
+C 107.622978 103.255249 117.798561 100.486058 128.16 100.486058 
+z
+" style="fill: #ffffff; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2666"><title>proj-genomics: 1,317,041.19 (9.8%)</title>
+    <path d="M 234.925431 211.681875 
+C 240.405843 200.650638 244.143639 188.83637 246.005547 176.660311 
+C 247.867454 164.484252 247.831079 152.092855 245.897718 139.927937 
+L 185.593033 149.512115 
+C 186.536136 155.446222 186.55388 161.490805 185.645632 167.430346 
+C 184.737385 173.369887 182.91407 179.132945 180.240698 184.514036 
+z
+" style="fill: #d3f4e0; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2667"><title>proj-cfd: 1,112,716.74 (8.3%)</title>
+    <path d="M 245.897718 139.927937 
+C 244.265223 129.656104 241.295502 119.641933 237.064274 110.140759 
+C 232.833046 100.639585 227.376582 91.732853 220.834007 83.647662 
+L 173.366833 122.058323 
+C 176.558333 126.002318 179.220022 130.347065 181.284036 134.981784 
+C 183.34805 139.616503 184.796694 144.501465 185.593033 149.512115 
+z
+" style="fill: #fff999; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2668"><title>proj-crispr: 990,816.72 (7.4%)</title>
+    <path d="M 220.834007 83.647662 
+C 215.009893 76.450331 208.367107 69.955915 201.040074 64.295838 
+C 193.713041 58.635761 185.751521 53.848461 177.316625 50.030815 
+L 152.138841 105.659861 
+C 156.253425 107.522127 160.137093 109.857395 163.711256 112.618408 
+C 167.285418 115.379422 170.525801 118.547429 173.366833 122.058323 
+z
+" style="fill: #f08080; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2669"><title>proj-climate: 904,736.48 (6.8%)</title>
+    <path d="M 177.316625 50.030815 
+C 169.615976 46.545491 161.566441 43.889021 153.303922 42.106256 
+C 145.041403 40.323491 136.612661 39.424519 128.16 39.424519 
+L 128.16 100.486058 
+C 132.283249 100.486058 136.394831 100.92458 140.425328 101.794222 
+C 144.455825 102.663864 148.382427 103.959702 152.138841 105.659861 
+z
+" style="fill: #b2d8b2; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2"/>
+   <g id="text_1">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="49.122236" y="211.629122" transform="rotate(-0 49.122236 211.629122)">67.7%</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="220.079526" y="176.697286" transform="rotate(-0 220.079526 176.697286)">9.8%</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="213.105334" y="124.812036" transform="rotate(-0 213.105334 124.812036)">8.3%</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="185.006458" y="89.052997" transform="rotate(-0 185.006458 89.052997)">7.4%</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="147.772259" y="71.745123" transform="rotate(-0 147.772259 71.745123)">6.8%</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="128.16" y="19.79375" transform="rotate(-0 128.16 19.79375)">cpu · CPU-hours</text>
+   </g>
+   <g id="legend_1">
+    <g id="patch_2">
+     <path d="M 60.412344 403.919489 
+L 195.907656 403.919489 
+Q 197.907656 403.919489 197.907656 401.919489 
+L 197.907656 317.421442 
+Q 197.907656 315.421442 195.907656 315.421442 
+L 60.412344 315.421442 
+Q 58.412344 315.421442 58.412344 317.421442 
+L 58.412344 401.919489 
+Q 58.412344 403.919489 60.412344 403.919489 
+z
+" style="fill: #ffffff; opacity: 0.8; stroke: #cccccc; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_3">
+     <path d="M 62.412344 329.108942 
+L 82.412344 329.108942 
+L 82.412344 322.108942 
+L 62.412344 322.108942 
+z
+" style="fill: #ffffff; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="90.412344" y="329.108942" transform="rotate(-0 90.412344 329.108942)">Others (67.7%)</text>
+    </g>
+    <g id="patch_4">
+     <path d="M 62.412344 346.208552 
+L 82.412344 346.208552 
+L 82.412344 339.208552 
+L 62.412344 339.208552 
+z
+" style="fill: #d3f4e0; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="90.412344" y="346.208552" transform="rotate(-0 90.412344 346.208552)">proj-genomics (9.8%)</text>
+    </g>
+    <g id="patch_5">
+     <path d="M 62.412344 363.308161 
+L 82.412344 363.308161 
+L 82.412344 356.308161 
+L 62.412344 356.308161 
+z
+" style="fill: #fff999; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_9">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="90.412344" y="363.308161" transform="rotate(-0 90.412344 363.308161)">proj-cfd (8.3%)</text>
+    </g>
+    <g id="patch_6">
+     <path d="M 62.412344 380.40777 
+L 82.412344 380.40777 
+L 82.412344 373.40777 
+L 62.412344 373.40777 
+z
+" style="fill: #f08080; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_10">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="90.412344" y="380.40777" transform="rotate(-0 90.412344 380.40777)">proj-crispr (7.4%)</text>
+    </g>
+    <g id="patch_7">
+     <path d="M 62.412344 397.50738 
+L 82.412344 397.50738 
+L 82.412344 390.50738 
+L 62.412344 390.50738 
+z
+" style="fill: #b2d8b2; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_11">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="90.412344" y="397.50738" transform="rotate(-0 90.412344 397.50738)">proj-climate (6.8%)</text>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="tt2670"><title>Others: 912,101.27 (82.8%)</title>
+    <path d="M 370.08 39.424519 
+C 357.126444 39.424519 344.259056 41.535756 331.984665 45.675071 
+C 319.710273 49.814387 308.192179 55.92671 297.884064 63.771286 
+C 287.575948 71.615862 278.614952 81.088324 271.354037 91.815566 
+C 264.093122 102.542808 258.628887 114.382113 255.176563 126.867147 
+C 251.724238 139.352181 250.329754 152.31684 251.048036 165.250467 
+C 251.766319 178.184093 254.587811 190.914614 259.40138 202.940593 
+C 264.214949 214.966572 270.956553 226.128013 279.360651 235.985282 
+C 287.764748 245.842552 297.719529 254.264507 308.832888 260.919419 
+C 319.946248 267.574331 332.070332 272.373662 344.72759 275.128372 
+C 357.384849 277.883083 370.406886 278.556524 383.280784 277.122169 
+C 396.154682 275.687815 408.709163 272.164748 420.449724 266.691738 
+C 432.190285 261.218728 442.960727 253.868587 452.336818 244.930829 
+C 461.71291 235.99307 469.569909 225.586603 475.59834 214.121324 
+C 481.62677 202.656044 485.746429 190.284488 487.795049 177.493953 
+C 489.843669 164.703419 489.793994 151.664074 487.647981 138.889519 
+C 485.501969 126.114964 481.288169 113.775156 475.172558 102.35614 
+L 421.344663 131.184409 
+C 424.327887 136.754661 426.383399 142.77408 427.430235 149.00557 
+C 428.47707 155.23706 428.501302 161.597716 427.501975 167.837001 
+C 426.502648 174.076286 424.493059 180.111192 421.552361 185.704011 
+C 418.611663 191.29683 414.77898 196.373156 410.205277 200.733038 
+C 405.631574 205.09292 400.3777 208.678354 394.650597 211.348116 
+C 388.923494 214.017877 382.799357 215.736446 376.519407 216.436131 
+C 370.239457 217.135816 363.887243 216.807308 357.712971 215.463547 
+C 351.538699 214.119786 345.624511 211.778649 340.20336 208.53235 
+C 334.782209 205.286052 329.926219 201.177781 325.826659 196.369357 
+C 321.727099 191.560933 318.438512 186.116327 316.090429 180.249996 
+C 313.742347 174.383665 312.366009 168.173655 312.015627 161.864569 
+C 311.665246 155.555483 312.345482 149.231258 314.029543 143.140998 
+C 315.713604 137.050738 318.379084 131.275467 321.920994 126.042666 
+C 325.462903 120.809865 329.834121 116.189152 334.86247 112.362529 
+C 339.890819 108.535907 345.509402 105.554286 351.49691 103.535108 
+C 357.484418 101.515929 363.761192 100.486058 370.08 100.486058 
+z
+" style="fill: #ffffff; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2671"><title>proj-vision: 71,286.59 (6.5%)</title>
+    <path d="M 475.172558 102.35614 
+C 471.353868 95.225915 466.819425 88.502795 461.639357 82.290758 
+C 456.459289 76.078722 450.66044 70.409959 444.332493 65.372143 
+L 406.300728 113.143435 
+C 409.387532 115.600906 412.216239 118.366156 414.743101 121.396418 
+C 417.269963 124.42668 419.481887 127.706251 421.344663 131.184409 
+z
+" style="fill: #e0c6e0; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2672"><title>proj-speech: 59,588.67 (5.4%)</title>
+    <path d="M 444.332493 65.372143 
+C 439.044314 61.162108 433.407645 57.409441 427.48345 54.154729 
+C 421.559255 50.900016 415.36897 48.155035 408.979547 45.949473 
+L 389.055389 103.668962 
+C 392.172181 104.744846 395.191832 106.083861 398.081683 107.671526 
+C 400.971534 109.25919 403.721129 111.08976 406.300728 113.143435 
+z
+" style="fill: #b4cdd7; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2673"><title>proj-genomics: 58,255.59 (5.3%)</title>
+    <path d="M 408.979547 45.949473 
+C 402.733229 43.79331 396.318441 42.160216 389.801497 41.067073 
+C 383.284553 39.973931 376.687989 39.424519 370.08 39.424519 
+L 370.08 100.486058 
+C 373.303409 100.486058 376.521245 100.754063 379.700242 101.287304 
+C 382.879239 101.820544 386.008405 102.617175 389.055389 103.668962 
+z
+" style="fill: #d3f4e0; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_3"/>
+   <g id="matplotlib.axis_4"/>
+   <g id="text_12">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="322.307253" y="242.419391" transform="rotate(-0 322.307253 242.419391)">82.8%</text>
+   </g>
+   <g id="text_13">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="441.496299" y="103.089035" transform="rotate(-0 441.496299 103.089035)">6.5%</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="414.854691" y="81.142932" transform="rotate(-0 414.854691 81.142932)">5.4%</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="385.462768" y="70.934561" transform="rotate(-0 385.462768 70.934561)">5.3%</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="370.08" y="19.79375" transform="rotate(-0 370.08 19.79375)">fat · CPU-hours</text>
+   </g>
+   <g id="legend_2">
+    <g id="patch_8">
+     <path d="M 302.501094 386.81988 
+L 437.658906 386.81988 
+Q 439.658906 386.81988 439.658906 384.81988 
+L 439.658906 317.421442 
+Q 439.658906 315.421442 437.658906 315.421442 
+L 302.501094 315.421442 
+Q 300.501094 315.421442 300.501094 317.421442 
+L 300.501094 384.81988 
+Q 300.501094 386.81988 302.501094 386.81988 
+z
+" style="fill: #ffffff; opacity: 0.8; stroke: #cccccc; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_9">
+     <path d="M 304.501094 329.108942 
+L 324.501094 329.108942 
+L 324.501094 322.108942 
+L 304.501094 322.108942 
+z
+" style="fill: #ffffff; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_17">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="332.501094" y="329.108942" transform="rotate(-0 332.501094 329.108942)">Others (82.8%)</text>
+    </g>
+    <g id="patch_10">
+     <path d="M 304.501094 346.208552 
+L 324.501094 346.208552 
+L 324.501094 339.208552 
+L 304.501094 339.208552 
+z
+" style="fill: #e0c6e0; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_18">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="332.501094" y="346.208552" transform="rotate(-0 332.501094 346.208552)">proj-vision (6.5%)</text>
+    </g>
+    <g id="patch_11">
+     <path d="M 304.501094 363.308161 
+L 324.501094 363.308161 
+L 324.501094 356.308161 
+L 304.501094 356.308161 
+z
+" style="fill: #b4cdd7; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_19">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="332.501094" y="363.308161" transform="rotate(-0 332.501094 363.308161)">proj-speech (5.4%)</text>
+    </g>
+    <g id="patch_12">
+     <path d="M 304.501094 380.40777 
+L 324.501094 380.40777 
+L 324.501094 373.40777 
+L 304.501094 373.40777 
+z
+" style="fill: #d3f4e0; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_20">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="332.501094" y="380.40777" transform="rotate(-0 332.501094 380.40777)">proj-genomics (5.3%)</text>
+    </g>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="tt2674"><title>Others: 19,002.11 (82.8%)</title>
+    <path d="M 128.16 523.322898 
+C 115.206444 523.322898 102.339056 525.434135 90.064665 529.57345 
+C 77.790273 533.712765 66.272179 539.825088 55.964064 547.669664 
+C 45.655948 555.51424 36.694952 564.986702 29.434037 575.713944 
+C 22.173122 586.441187 16.708887 598.280491 13.256563 610.765525 
+C 9.804238 623.250559 8.409754 636.215219 9.128036 649.148845 
+C 9.846319 662.082471 12.667811 674.812992 17.48138 686.838971 
+C 22.294949 698.86495 29.036553 710.026391 37.440651 719.883661 
+C 45.844748 729.74093 55.799529 738.162886 66.912888 744.817798 
+C 78.026248 751.47271 90.150332 756.27204 102.80759 759.026751 
+C 115.464849 761.781461 128.486886 762.454902 141.360784 761.020548 
+C 154.234682 759.586193 166.789163 756.063127 178.529724 750.590116 
+C 190.270285 745.117106 201.040727 737.766966 210.416818 728.829207 
+C 219.79291 719.891449 227.649909 709.484982 233.67834 698.019702 
+C 239.70677 686.554422 243.826429 674.182866 245.875049 661.392332 
+C 247.923669 648.601797 247.873994 635.562452 245.727981 622.787897 
+C 243.581969 610.013343 239.368169 597.673534 233.252558 586.254518 
+L 179.424663 615.082788 
+C 182.407887 620.653039 184.463399 626.672458 185.510235 632.903948 
+C 186.55707 639.135438 186.581302 645.496094 185.581975 651.73538 
+C 184.582648 657.974665 182.573059 664.00957 179.632361 669.602389 
+C 176.691663 675.195209 172.85898 680.271534 168.285277 684.631416 
+C 163.711574 688.991299 158.4577 692.576733 152.730597 695.246494 
+C 147.003494 697.916255 140.879357 699.634824 134.599407 700.334509 
+C 128.319457 701.034194 121.967243 700.705686 115.792971 699.361925 
+C 109.618699 698.018164 103.704511 695.677027 98.28336 692.430729 
+C 92.862209 689.18443 88.006219 685.076159 83.906659 680.267735 
+C 79.807099 675.459311 76.518512 670.014706 74.170429 664.148374 
+C 71.822347 658.282043 70.446009 652.072033 70.095627 645.762947 
+C 69.745246 639.453861 70.425482 633.129637 72.109543 627.039376 
+C 73.793604 620.949116 76.459084 615.173845 80.000994 609.941044 
+C 83.542903 604.708243 87.914121 600.08753 92.94247 596.260908 
+C 97.970819 592.434285 103.589402 589.452664 109.57691 587.433486 
+C 115.564418 585.414308 121.841192 584.384436 128.16 584.384436 
+z
+" style="fill: #ffffff; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2675"><title>proj-vision: 1,485.14 (6.5%)</title>
+    <path d="M 233.252558 586.254518 
+C 229.433868 579.124293 224.899425 572.401173 219.719357 566.189137 
+C 214.539289 559.9771 208.74044 554.308338 202.412493 549.270521 
+L 164.380728 597.041814 
+C 167.467532 599.499285 170.296239 602.264535 172.823101 605.294797 
+C 175.349963 608.325058 177.561887 611.604629 179.424663 615.082788 
+z
+" style="fill: #e0c6e0; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2676"><title>proj-speech: 1,241.43 (5.4%)</title>
+    <path d="M 202.412493 549.270521 
+C 197.124314 545.060487 191.487645 541.307819 185.56345 538.053107 
+C 179.639255 534.798394 173.44897 532.053413 167.059547 529.847851 
+L 147.135389 587.56734 
+C 150.252181 588.643224 153.271832 589.982239 156.161683 591.569904 
+C 159.051534 593.157569 161.801129 594.988138 164.380728 597.041814 
+z
+" style="fill: #b4cdd7; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2677"><title>proj-genomics: 1,213.66 (5.3%)</title>
+    <path d="M 167.059547 529.847851 
+C 160.813229 527.691689 154.398441 526.058594 147.881497 524.965452 
+C 141.364553 523.872309 134.767989 523.322898 128.16 523.322898 
+L 128.16 584.384436 
+C 131.383409 584.384436 134.601245 584.652442 137.780242 585.185682 
+C 140.959239 585.718922 144.088405 586.515554 147.135389 587.56734 
+z
+" style="fill: #d3f4e0; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_5"/>
+   <g id="matplotlib.axis_6"/>
+   <g id="text_21">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="80.387253" y="726.317769" transform="rotate(-0 80.387253 726.317769)">82.8%</text>
+   </g>
+   <g id="text_22">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="199.576299" y="586.987413" transform="rotate(-0 199.576299 586.987413)">6.5%</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="172.934691" y="565.04131" transform="rotate(-0 172.934691 565.04131)">5.4%</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="143.542768" y="554.832939" transform="rotate(-0 143.542768 554.832939)">5.3%</text>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="128.16" y="503.692128" transform="rotate(-0 128.16 503.692128)">fat · GPU-hours</text>
+   </g>
+   <g id="legend_3">
+    <g id="patch_13">
+     <path d="M 60.581094 870.718258 
+L 195.738906 870.718258 
+Q 197.738906 870.718258 197.738906 868.718258 
+L 197.738906 801.319821 
+Q 197.738906 799.319821 195.738906 799.319821 
+L 60.581094 799.319821 
+Q 58.581094 799.319821 58.581094 801.319821 
+L 58.581094 868.718258 
+Q 58.581094 870.718258 60.581094 870.718258 
+z
+" style="fill: #ffffff; opacity: 0.8; stroke: #cccccc; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_14">
+     <path d="M 62.581094 813.007321 
+L 82.581094 813.007321 
+L 82.581094 806.007321 
+L 62.581094 806.007321 
+z
+" style="fill: #ffffff; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_26">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="90.581094" y="813.007321" transform="rotate(-0 90.581094 813.007321)">Others (82.8%)</text>
+    </g>
+    <g id="patch_15">
+     <path d="M 62.581094 830.10693 
+L 82.581094 830.10693 
+L 82.581094 823.10693 
+L 62.581094 823.10693 
+z
+" style="fill: #e0c6e0; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_27">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="90.581094" y="830.10693" transform="rotate(-0 90.581094 830.10693)">proj-vision (6.5%)</text>
+    </g>
+    <g id="patch_16">
+     <path d="M 62.581094 847.206539 
+L 82.581094 847.206539 
+L 82.581094 840.206539 
+L 62.581094 840.206539 
+z
+" style="fill: #b4cdd7; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_28">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="90.581094" y="847.206539" transform="rotate(-0 90.581094 847.206539)">proj-speech (5.4%)</text>
+    </g>
+    <g id="patch_17">
+     <path d="M 62.581094 864.306149 
+L 82.581094 864.306149 
+L 82.581094 857.306149 
+L 62.581094 857.306149 
+z
+" style="fill: #d3f4e0; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_29">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="90.581094" y="864.306149" transform="rotate(-0 90.581094 864.306149)">proj-genomics (5.3%)</text>
+    </g>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="tt2678"><title>Others: 576,030.23 (44.2%)</title>
+    <path d="M 370.08 523.322898 
+C 342.225505 523.322898 315.23303 533.085139 293.822489 550.902591 
+C 272.411948 568.720043 257.908535 593.489906 252.848323 620.880911 
+C 247.78811 648.271915 252.484298 676.588711 266.115708 700.879811 
+C 279.747118 725.170911 301.470042 743.932831 327.486001 753.884855 
+L 349.302439 696.853683 
+C 336.611728 691.999038 326.01518 682.846881 319.365711 670.997564 
+C 312.716243 659.148247 310.42542 645.335176 312.893816 631.973711 
+C 315.362212 618.612245 322.437048 606.529385 332.881214 597.837945 
+C 343.32538 589.146505 356.492442 584.384436 370.08 584.384436 
+z
+" style="fill: #ffffff; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2679"><title>proj-vision: 161,147.27 (12.4%)</title>
+    <path d="M 327.486001 753.884855 
+C 341.944285 759.415659 357.342374 762.077785 372.818335 761.722213 
+C 388.294296 761.366642 403.553873 758.000135 417.742886 751.811139 
+L 393.330188 695.842115 
+C 386.408718 698.861137 378.965022 700.503336 371.415773 700.676785 
+C 363.866524 700.850235 356.355261 699.551637 349.302439 696.853683 
+z
+" style="fill: #e0c6e0; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2680"><title>proj-nlp: 102,007.34 (7.8%)</title>
+    <path d="M 417.742886 751.811139 
+C 426.707852 747.900779 435.157622 742.901983 442.901509 736.92756 
+C 450.645396 730.953136 457.624705 724.048368 463.681932 716.369077 
+L 415.739479 678.553304 
+C 412.784734 682.2993 409.380193 685.667479 405.602687 688.581832 
+C 401.825182 691.496185 397.703342 693.934622 393.330188 695.842115 
+z
+" style="fill: #a1b8c0; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2681"><title>proj-proteins: 90,061.25 (6.9%)</title>
+    <path d="M 463.681932 716.369077 
+C 469.028318 709.590983 473.622678 702.252168 477.384121 694.481844 
+C 481.145564 686.71152 484.051883 678.55556 486.051906 670.157567 
+L 426.651662 656.011104 
+C 425.67604 660.107686 424.258324 664.086203 422.423474 667.876605 
+C 420.588623 671.667007 418.347472 675.246917 415.739479 678.553304 
+z
+" style="fill: #bcdac8; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2682"><title>proj-speech: 82,658.74 (6.3%)</title>
+    <path d="M 486.051906 670.157567 
+C 487.887257 662.451029 488.949876 654.580701 489.223995 646.663372 
+C 489.498115 638.746043 488.982372 630.821069 487.68442 623.006047 
+L 427.44801 633.010363 
+C 428.081157 636.822568 428.332739 640.68841 428.199022 644.550521 
+C 428.065305 648.412633 427.546954 652.251817 426.651662 656.011104 
+z
+" style="fill: #b4cdd7; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2683"><title>proj-graph-ml: 77,862.17 (6.0%)</title>
+    <path d="M 487.68442 623.006047 
+C 486.461901 615.645204 484.551006 608.415367 481.976903 601.411757 
+C 479.4028 594.408146 476.17684 587.661647 472.341511 581.261115 
+L 419.963664 612.646981 
+C 421.834556 615.769192 423.408195 619.060167 424.663855 622.476562 
+C 425.919515 625.892958 426.851659 629.419708 427.44801 633.010363 
+z
+" style="fill: #ffff9f; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2684"><title>proj-generative: 76,469.08 (5.9%)</title>
+    <path d="M 472.341511 581.261115 
+C 468.574901 574.975262 464.236728 569.050067 459.382109 563.560809 
+C 454.527489 558.07155 449.177068 553.041573 443.398823 548.534781 
+L 405.845279 596.682916 
+C 408.663936 598.881351 411.273897 601.334998 413.642004 604.012685 
+C 416.010111 606.690373 418.126293 609.580711 419.963664 612.646981 
+z
+" style="fill: #e0c6e0; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2685"><title>proj-drug-screen: 72,023.06 (5.5%)</title>
+    <path d="M 443.398823 548.534781 
+C 437.956966 544.290359 432.156809 540.526485 426.063737 537.285591 
+C 419.970666 534.044696 413.607663 531.339004 407.04646 529.199018 
+L 388.112419 587.250836 
+C 391.313006 588.294732 394.41691 589.614581 397.38914 591.195506 
+C 400.36137 592.77643 403.190715 594.612466 405.845279 596.682916 
+z
+" style="fill: #ffffd5; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2686"><title>proj-doc-ai: 65,415.99 (5.0%)</title>
+    <path d="M 407.04646 529.199018 
+C 401.087805 527.255558 394.985157 525.785022 388.795288 524.801092 
+C 382.605418 523.817162 376.347583 523.322898 370.08 523.322898 
+L 370.08 584.384436 
+C 373.137358 584.384436 376.18996 584.625541 379.209409 585.105507 
+C 382.228857 585.585473 385.205759 586.302807 388.112419 587.250836 
+z
+" style="fill: #b4cdd7; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_7"/>
+   <g id="matplotlib.axis_8"/>
+   <g id="text_30">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="278.639292" y="629.646997" transform="rotate(-0 278.639292 629.646997)">44.2%</text>
+   </g>
+   <g id="text_31">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="372.215901" y="739.503213" transform="rotate(-0 372.215901 739.503213)">12.4%</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="426.880777" y="720.163384" transform="rotate(-0 426.880777 720.163384)">7.8%</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="453.777214" y="687.055725" transform="rotate(-0 453.777214 687.055725)">6.9%</text>
+   </g>
+   <g id="text_34">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="463.012316" y="649.757317" transform="rotate(-0 463.012316 649.757317)">6.3%</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="457.359584" y="614.461057" transform="rotate(-0 457.359584 614.461057)">6.0%</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="439.735645" y="584.937318" transform="rotate(-0 439.735645 584.937318)">5.9%</text>
+   </g>
+   <g id="text_37">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="413.747315" y="564.442648" transform="rotate(-0 413.747315 564.442648)">5.5%</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="384.677924" y="554.704739" transform="rotate(-0 384.677924 554.704739)">5.0%</text>
+   </g>
+   <g id="text_39">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="370.08" y="503.692128" transform="rotate(-0 370.08 503.692128)">gpu · CPU-hours</text>
+   </g>
+   <g id="legend_4">
+    <g id="patch_18">
+     <path d="M 296.234688 956.216305 
+L 443.925313 956.216305 
+Q 445.925313 956.216305 445.925313 954.216305 
+L 445.925313 801.319821 
+Q 445.925313 799.319821 443.925313 799.319821 
+L 296.234688 799.319821 
+Q 294.234688 799.319821 294.234688 801.319821 
+L 294.234688 954.216305 
+Q 294.234688 956.216305 296.234688 956.216305 
+z
+" style="fill: #ffffff; opacity: 0.8; stroke: #cccccc; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_19">
+     <path d="M 298.234688 813.007321 
+L 318.234688 813.007321 
+L 318.234688 806.007321 
+L 298.234688 806.007321 
+z
+" style="fill: #ffffff; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_40">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="326.234688" y="813.007321" transform="rotate(-0 326.234688 813.007321)">Others (44.2%)</text>
+    </g>
+    <g id="patch_20">
+     <path d="M 298.234688 830.10693 
+L 318.234688 830.10693 
+L 318.234688 823.10693 
+L 298.234688 823.10693 
+z
+" style="fill: #e0c6e0; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_41">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="326.234688" y="830.10693" transform="rotate(-0 326.234688 830.10693)">proj-vision (12.4%)</text>
+    </g>
+    <g id="patch_21">
+     <path d="M 298.234688 847.206539 
+L 318.234688 847.206539 
+L 318.234688 840.206539 
+L 298.234688 840.206539 
+z
+" style="fill: #a1b8c0; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_42">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="326.234688" y="847.206539" transform="rotate(-0 326.234688 847.206539)">proj-nlp (7.8%)</text>
+    </g>
+    <g id="patch_22">
+     <path d="M 298.234688 864.306149 
+L 318.234688 864.306149 
+L 318.234688 857.306149 
+L 298.234688 857.306149 
+z
+" style="fill: #bcdac8; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_43">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="326.234688" y="864.306149" transform="rotate(-0 326.234688 864.306149)">proj-proteins (6.9%)</text>
+    </g>
+    <g id="patch_23">
+     <path d="M 298.234688 881.405758 
+L 318.234688 881.405758 
+L 318.234688 874.405758 
+L 298.234688 874.405758 
+z
+" style="fill: #b4cdd7; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_44">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="326.234688" y="881.405758" transform="rotate(-0 326.234688 881.405758)">proj-speech (6.3%)</text>
+    </g>
+    <g id="patch_24">
+     <path d="M 298.234688 898.505368 
+L 318.234688 898.505368 
+L 318.234688 891.505368 
+L 298.234688 891.505368 
+z
+" style="fill: #ffff9f; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_45">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="326.234688" y="898.505368" transform="rotate(-0 326.234688 898.505368)">proj-graph-ml (6.0%)</text>
+    </g>
+    <g id="patch_25">
+     <path d="M 298.234688 915.604977 
+L 318.234688 915.604977 
+L 318.234688 908.604977 
+L 298.234688 908.604977 
+z
+" style="fill: #e0c6e0; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_46">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="326.234688" y="915.604977" transform="rotate(-0 326.234688 915.604977)">proj-generative (5.9%)</text>
+    </g>
+    <g id="patch_26">
+     <path d="M 298.234688 932.704586 
+L 318.234688 932.704586 
+L 318.234688 925.704586 
+L 298.234688 925.704586 
+z
+" style="fill: #ffffd5; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_47">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="326.234688" y="932.704586" transform="rotate(-0 326.234688 932.704586)">proj-drug-screen (5.5%)</text>
+    </g>
+    <g id="patch_27">
+     <path d="M 298.234688 949.804196 
+L 318.234688 949.804196 
+L 318.234688 942.804196 
+L 298.234688 942.804196 
+z
+" style="fill: #b4cdd7; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_48">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="326.234688" y="949.804196" transform="rotate(-0 326.234688 949.804196)">proj-doc-ai (5.0%)</text>
+    </g>
+   </g>
+  </g>
+  <g id="axes_5">
+   <g id="tt2687"><title>Others: 72,003.78 (44.2%)</title>
+    <path d="M 128.16 1007.221276 
+C 100.305505 1007.221276 73.31303 1016.983517 51.902489 1034.800969 
+C 30.491948 1052.618422 15.988535 1077.388285 10.928323 1104.779289 
+C 5.86811 1132.170294 10.564298 1160.487089 24.195708 1184.778189 
+C 37.827118 1209.069289 59.550042 1227.831209 85.566001 1237.783233 
+L 107.382439 1180.752062 
+C 94.691728 1175.897416 84.09518 1166.74526 77.445711 1154.895943 
+C 70.796243 1143.046626 68.50542 1129.233555 70.973816 1115.872089 
+C 73.442212 1102.510623 80.517048 1090.427764 90.961214 1081.736323 
+C 101.40538 1073.044883 114.572442 1068.282814 128.16 1068.282814 
+z
+" style="fill: #ffffff; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2688"><title>proj-vision: 20,143.41 (12.4%)</title>
+    <path d="M 85.566001 1237.783233 
+C 100.024285 1243.314038 115.422374 1245.976163 130.898335 1245.620592 
+C 146.374296 1245.265021 161.633873 1241.898514 175.822886 1235.709517 
+L 151.410188 1179.740493 
+C 144.488718 1182.759516 137.045022 1184.401714 129.495773 1184.575164 
+C 121.946524 1184.748613 114.435261 1183.450015 107.382439 1180.752062 
+z
+" style="fill: #e0c6e0; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2689"><title>proj-nlp: 12,750.92 (7.8%)</title>
+    <path d="M 175.822886 1235.709517 
+C 184.787852 1231.799158 193.237622 1226.800362 200.981509 1220.825938 
+C 208.725396 1214.851515 215.704705 1207.946746 221.761932 1200.267455 
+L 173.819479 1162.451682 
+C 170.864734 1166.197678 167.460193 1169.565858 163.682687 1172.480211 
+C 159.905182 1175.394564 155.783342 1177.833001 151.410188 1179.740493 
+z
+" style="fill: #a1b8c0; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2690"><title>proj-proteins: 11,257.66 (6.9%)</title>
+    <path d="M 221.761932 1200.267455 
+C 227.108318 1193.489362 231.702678 1186.150546 235.464121 1178.380222 
+C 239.225564 1170.609898 242.131883 1162.453938 244.131906 1154.055945 
+L 184.731662 1139.909482 
+C 183.75604 1144.006064 182.338324 1147.984581 180.503474 1151.774983 
+C 178.668623 1155.565385 176.427472 1159.145295 173.819479 1162.451682 
+z
+" style="fill: #bcdac8; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2691"><title>proj-speech: 10,332.34 (6.3%)</title>
+    <path d="M 244.131906 1154.055945 
+C 245.967257 1146.349407 247.029876 1138.47908 247.303995 1130.561751 
+C 247.578115 1122.644422 247.062372 1114.719447 245.76442 1106.904425 
+L 185.52801 1116.908741 
+C 186.161157 1120.720947 186.412739 1124.586788 186.279022 1128.4489 
+C 186.145305 1132.311011 185.626954 1136.150195 184.731662 1139.909482 
+z
+" style="fill: #b4cdd7; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2692"><title>proj-graph-ml: 9,732.77 (6.0%)</title>
+    <path d="M 245.76442 1106.904425 
+C 244.541901 1099.543583 242.631006 1092.313745 240.056903 1085.310135 
+C 237.4828 1078.306525 234.25684 1071.560025 230.421511 1065.159493 
+L 178.043664 1096.545359 
+C 179.914556 1099.66757 181.488195 1102.958546 182.743855 1106.374941 
+C 183.999515 1109.791336 184.931659 1113.318086 185.52801 1116.908741 
+z
+" style="fill: #ffff9f; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2693"><title>proj-generative: 9,558.63 (5.9%)</title>
+    <path d="M 230.421511 1065.159493 
+C 226.654901 1058.87364 222.316728 1052.948446 217.462109 1047.459187 
+C 212.607489 1041.969929 207.257068 1036.939951 201.478823 1032.43316 
+L 163.925279 1080.581294 
+C 166.743936 1082.779729 169.353897 1085.233377 171.722004 1087.911064 
+C 174.090111 1090.588751 176.206293 1093.47909 178.043664 1096.545359 
+z
+" style="fill: #e0c6e0; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2694"><title>proj-drug-screen: 9,002.88 (5.5%)</title>
+    <path d="M 201.478823 1032.43316 
+C 196.036966 1028.188738 190.236809 1024.424864 184.143737 1021.183969 
+C 178.050666 1017.943074 171.687663 1015.237383 165.12646 1013.097397 
+L 146.192419 1071.149215 
+C 149.393006 1072.19311 152.49691 1073.51296 155.46914 1075.093884 
+C 158.44137 1076.674809 161.270715 1078.510845 163.925279 1080.581294 
+z
+" style="fill: #ffffd5; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2695"><title>proj-doc-ai: 8,177.00 (5.0%)</title>
+    <path d="M 165.12646 1013.097397 
+C 159.167805 1011.153936 153.065157 1009.683401 146.875288 1008.69947 
+C 140.685418 1007.71554 134.427583 1007.221276 128.16 1007.221276 
+L 128.16 1068.282814 
+C 131.217358 1068.282814 134.26996 1068.523919 137.289409 1069.003885 
+C 140.308857 1069.483851 143.285759 1070.201185 146.192419 1071.149215 
+z
+" style="fill: #b4cdd7; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_9"/>
+   <g id="matplotlib.axis_10"/>
+   <g id="text_49">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="36.719292" y="1113.545376" transform="rotate(-0 36.719292 1113.545376)">44.2%</text>
+   </g>
+   <g id="text_50">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="130.295901" y="1223.401592" transform="rotate(-0 130.295901 1223.401592)">12.4%</text>
+   </g>
+   <g id="text_51">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="184.960777" y="1204.061762" transform="rotate(-0 184.960777 1204.061762)">7.8%</text>
+   </g>
+   <g id="text_52">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="211.857214" y="1170.954103" transform="rotate(-0 211.857214 1170.954103)">6.9%</text>
+   </g>
+   <g id="text_53">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="221.092316" y="1133.655696" transform="rotate(-0 221.092316 1133.655696)">6.3%</text>
+   </g>
+   <g id="text_54">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="215.439584" y="1098.359435" transform="rotate(-0 215.439584 1098.359435)">6.0%</text>
+   </g>
+   <g id="text_55">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="197.815645" y="1068.835696" transform="rotate(-0 197.815645 1068.835696)">5.9%</text>
+   </g>
+   <g id="text_56">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="171.827315" y="1048.341026" transform="rotate(-0 171.827315 1048.341026)">5.5%</text>
+   </g>
+   <g id="text_57">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="142.757924" y="1038.603117" transform="rotate(-0 142.757924 1038.603117)">5.0%</text>
+   </g>
+   <g id="text_58">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="128.16" y="987.590507" transform="rotate(-0 128.16 987.590507)">gpu · GPU-hours</text>
+   </g>
+   <g id="legend_5">
+    <g id="patch_28">
+     <path d="M 54.314687 1440.114683 
+L 202.005313 1440.114683 
+Q 204.005313 1440.114683 204.005313 1438.114683 
+L 204.005313 1285.218199 
+Q 204.005313 1283.218199 202.005313 1283.218199 
+L 54.314687 1283.218199 
+Q 52.314687 1283.218199 52.314687 1285.218199 
+L 52.314687 1438.114683 
+Q 52.314687 1440.114683 54.314687 1440.114683 
+z
+" style="fill: #ffffff; opacity: 0.8; stroke: #cccccc; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_29">
+     <path d="M 56.314687 1296.905699 
+L 76.314687 1296.905699 
+L 76.314687 1289.905699 
+L 56.314687 1289.905699 
+z
+" style="fill: #ffffff; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_59">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="84.314687" y="1296.905699" transform="rotate(-0 84.314687 1296.905699)">Others (44.2%)</text>
+    </g>
+    <g id="patch_30">
+     <path d="M 56.314687 1314.005308 
+L 76.314687 1314.005308 
+L 76.314687 1307.005308 
+L 56.314687 1307.005308 
+z
+" style="fill: #e0c6e0; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_60">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="84.314687" y="1314.005308" transform="rotate(-0 84.314687 1314.005308)">proj-vision (12.4%)</text>
+    </g>
+    <g id="patch_31">
+     <path d="M 56.314687 1331.104918 
+L 76.314687 1331.104918 
+L 76.314687 1324.104918 
+L 56.314687 1324.104918 
+z
+" style="fill: #a1b8c0; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_61">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="84.314687" y="1331.104918" transform="rotate(-0 84.314687 1331.104918)">proj-nlp (7.8%)</text>
+    </g>
+    <g id="patch_32">
+     <path d="M 56.314687 1348.204527 
+L 76.314687 1348.204527 
+L 76.314687 1341.204527 
+L 56.314687 1341.204527 
+z
+" style="fill: #bcdac8; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_62">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="84.314687" y="1348.204527" transform="rotate(-0 84.314687 1348.204527)">proj-proteins (6.9%)</text>
+    </g>
+    <g id="patch_33">
+     <path d="M 56.314687 1365.304137 
+L 76.314687 1365.304137 
+L 76.314687 1358.304137 
+L 56.314687 1358.304137 
+z
+" style="fill: #b4cdd7; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_63">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="84.314687" y="1365.304137" transform="rotate(-0 84.314687 1365.304137)">proj-speech (6.3%)</text>
+    </g>
+    <g id="patch_34">
+     <path d="M 56.314687 1382.403746 
+L 76.314687 1382.403746 
+L 76.314687 1375.403746 
+L 56.314687 1375.403746 
+z
+" style="fill: #ffff9f; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_64">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="84.314687" y="1382.403746" transform="rotate(-0 84.314687 1382.403746)">proj-graph-ml (6.0%)</text>
+    </g>
+    <g id="patch_35">
+     <path d="M 56.314687 1399.503355 
+L 76.314687 1399.503355 
+L 76.314687 1392.503355 
+L 56.314687 1392.503355 
+z
+" style="fill: #e0c6e0; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_65">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="84.314687" y="1399.503355" transform="rotate(-0 84.314687 1399.503355)">proj-generative (5.9%)</text>
+    </g>
+    <g id="patch_36">
+     <path d="M 56.314687 1416.602965 
+L 76.314687 1416.602965 
+L 76.314687 1409.602965 
+L 56.314687 1409.602965 
+z
+" style="fill: #ffffd5; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_66">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="84.314687" y="1416.602965" transform="rotate(-0 84.314687 1416.602965)">proj-drug-screen (5.5%)</text>
+    </g>
+    <g id="patch_37">
+     <path d="M 56.314687 1433.702574 
+L 76.314687 1433.702574 
+L 76.314687 1426.702574 
+L 56.314687 1426.702574 
+z
+" style="fill: #b4cdd7; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_67">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="84.314687" y="1433.702574" transform="rotate(-0 84.314687 1433.702574)">proj-doc-ai (5.0%)</text>
+    </g>
+   </g>
+  </g>
+  <g id="axes_6"/>
+ </g>
+</svg>

@@ -1,0 +1,746 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="492.958438pt" height="290.88pt" viewBox="0 0 492.958438 290.88" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-11T12:31:28.926505</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 290.88 
+L 492.958438 290.88 
+L 492.958438 0 
+L 0 0 
+L 0 290.88 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 43.997969 236.850898 
+L 485.758438 236.850898 
+L 485.758438 110.7 
+L 43.997969 110.7 
+L 43.997969 236.850898 
+z
+" style="fill: none"/>
+   </g>
+   <g id="tt1097"><title>2026-06 — Access, Auth &amp; Connectivity: 5 (27.8%)</title>
+    <path d="M 62.404655 236.850898 
+L 99.218027 236.850898 
+L 99.218027 210.303992 
+L 62.404655 210.303992 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt1098"><title>2026-07 — Access, Auth &amp; Connectivity: 3 (17.6%)</title>
+    <path d="M 136.0314 236.850898 
+L 172.844772 236.850898 
+L 172.844772 220.922755 
+L 136.0314 220.922755 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt1099"><title>2026-08 — Access, Auth &amp; Connectivity: 7 (38.9%)</title>
+    <path d="M 209.658145 236.850898 
+L 246.471517 236.850898 
+L 246.471517 199.68523 
+L 209.658145 199.68523 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt1100"><title>2026-09 — Access, Auth &amp; Connectivity: 3 (15.8%)</title>
+    <path d="M 283.284889 236.850898 
+L 320.098262 236.850898 
+L 320.098262 220.922755 
+L 283.284889 220.922755 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt1101"><title>2026-10 — Access, Auth &amp; Connectivity: 5 (31.2%)</title>
+    <path d="M 356.911634 236.850898 
+L 393.725007 236.850898 
+L 393.725007 210.303992 
+L 356.911634 210.303992 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt1102"><title>2026-11 — Access, Auth &amp; Connectivity: 3 (13.6%)</title>
+    <path d="M 430.538379 236.850898 
+L 467.351751 236.850898 
+L 467.351751 220.922755 
+L 430.538379 220.922755 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt1103"><title>2026-06 — GPU &amp; Node Hardware: 0 (0%)</title>
+    <path d="M 62.404655 236.850898 
+L 99.218027 236.850898 
+L 99.218027 236.850898 
+L 62.404655 236.850898 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #f4c28f"/>
+   </g>
+   <g id="tt1104"><title>2026-07 — GPU &amp; Node Hardware: 2 (11.8%)</title>
+    <path d="M 136.0314 220.922755 
+L 172.844772 220.922755 
+L 172.844772 210.303992 
+L 136.0314 210.303992 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #f4c28f"/>
+   </g>
+   <g id="tt1105"><title>2026-08 — GPU &amp; Node Hardware: 2 (11.1%)</title>
+    <path d="M 209.658145 199.68523 
+L 246.471517 199.68523 
+L 246.471517 189.066467 
+L 209.658145 189.066467 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #f4c28f"/>
+   </g>
+   <g id="tt1106"><title>2026-09 — GPU &amp; Node Hardware: 5 (26.3%)</title>
+    <path d="M 283.284889 220.922755 
+L 320.098262 220.922755 
+L 320.098262 194.375848 
+L 283.284889 194.375848 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #f4c28f"/>
+   </g>
+   <g id="tt1107"><title>2026-10 — GPU &amp; Node Hardware: 3 (18.8%)</title>
+    <path d="M 356.911634 210.303992 
+L 393.725007 210.303992 
+L 393.725007 194.375848 
+L 356.911634 194.375848 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #f4c28f"/>
+   </g>
+   <g id="tt1108"><title>2026-11 — GPU &amp; Node Hardware: 3 (13.6%)</title>
+    <path d="M 430.538379 220.922755 
+L 467.351751 220.922755 
+L 467.351751 204.994611 
+L 430.538379 204.994611 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #f4c28f"/>
+   </g>
+   <g id="tt1109"><title>2026-06 — Interactive Apps &amp; OOD: 4 (22.2%)</title>
+    <path d="M 62.404655 210.303992 
+L 99.218027 210.303992 
+L 99.218027 189.066467 
+L 62.404655 189.066467 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #c9a7eb"/>
+   </g>
+   <g id="tt1110"><title>2026-07 — Interactive Apps &amp; OOD: 4 (23.5%)</title>
+    <path d="M 136.0314 210.303992 
+L 172.844772 210.303992 
+L 172.844772 189.066467 
+L 136.0314 189.066467 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #c9a7eb"/>
+   </g>
+   <g id="tt1111"><title>2026-08 — Interactive Apps &amp; OOD: 2 (11.1%)</title>
+    <path d="M 209.658145 189.066467 
+L 246.471517 189.066467 
+L 246.471517 178.447705 
+L 209.658145 178.447705 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #c9a7eb"/>
+   </g>
+   <g id="tt1112"><title>2026-09 — Interactive Apps &amp; OOD: 1 (5.3%)</title>
+    <path d="M 283.284889 194.375848 
+L 320.098262 194.375848 
+L 320.098262 189.066467 
+L 283.284889 189.066467 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #c9a7eb"/>
+   </g>
+   <g id="tt1113"><title>2026-10 — Interactive Apps &amp; OOD: 1 (6.2%)</title>
+    <path d="M 356.911634 194.375848 
+L 393.725007 194.375848 
+L 393.725007 189.066467 
+L 356.911634 189.066467 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #c9a7eb"/>
+   </g>
+   <g id="tt1114"><title>2026-11 — Interactive Apps &amp; OOD: 4 (18.2%)</title>
+    <path d="M 430.538379 204.994611 
+L 467.351751 204.994611 
+L 467.351751 183.757086 
+L 430.538379 183.757086 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #c9a7eb"/>
+   </g>
+   <g id="tt1115"><title>2026-06 — Other: 1 (5.6%)</title>
+    <path d="M 62.404655 189.066467 
+L 99.218027 189.066467 
+L 99.218027 183.757086 
+L 62.404655 183.757086 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #b8e096"/>
+   </g>
+   <g id="tt1116"><title>2026-07 — Other: 2 (11.8%)</title>
+    <path d="M 136.0314 189.066467 
+L 172.844772 189.066467 
+L 172.844772 178.447705 
+L 136.0314 178.447705 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #b8e096"/>
+   </g>
+   <g id="tt1117"><title>2026-08 — Other: 1 (5.6%)</title>
+    <path d="M 209.658145 178.447705 
+L 246.471517 178.447705 
+L 246.471517 173.138323 
+L 209.658145 173.138323 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #b8e096"/>
+   </g>
+   <g id="tt1118"><title>2026-09 — Other: 1 (5.3%)</title>
+    <path d="M 283.284889 189.066467 
+L 320.098262 189.066467 
+L 320.098262 183.757086 
+L 283.284889 183.757086 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #b8e096"/>
+   </g>
+   <g id="tt1119"><title>2026-10 — Other: 2 (12.5%)</title>
+    <path d="M 356.911634 189.066467 
+L 393.725007 189.066467 
+L 393.725007 178.447705 
+L 356.911634 178.447705 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #b8e096"/>
+   </g>
+   <g id="tt1120"><title>2026-11 — Other: 1 (4.5%)</title>
+    <path d="M 430.538379 183.757086 
+L 467.351751 183.757086 
+L 467.351751 178.447705 
+L 430.538379 178.447705 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #b8e096"/>
+   </g>
+   <g id="tt1121"><title>2026-06 — Platform &amp; Login Nodes: 0 (0%)</title>
+    <path d="M 62.404655 236.850898 
+L 99.218027 236.850898 
+L 99.218027 236.850898 
+L 62.404655 236.850898 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #a8e6cf"/>
+   </g>
+   <g id="tt1122"><title>2026-07 — Platform &amp; Login Nodes: 1 (5.9%)</title>
+    <path d="M 136.0314 178.447705 
+L 172.844772 178.447705 
+L 172.844772 173.138323 
+L 136.0314 173.138323 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #a8e6cf"/>
+   </g>
+   <g id="tt1123"><title>2026-08 — Platform &amp; Login Nodes: 1 (5.6%)</title>
+    <path d="M 209.658145 173.138323 
+L 246.471517 173.138323 
+L 246.471517 167.828942 
+L 209.658145 167.828942 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #a8e6cf"/>
+   </g>
+   <g id="tt1124"><title>2026-09 — Platform &amp; Login Nodes: 0 (0%)</title>
+    <path d="M 283.284889 236.850898 
+L 320.098262 236.850898 
+L 320.098262 236.850898 
+L 283.284889 236.850898 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #a8e6cf"/>
+   </g>
+   <g id="tt1125"><title>2026-10 — Platform &amp; Login Nodes: 1 (6.2%)</title>
+    <path d="M 356.911634 178.447705 
+L 393.725007 178.447705 
+L 393.725007 173.138323 
+L 356.911634 173.138323 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #a8e6cf"/>
+   </g>
+   <g id="tt1126"><title>2026-11 — Platform &amp; Login Nodes: 2 (9.1%)</title>
+    <path d="M 430.538379 178.447705 
+L 467.351751 178.447705 
+L 467.351751 167.828942 
+L 430.538379 167.828942 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #a8e6cf"/>
+   </g>
+   <g id="tt1127"><title>2026-06 — Scientific Software &amp; Licensing: 3 (16.7%)</title>
+    <path d="M 62.404655 183.757086 
+L 99.218027 183.757086 
+L 99.218027 167.828942 
+L 62.404655 167.828942 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #f7b7a3"/>
+   </g>
+   <g id="tt1128"><title>2026-07 — Scientific Software &amp; Licensing: 1 (5.9%)</title>
+    <path d="M 136.0314 173.138323 
+L 172.844772 173.138323 
+L 172.844772 167.828942 
+L 136.0314 167.828942 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #f7b7a3"/>
+   </g>
+   <g id="tt1129"><title>2026-08 — Scientific Software &amp; Licensing: 2 (11.1%)</title>
+    <path d="M 209.658145 167.828942 
+L 246.471517 167.828942 
+L 246.471517 157.21018 
+L 209.658145 157.21018 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #f7b7a3"/>
+   </g>
+   <g id="tt1130"><title>2026-09 — Scientific Software &amp; Licensing: 2 (10.5%)</title>
+    <path d="M 283.284889 183.757086 
+L 320.098262 183.757086 
+L 320.098262 173.138323 
+L 283.284889 173.138323 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #f7b7a3"/>
+   </g>
+   <g id="tt1131"><title>2026-10 — Scientific Software &amp; Licensing: 1 (6.2%)</title>
+    <path d="M 356.911634 173.138323 
+L 393.725007 173.138323 
+L 393.725007 167.828942 
+L 356.911634 167.828942 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #f7b7a3"/>
+   </g>
+   <g id="tt1132"><title>2026-11 — Scientific Software &amp; Licensing: 6 (27.3%)</title>
+    <path d="M 430.538379 167.828942 
+L 467.351751 167.828942 
+L 467.351751 135.972655 
+L 430.538379 135.972655 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #f7b7a3"/>
+   </g>
+   <g id="tt1133"><title>2026-06 — Slurm &amp; Job Scheduling: 3 (16.7%)</title>
+    <path d="M 62.404655 167.828942 
+L 99.218027 167.828942 
+L 99.218027 151.900798 
+L 62.404655 151.900798 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #d5c6e0"/>
+   </g>
+   <g id="tt1134"><title>2026-07 — Slurm &amp; Job Scheduling: 0 (0%)</title>
+    <path d="M 136.0314 236.850898 
+L 172.844772 236.850898 
+L 172.844772 236.850898 
+L 136.0314 236.850898 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #d5c6e0"/>
+   </g>
+   <g id="tt1135"><title>2026-08 — Slurm &amp; Job Scheduling: 1 (5.6%)</title>
+    <path d="M 209.658145 157.21018 
+L 246.471517 157.21018 
+L 246.471517 151.900798 
+L 209.658145 151.900798 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #d5c6e0"/>
+   </g>
+   <g id="tt1136"><title>2026-09 — Slurm &amp; Job Scheduling: 5 (26.3%)</title>
+    <path d="M 283.284889 173.138323 
+L 320.098262 173.138323 
+L 320.098262 146.591417 
+L 283.284889 146.591417 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #d5c6e0"/>
+   </g>
+   <g id="tt1137"><title>2026-10 — Slurm &amp; Job Scheduling: 3 (18.8%)</title>
+    <path d="M 356.911634 167.828942 
+L 393.725007 167.828942 
+L 393.725007 151.900798 
+L 356.911634 151.900798 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #d5c6e0"/>
+   </g>
+   <g id="tt1138"><title>2026-11 — Slurm &amp; Job Scheduling: 2 (9.1%)</title>
+    <path d="M 430.538379 135.972655 
+L 467.351751 135.972655 
+L 467.351751 125.353892 
+L 430.538379 125.353892 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #d5c6e0"/>
+   </g>
+   <g id="tt1139"><title>2026-06 — Storage &amp; Quota: 2 (11.1%)</title>
+    <path d="M 62.404655 151.900798 
+L 99.218027 151.900798 
+L 99.218027 141.282036 
+L 62.404655 141.282036 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #b8e0d2"/>
+   </g>
+   <g id="tt1140"><title>2026-07 — Storage &amp; Quota: 4 (23.5%)</title>
+    <path d="M 136.0314 167.828942 
+L 172.844772 167.828942 
+L 172.844772 146.591417 
+L 136.0314 146.591417 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #b8e0d2"/>
+   </g>
+   <g id="tt1141"><title>2026-08 — Storage &amp; Quota: 2 (11.1%)</title>
+    <path d="M 209.658145 151.900798 
+L 246.471517 151.900798 
+L 246.471517 141.282036 
+L 209.658145 141.282036 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #b8e0d2"/>
+   </g>
+   <g id="tt1142"><title>2026-09 — Storage &amp; Quota: 2 (10.5%)</title>
+    <path d="M 283.284889 146.591417 
+L 320.098262 146.591417 
+L 320.098262 135.972655 
+L 283.284889 135.972655 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #b8e0d2"/>
+   </g>
+   <g id="tt1143"><title>2026-10 — Storage &amp; Quota: 0 (0%)</title>
+    <path d="M 356.911634 236.850898 
+L 393.725007 236.850898 
+L 393.725007 236.850898 
+L 356.911634 236.850898 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #b8e0d2"/>
+   </g>
+   <g id="tt1144"><title>2026-11 — Storage &amp; Quota: 1 (4.5%)</title>
+    <path d="M 430.538379 125.353892 
+L 467.351751 125.353892 
+L 467.351751 120.044511 
+L 430.538379 120.044511 
+z
+" clip-path="url(#p3237af1e4c)" style="fill: #b8e0d2"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m88ab9aa675" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m88ab9aa675" x="80.811341" y="236.850898" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="80.811341" y="254.507148" transform="rotate(-0 80.811341 254.507148)">2026-06</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m88ab9aa675" x="154.438086" y="236.850898" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="154.438086" y="254.507148" transform="rotate(-0 154.438086 254.507148)">2026-07</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m88ab9aa675" x="228.064831" y="236.850898" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="228.064831" y="254.507148" transform="rotate(-0 228.064831 254.507148)">2026-08</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m88ab9aa675" x="301.691576" y="236.850898" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="301.691576" y="254.507148" transform="rotate(-0 301.691576 254.507148)">2026-09</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m88ab9aa675" x="375.31832" y="236.850898" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="375.31832" y="254.507148" transform="rotate(-0 375.31832 254.507148)">2026-10</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m88ab9aa675" x="448.945065" y="236.850898" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="448.945065" y="254.507148" transform="rotate(-0 448.945065 254.507148)">2026-11</text>
+     </g>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 12px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="264.878203" y="280.785469" transform="rotate(-0 264.878203 280.785469)">Closed Month</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_7">
+      <path d="M 43.997969 236.850898 
+L 485.758438 236.850898 
+" clip-path="url(#p3237af1e4c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_8">
+      <defs>
+       <path id="m58119312a6" d="M 0 0 
+L -3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m58119312a6" x="43.997969" y="236.850898" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="36.997969" y="242.179023" transform="rotate(-0 36.997969 242.179023)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_9">
+      <path d="M 43.997969 220.922755 
+L 485.758438 220.922755 
+" clip-path="url(#p3237af1e4c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m58119312a6" x="43.997969" y="220.922755" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="36.997969" y="226.25088" transform="rotate(-0 36.997969 226.25088)">3</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_11">
+      <path d="M 43.997969 204.994611 
+L 485.758438 204.994611 
+" clip-path="url(#p3237af1e4c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m58119312a6" x="43.997969" y="204.994611" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="36.997969" y="210.322736" transform="rotate(-0 36.997969 210.322736)">6</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_13">
+      <path d="M 43.997969 189.066467 
+L 485.758438 189.066467 
+" clip-path="url(#p3237af1e4c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m58119312a6" x="43.997969" y="189.066467" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="36.997969" y="194.394592" transform="rotate(-0 36.997969 194.394592)">9</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_15">
+      <path d="M 43.997969 173.138323 
+L 485.758438 173.138323 
+" clip-path="url(#p3237af1e4c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m58119312a6" x="43.997969" y="173.138323" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="36.997969" y="178.466448" transform="rotate(-0 36.997969 178.466448)">12</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_17">
+      <path d="M 43.997969 157.21018 
+L 485.758438 157.21018 
+" clip-path="url(#p3237af1e4c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m58119312a6" x="43.997969" y="157.21018" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="36.997969" y="162.538305" transform="rotate(-0 36.997969 162.538305)">15</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_19">
+      <path d="M 43.997969 141.282036 
+L 485.758438 141.282036 
+" clip-path="url(#p3237af1e4c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#m58119312a6" x="43.997969" y="141.282036" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="36.997969" y="146.610161" transform="rotate(-0 36.997969 146.610161)">18</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_21">
+      <path d="M 43.997969 125.353892 
+L 485.758438 125.353892 
+" clip-path="url(#p3237af1e4c)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#m58119312a6" x="43.997969" y="125.353892" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="36.997969" y="130.682017" transform="rotate(-0 36.997969 130.682017)">21</text>
+     </g>
+    </g>
+    <g id="text_16">
+     <text style="font-size: 12px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="18.825" y="173.775449" transform="rotate(-90 18.825 173.775449)">Closed incidents</text>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 43.997969 236.850898 
+L 43.997969 110.7 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 485.758438 236.850898 
+L 485.758438 110.7 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 43.997969 236.850898 
+L 485.758438 236.850898 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 43.997969 110.7 
+L 485.758438 110.7 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 16px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="264.878203" y="22.7" transform="rotate(-0 264.878203 22.7)">Closed incidents by month &amp; category</text>
+   </g>
+   <g id="legend_1">
+    <g id="patch_7">
+     <path d="M 86.783844 48.014147 
+L 106.775844 48.014147 
+L 106.775844 41.016947 
+L 86.783844 41.016947 
+z
+" style="fill: #a7c7e7"/>
+    </g>
+    <g id="text_18">
+     <text style="font-size: 9.996px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="114.772644" y="48.014147" transform="rotate(-0 114.772644 48.014147)">Access, Auth &amp; Connectivity</text>
+    </g>
+    <g id="patch_8">
+     <path d="M 86.783844 65.106916 
+L 106.775844 65.106916 
+L 106.775844 58.109716 
+L 86.783844 58.109716 
+z
+" style="fill: #f4c28f"/>
+    </g>
+    <g id="text_19">
+     <text style="font-size: 9.996px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="114.772644" y="65.106916" transform="rotate(-0 114.772644 65.106916)">GPU &amp; Node Hardware</text>
+    </g>
+    <g id="patch_9">
+     <path d="M 86.783844 82.199686 
+L 106.775844 82.199686 
+L 106.775844 75.202486 
+L 86.783844 75.202486 
+z
+" style="fill: #c9a7eb"/>
+    </g>
+    <g id="text_20">
+     <text style="font-size: 9.996px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="114.772644" y="82.199686" transform="rotate(-0 114.772644 82.199686)">Interactive Apps &amp; OOD</text>
+    </g>
+    <g id="patch_10">
+     <path d="M 86.783844 99.292455 
+L 106.775844 99.292455 
+L 106.775844 92.295255 
+L 86.783844 92.295255 
+z
+" style="fill: #b8e096"/>
+    </g>
+    <g id="text_21">
+     <text style="font-size: 9.996px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="114.772644" y="99.292455" transform="rotate(-0 114.772644 99.292455)">Other</text>
+    </g>
+    <g id="patch_11">
+     <path d="M 268.661064 48.014147 
+L 288.653064 48.014147 
+L 288.653064 41.016947 
+L 268.661064 41.016947 
+z
+" style="fill: #a8e6cf"/>
+    </g>
+    <g id="text_22">
+     <text style="font-size: 9.996px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="296.649864" y="48.014147" transform="rotate(-0 296.649864 48.014147)">Platform &amp; Login Nodes</text>
+    </g>
+    <g id="patch_12">
+     <path d="M 268.661064 65.106916 
+L 288.653064 65.106916 
+L 288.653064 58.109716 
+L 268.661064 58.109716 
+z
+" style="fill: #f7b7a3"/>
+    </g>
+    <g id="text_23">
+     <text style="font-size: 9.996px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="296.649864" y="65.106916" transform="rotate(-0 296.649864 65.106916)">Scientific Software &amp; Licensing</text>
+    </g>
+    <g id="patch_13">
+     <path d="M 268.661064 82.199686 
+L 288.653064 82.199686 
+L 288.653064 75.202486 
+L 268.661064 75.202486 
+z
+" style="fill: #d5c6e0"/>
+    </g>
+    <g id="text_24">
+     <text style="font-size: 9.996px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="296.649864" y="82.199686" transform="rotate(-0 296.649864 82.199686)">Slurm &amp; Job Scheduling</text>
+    </g>
+    <g id="patch_14">
+     <path d="M 268.661064 99.292455 
+L 288.653064 99.292455 
+L 288.653064 92.295255 
+L 268.661064 92.295255 
+z
+" style="fill: #b8e0d2"/>
+    </g>
+    <g id="text_25">
+     <text style="font-size: 9.996px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="296.649864" y="99.292455" transform="rotate(-0 296.649864 99.292455)">Storage &amp; Quota</text>
+    </g>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p3237af1e4c">
+   <rect x="43.997969" y="110.7" width="441.760469" height="126.150898"/>
+  </clipPath>
+ </defs>
+</svg>

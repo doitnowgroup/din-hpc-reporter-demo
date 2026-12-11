@@ -1,0 +1,3694 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="494.407188pt" height="302.979609pt" viewBox="0 0 494.407188 302.979609" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-11T12:31:38.095803</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 302.979609 
+L 494.407188 302.979609 
+L 494.407188 0 
+L 0 0 
+L 0 302.979609 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 63.165469 236.850898 
+L 487.207188 236.850898 
+L 487.207188 56.7 
+L 63.165469 56.7 
+L 63.165469 236.850898 
+z
+" style="fill: none"/>
+   </g>
+   <g id="tt2116"><title>proj-genomics: 3,246.89</title>
+    <path d="M 66.873532 236.850898 
+L 67.392143 236.850898 
+L 67.392143 110.378771 
+L 66.873532 110.378771 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2117"><title>proj-cfd: 2,082.60</title>
+    <path d="M 67.910753 236.850898 
+L 68.429363 236.850898 
+L 68.429363 155.729932 
+L 67.910753 155.729932 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2118"><title>proj-air-quality: 2,020.73</title>
+    <path d="M 68.947974 236.850898 
+L 69.466584 236.850898 
+L 69.466584 158.139879 
+L 68.947974 158.139879 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2119"><title>proj-climate: 2,003.22</title>
+    <path d="M 69.985194 236.850898 
+L 70.503805 236.850898 
+L 70.503805 158.821924 
+L 69.985194 158.821924 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2120"><title>proj-crispr: 2,000.18</title>
+    <path d="M 71.022415 236.850898 
+L 71.541025 236.850898 
+L 71.541025 158.940338 
+L 71.022415 158.940338 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2121"><title>proj-robotics: 1,113.71</title>
+    <path d="M 72.059636 236.850898 
+L 72.578246 236.850898 
+L 72.578246 193.469917 
+L 72.059636 193.469917 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2122"><title>proj-materials: 1,084.78</title>
+    <path d="M 73.096856 236.850898 
+L 73.615466 236.850898 
+L 73.615466 194.596792 
+L 73.096856 194.596792 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2123"><title>proj-polymers: 915.46</title>
+    <path d="M 74.134077 236.850898 
+L 74.652687 236.850898 
+L 74.652687 201.192107 
+L 74.134077 201.192107 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2124"><title>proj-vision: 863.59</title>
+    <path d="M 75.171297 236.850898 
+L 75.689908 236.850898 
+L 75.689908 203.212535 
+L 75.171297 203.212535 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2125"><title>proj-hydrology: 706.25</title>
+    <path d="M 76.208518 236.850898 
+L 76.727128 236.850898 
+L 76.727128 209.341208 
+L 76.208518 209.341208 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2126"><title>proj-electronics: 659.60</title>
+    <path d="M 77.245739 236.850898 
+L 77.764349 236.850898 
+L 77.764349 211.158308 
+L 77.245739 211.158308 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2127"><title>proj-crash-sim: 597.81</title>
+    <path d="M 78.282959 236.850898 
+L 78.80157 236.850898 
+L 78.80157 213.565138 
+L 78.282959 213.565138 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2128"><title>proj-nlp: 544.96</title>
+    <path d="M 79.32018 236.850898 
+L 79.83879 236.850898 
+L 79.83879 215.623739 
+L 79.32018 215.623739 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2129"><title>proj-cell-models: 543.08</title>
+    <path d="M 80.3574 236.850898 
+L 80.876011 236.850898 
+L 80.876011 215.696969 
+L 80.3574 215.696969 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2130"><title>proj-single-cell: 535.15</title>
+    <path d="M 81.394621 236.850898 
+L 81.913231 236.850898 
+L 81.913231 216.005856 
+L 81.394621 216.005856 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2131"><title>proj-soil: 522.70</title>
+    <path d="M 82.431842 236.850898 
+L 82.950452 236.850898 
+L 82.950452 216.490806 
+L 82.431842 216.490806 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2132"><title>proj-ocean: 506.22</title>
+    <path d="M 83.469062 236.850898 
+L 83.987673 236.850898 
+L 83.987673 217.132731 
+L 83.469062 217.132731 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2133"><title>proj-biomarkers: 441.56</title>
+    <path d="M 84.506283 236.850898 
+L 85.024893 236.850898 
+L 85.024893 219.651353 
+L 84.506283 219.651353 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2134"><title>proj-coatings: 372.68</title>
+    <path d="M 85.543504 236.850898 
+L 86.062114 236.850898 
+L 86.062114 222.334351 
+L 85.543504 222.334351 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2135"><title>proj-catalysis: 357.23</title>
+    <path d="M 86.580724 236.850898 
+L 87.099334 236.850898 
+L 87.099334 222.936156 
+L 86.580724 222.936156 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2136"><title>proj-metabolomics: 351.37</title>
+    <path d="M 87.617945 236.850898 
+L 88.136555 236.850898 
+L 88.136555 223.164413 
+L 87.617945 223.164413 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2137"><title>proj-pharmacokinetics: 350.42</title>
+    <path d="M 88.655165 236.850898 
+L 89.173776 236.850898 
+L 89.173776 223.201418 
+L 88.655165 223.201418 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2138"><title>proj-epigenetics: 340.42</title>
+    <path d="M 89.692386 236.850898 
+L 90.210996 236.850898 
+L 90.210996 223.590935 
+L 89.692386 223.590935 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2139"><title>proj-recsys: 334.43</title>
+    <path d="M 90.729607 236.850898 
+L 91.248217 236.850898 
+L 91.248217 223.824256 
+L 90.729607 223.824256 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2140"><title>proj-toxicology: 334.19</title>
+    <path d="M 91.766827 236.850898 
+L 92.285438 236.850898 
+L 92.285438 223.833605 
+L 91.766827 223.833605 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2141"><title>proj-glaciers: 319.21</title>
+    <path d="M 92.804048 236.850898 
+L 93.322658 236.850898 
+L 93.322658 224.417102 
+L 92.804048 224.417102 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2142"><title>proj-energy-grid: 309.66</title>
+    <path d="M 93.841268 236.850898 
+L 94.359879 236.850898 
+L 94.359879 224.789092 
+L 93.841268 224.789092 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2143"><title>proj-proteins: 273.52</title>
+    <path d="M 94.878489 236.850898 
+L 95.397099 236.850898 
+L 95.397099 226.196809 
+L 94.878489 226.196809 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2144"><title>proj-wildfire: 270.54</title>
+    <path d="M 95.91571 236.850898 
+L 96.43432 236.850898 
+L 96.43432 226.312885 
+L 95.91571 226.312885 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2145"><title>proj-clinical-stats: 257.26</title>
+    <path d="M 96.95293 236.850898 
+L 97.471541 236.850898 
+L 97.471541 226.830165 
+L 96.95293 226.830165 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2146"><title>proj-displays: 250.38</title>
+    <path d="M 97.990151 236.850898 
+L 98.508761 236.850898 
+L 98.508761 227.098153 
+L 97.990151 227.098153 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2147"><title>proj-volcanology: 242.34</title>
+    <path d="M 99.027372 236.850898 
+L 99.545982 236.850898 
+L 99.545982 227.411325 
+L 99.027372 227.411325 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2148"><title>proj-vaccines: 242.03</title>
+    <path d="M 100.064592 236.850898 
+L 100.583203 236.850898 
+L 100.583203 227.4234 
+L 100.064592 227.4234 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2149"><title>proj-biodiversity: 234.32</title>
+    <path d="M 101.101813 236.850898 
+L 101.620423 236.850898 
+L 101.620423 227.723719 
+L 101.101813 227.723719 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2150"><title>proj-acoustics: 224.64</title>
+    <path d="M 102.139033 236.850898 
+L 102.657644 236.850898 
+L 102.657644 228.100772 
+L 102.139033 228.100772 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2151"><title>proj-seismic: 221.93</title>
+    <path d="M 103.176254 236.850898 
+L 103.694864 236.850898 
+L 103.694864 228.206331 
+L 103.176254 228.206331 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2152"><title>proj-speech: 211.30</title>
+    <path d="M 104.213475 236.850898 
+L 104.732085 236.850898 
+L 104.732085 228.620388 
+L 104.213475 228.620388 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2153"><title>proj-structures: 208.85</title>
+    <path d="M 105.250695 236.850898 
+L 105.769306 236.850898 
+L 105.769306 228.71582 
+L 105.250695 228.71582 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2154"><title>proj-agriculture: 208.43</title>
+    <path d="M 106.287916 236.850898 
+L 106.806526 236.850898 
+L 106.806526 228.73218 
+L 106.287916 228.73218 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2155"><title>proj-microbiome: 200.92</title>
+    <path d="M 107.325137 236.850898 
+L 107.843747 236.850898 
+L 107.843747 229.024708 
+L 107.325137 229.024708 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2156"><title>proj-generative: 190.38</title>
+    <path d="M 108.362357 236.850898 
+L 108.880967 236.850898 
+L 108.880967 229.43526 
+L 108.362357 229.43526 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2157"><title>proj-remote-sensing: 185.04</title>
+    <path d="M 109.399578 236.850898 
+L 109.918188 236.850898 
+L 109.918188 229.643262 
+L 109.399578 229.643262 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2158"><title>proj-paleoclimate: 143.62</title>
+    <path d="M 110.436798 236.850898 
+L 110.955409 236.850898 
+L 110.955409 231.256645 
+L 110.436798 231.256645 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2159"><title>proj-retrieval: 141.89</title>
+    <path d="M 111.474019 236.850898 
+L 111.992629 236.850898 
+L 111.992629 231.324031 
+L 111.474019 231.324031 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2160"><title>proj-imaging: 138.70</title>
+    <path d="M 112.51124 236.850898 
+L 113.02985 236.850898 
+L 113.02985 231.448287 
+L 112.51124 231.448287 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2161"><title>proj-process-sim: 138.68</title>
+    <path d="M 113.54846 236.850898 
+L 114.067071 236.850898 
+L 114.067071 231.449066 
+L 113.54846 231.449066 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2162"><title>proj-graph-ml: 127</title>
+    <path d="M 114.585681 236.850898 
+L 115.104291 236.850898 
+L 115.104291 231.904023 
+L 114.585681 231.904023 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2163"><title>proj-drug-screen: 125.36</title>
+    <path d="M 115.622901 236.850898 
+L 116.141512 236.850898 
+L 116.141512 231.967904 
+L 115.622901 231.967904 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2164"><title>proj-doc-ai: 122.20</title>
+    <path d="M 116.660122 236.850898 
+L 117.178732 236.850898 
+L 117.178732 232.090992 
+L 116.660122 232.090992 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2165"><title>proj-thermal: 120.77</title>
+    <path d="M 117.697343 236.850898 
+L 118.215953 236.850898 
+L 118.215953 232.146693 
+L 117.697343 232.146693 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2166"><title>proj-weather: 108.41</title>
+    <path d="M 118.734563 236.850898 
+L 119.253174 236.850898 
+L 119.253174 232.628137 
+L 118.734563 232.628137 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2167"><title>proj-phylogenetics: 95.07</title>
+    <path d="M 119.771784 236.850898 
+L 120.290394 236.850898 
+L 120.290394 233.147753 
+L 119.771784 233.147753 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2168"><title>proj-manufacturing: 94.26</title>
+    <path d="M 120.809005 236.850898 
+L 121.327615 236.850898 
+L 121.327615 233.179304 
+L 120.809005 233.179304 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2169"><title>proj-carbon-capture: 66.72</title>
+    <path d="M 121.846225 236.850898 
+L 122.364835 236.850898 
+L 122.364835 234.252036 
+L 121.846225 234.252036 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2170"><title>proj-code-models: 64.11</title>
+    <path d="M 122.883446 236.850898 
+L 123.402056 236.850898 
+L 123.402056 234.3537 
+L 122.883446 234.3537 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2171"><title>proj-batteries: 61.06</title>
+    <path d="M 123.920666 236.850898 
+L 124.439277 236.850898 
+L 124.439277 234.472503 
+L 123.920666 234.472503 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2172"><title>proj-edge-ai: 60.68</title>
+    <path d="M 124.957887 236.850898 
+L 125.476497 236.850898 
+L 125.476497 234.487305 
+L 124.957887 234.487305 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2173"><title>proj-sensors: 58.79</title>
+    <path d="M 125.995108 236.850898 
+L 126.513718 236.850898 
+L 126.513718 234.560924 
+L 125.995108 234.560924 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2174"><title>proj-anomaly: 58.41</title>
+    <path d="M 127.032328 236.850898 
+L 127.550939 236.850898 
+L 127.550939 234.575725 
+L 127.032328 234.575725 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2175"><title>proj-translation: 46.20</title>
+    <path d="M 128.069549 236.850898 
+L 128.588159 236.850898 
+L 128.588159 235.051326 
+L 128.069549 235.051326 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2176"><title>proj-antibodies: 37.35</title>
+    <path d="M 129.106769 236.850898 
+L 129.62538 236.850898 
+L 129.62538 235.39605 
+L 129.106769 235.39605 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2177"><title>proj-benchmark: 36.23</title>
+    <path d="M 130.14399 236.850898 
+L 130.6626 236.850898 
+L 130.6626 235.439676 
+L 130.14399 235.439676 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2178"><title>proj-proteomics: 31.11</title>
+    <path d="M 131.181211 236.850898 
+L 131.699821 236.850898 
+L 131.699821 235.639109 
+L 131.181211 235.639109 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2179"><title>proj-safety: 28.96</title>
+    <path d="M 132.218431 236.850898 
+L 132.737042 236.850898 
+L 132.737042 235.722855 
+L 132.218431 235.722855 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2180"><title>proj-reinforcement: 25.27</title>
+    <path d="M 133.255652 236.850898 
+L 133.774262 236.850898 
+L 133.774262 235.866587 
+L 133.255652 235.866587 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2181"><title>proj-multimodal: 24.74</title>
+    <path d="M 134.292873 236.850898 
+L 134.811483 236.850898 
+L 134.811483 235.887232 
+L 134.292873 235.887232 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2182"><title>proj-geochem: 22.24</title>
+    <path d="M 135.330093 236.850898 
+L 135.848703 236.850898 
+L 135.848703 235.984611 
+L 135.330093 235.984611 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2183"><title>proj-tabular: 21.13</title>
+    <path d="M 136.367314 236.850898 
+L 136.885924 236.850898 
+L 136.885924 236.027847 
+L 136.367314 236.027847 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2184"><title>proj-coastal: 18.85</title>
+    <path d="M 137.404534 236.850898 
+L 137.923145 236.850898 
+L 137.923145 236.116657 
+L 137.404534 236.116657 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2185"><title>proj-forecasting: 17.68</title>
+    <path d="M 138.441755 236.850898 
+L 138.960365 236.850898 
+L 138.960365 236.162231 
+L 138.441755 236.162231 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2186"><title>proj-mlops: 4.86</title>
+    <path d="M 139.478976 236.850898 
+L 139.997586 236.850898 
+L 139.997586 236.661593 
+L 139.478976 236.661593 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2187"><title>proj-optics: 1.81</title>
+    <path d="M 140.516196 236.850898 
+L 141.034807 236.850898 
+L 141.034807 236.780396 
+L 140.516196 236.780396 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2188"><title>proj-genomics: 3,169.47</title>
+    <path d="M 66.873532 236.850898 
+L 67.392143 236.850898 
+L 67.392143 113.394417 
+L 66.873532 113.394417 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2189"><title>proj-climate: 3,026.44</title>
+    <path d="M 69.985194 236.850898 
+L 70.503805 236.850898 
+L 70.503805 118.965689 
+L 69.985194 118.965689 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2190"><title>proj-crispr: 2,360.51</title>
+    <path d="M 71.022415 236.850898 
+L 71.541025 236.850898 
+L 71.541025 144.904845 
+L 71.022415 144.904845 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2191"><title>proj-cfd: 2,283.40</title>
+    <path d="M 67.910753 236.850898 
+L 68.429363 236.850898 
+L 68.429363 147.908416 
+L 67.910753 147.908416 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2192"><title>proj-electronics: 1,354.38</title>
+    <path d="M 77.245739 236.850898 
+L 77.764349 236.850898 
+L 77.764349 184.095394 
+L 77.245739 184.095394 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2193"><title>proj-soil: 843.24</title>
+    <path d="M 82.431842 236.850898 
+L 82.950452 236.850898 
+L 82.950452 204.005204 
+L 82.431842 204.005204 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2194"><title>proj-materials: 808.16</title>
+    <path d="M 73.096856 236.850898 
+L 73.615466 236.850898 
+L 73.615466 205.371632 
+L 73.096856 205.371632 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2195"><title>proj-hydrology: 797.91</title>
+    <path d="M 76.208518 236.850898 
+L 76.727128 236.850898 
+L 76.727128 205.770888 
+L 76.208518 205.770888 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2196"><title>proj-single-cell: 775.89</title>
+    <path d="M 81.394621 236.850898 
+L 81.913231 236.850898 
+L 81.913231 206.628606 
+L 81.394621 206.628606 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2197"><title>proj-polymers: 644.52</title>
+    <path d="M 74.134077 236.850898 
+L 74.652687 236.850898 
+L 74.652687 211.745701 
+L 74.134077 211.745701 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2198"><title>proj-proteins: 630.38</title>
+    <path d="M 94.878489 236.850898 
+L 95.397099 236.850898 
+L 95.397099 212.296479 
+L 94.878489 212.296479 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2199"><title>proj-biomarkers: 598.09</title>
+    <path d="M 84.506283 236.850898 
+L 85.024893 236.850898 
+L 85.024893 213.554232 
+L 84.506283 213.554232 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2200"><title>proj-epigenetics: 585.56</title>
+    <path d="M 89.692386 236.850898 
+L 90.210996 236.850898 
+L 90.210996 214.042297 
+L 89.692386 214.042297 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2201"><title>proj-speech: 548.29</title>
+    <path d="M 104.213475 236.850898 
+L 104.732085 236.850898 
+L 104.732085 215.49403 
+L 104.213475 215.49403 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2202"><title>proj-drug-screen: 533.87</title>
+    <path d="M 115.622901 236.850898 
+L 116.141512 236.850898 
+L 116.141512 216.055714 
+L 115.622901 216.055714 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2203"><title>proj-coatings: 521.22</title>
+    <path d="M 85.543504 236.850898 
+L 86.062114 236.850898 
+L 86.062114 216.548454 
+L 85.543504 216.548454 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2204"><title>proj-vision: 518.15</title>
+    <path d="M 75.171297 236.850898 
+L 75.689908 236.850898 
+L 75.689908 216.668036 
+L 75.171297 216.668036 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2205"><title>proj-ocean: 511.77</title>
+    <path d="M 83.469062 236.850898 
+L 83.987673 236.850898 
+L 83.987673 216.916549 
+L 83.469062 216.916549 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2206"><title>proj-sensors: 499.97</title>
+    <path d="M 125.995108 236.850898 
+L 126.513718 236.850898 
+L 126.513718 217.37618 
+L 125.995108 217.37618 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2207"><title>proj-remote-sensing: 483.52</title>
+    <path d="M 109.399578 236.850898 
+L 109.918188 236.850898 
+L 109.918188 218.016936 
+L 109.399578 218.016936 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2208"><title>proj-doc-ai: 445.19</title>
+    <path d="M 116.660122 236.850898 
+L 117.178732 236.850898 
+L 117.178732 219.509958 
+L 116.660122 219.509958 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2209"><title>proj-acoustics: 432.12</title>
+    <path d="M 102.139033 236.850898 
+L 102.657644 236.850898 
+L 102.657644 220.019058 
+L 102.139033 220.019058 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2210"><title>proj-imaging: 430.93</title>
+    <path d="M 112.51124 236.850898 
+L 113.02985 236.850898 
+L 113.02985 220.06541 
+L 112.51124 220.06541 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2211"><title>proj-wildfire: 423.62</title>
+    <path d="M 95.91571 236.850898 
+L 96.43432 236.850898 
+L 96.43432 220.350148 
+L 95.91571 220.350148 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2212"><title>proj-nlp: 396.64</title>
+    <path d="M 79.32018 236.850898 
+L 79.83879 236.850898 
+L 79.83879 221.401067 
+L 79.32018 221.401067 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2213"><title>proj-paleoclimate: 393.22</title>
+    <path d="M 110.436798 236.850898 
+L 110.955409 236.850898 
+L 110.955409 221.534282 
+L 110.436798 221.534282 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2214"><title>proj-crash-sim: 381.39</title>
+    <path d="M 78.282959 236.850898 
+L 78.80157 236.850898 
+L 78.80157 221.995081 
+L 78.282959 221.995081 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2215"><title>proj-metabolomics: 380.79</title>
+    <path d="M 87.617945 236.850898 
+L 88.136555 236.850898 
+L 88.136555 222.018452 
+L 87.617945 222.018452 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2216"><title>proj-graph-ml: 364.11</title>
+    <path d="M 114.585681 236.850898 
+L 115.104291 236.850898 
+L 115.104291 222.668168 
+L 114.585681 222.668168 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2217"><title>proj-generative: 336.77</title>
+    <path d="M 108.362357 236.850898 
+L 108.880967 236.850898 
+L 108.880967 223.733109 
+L 108.362357 223.733109 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2218"><title>proj-energy-grid: 332.13</title>
+    <path d="M 93.841268 236.850898 
+L 94.359879 236.850898 
+L 94.359879 223.913846 
+L 93.841268 223.913846 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2219"><title>proj-seismic: 320.46</title>
+    <path d="M 103.176254 236.850898 
+L 103.694864 236.850898 
+L 103.694864 224.368413 
+L 103.176254 224.368413 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2220"><title>proj-multimodal: 320.42</title>
+    <path d="M 134.292873 236.850898 
+L 134.811483 236.850898 
+L 134.811483 224.369971 
+L 134.292873 224.369971 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2221"><title>proj-glaciers: 315.20</title>
+    <path d="M 92.804048 236.850898 
+L 93.322658 236.850898 
+L 93.322658 224.573299 
+L 92.804048 224.573299 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2222"><title>proj-geochem: 290</title>
+    <path d="M 135.330093 236.850898 
+L 135.848703 236.850898 
+L 135.848703 225.554884 
+L 135.330093 225.554884 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2223"><title>proj-pharmacokinetics: 276.25</title>
+    <path d="M 88.655165 236.850898 
+L 89.173776 236.850898 
+L 89.173776 226.090471 
+L 88.655165 226.090471 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2224"><title>proj-air-quality: 263.34</title>
+    <path d="M 68.947974 236.850898 
+L 69.466584 236.850898 
+L 69.466584 226.593338 
+L 68.947974 226.593338 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2225"><title>proj-toxicology: 262.29</title>
+    <path d="M 91.766827 236.850898 
+L 92.285438 236.850898 
+L 92.285438 226.634237 
+L 91.766827 226.634237 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2226"><title>proj-forecasting: 254.02</title>
+    <path d="M 138.441755 236.850898 
+L 138.960365 236.850898 
+L 138.960365 226.956369 
+L 138.441755 226.956369 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2227"><title>proj-clinical-stats: 246.69</title>
+    <path d="M 96.95293 236.850898 
+L 97.471541 236.850898 
+L 97.471541 227.241885 
+L 96.95293 227.241885 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2228"><title>proj-recsys: 226.12</title>
+    <path d="M 90.729607 236.850898 
+L 91.248217 236.850898 
+L 91.248217 228.043123 
+L 90.729607 228.043123 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2229"><title>proj-displays: 218.84</title>
+    <path d="M 97.990151 236.850898 
+L 98.508761 236.850898 
+L 98.508761 228.326692 
+L 97.990151 228.326692 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2230"><title>proj-biodiversity: 217.96</title>
+    <path d="M 101.101813 236.850898 
+L 101.620423 236.850898 
+L 101.620423 228.36097 
+L 101.101813 228.36097 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2231"><title>proj-structures: 217.12</title>
+    <path d="M 105.250695 236.850898 
+L 105.769306 236.850898 
+L 105.769306 228.393689 
+L 105.250695 228.393689 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2232"><title>proj-code-models: 214.45</title>
+    <path d="M 122.883446 236.850898 
+L 123.402056 236.850898 
+L 123.402056 228.49769 
+L 122.883446 228.49769 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2233"><title>proj-catalysis: 214.42</title>
+    <path d="M 86.580724 236.850898 
+L 87.099334 236.850898 
+L 87.099334 228.498859 
+L 86.580724 228.498859 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2234"><title>proj-process-sim: 202.42</title>
+    <path d="M 113.54846 236.850898 
+L 114.067071 236.850898 
+L 114.067071 228.96628 
+L 113.54846 228.96628 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2235"><title>proj-optics: 178.69</title>
+    <path d="M 140.516196 236.850898 
+L 141.034807 236.850898 
+L 141.034807 229.890606 
+L 140.516196 229.890606 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2236"><title>proj-translation: 161.43</title>
+    <path d="M 128.069549 236.850898 
+L 128.588159 236.850898 
+L 128.588159 230.562913 
+L 128.069549 230.562913 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2237"><title>proj-agriculture: 147.51</title>
+    <path d="M 106.287916 236.850898 
+L 106.806526 236.850898 
+L 106.806526 231.105122 
+L 106.287916 231.105122 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2238"><title>proj-antibodies: 145.42</title>
+    <path d="M 129.106769 236.850898 
+L 129.62538 236.850898 
+L 129.62538 231.186531 
+L 129.106769 231.186531 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2239"><title>proj-thermal: 145.35</title>
+    <path d="M 117.697343 236.850898 
+L 118.215953 236.850898 
+L 118.215953 231.189258 
+L 117.697343 231.189258 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2240"><title>proj-volcanology: 140.07</title>
+    <path d="M 99.027372 236.850898 
+L 99.545982 236.850898 
+L 99.545982 231.394923 
+L 99.027372 231.394923 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2241"><title>proj-reinforcement: 116.38</title>
+    <path d="M 133.255652 236.850898 
+L 133.774262 236.850898 
+L 133.774262 232.317691 
+L 133.255652 232.317691 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2242"><title>proj-coastal: 110.43</title>
+    <path d="M 137.404534 236.850898 
+L 137.923145 236.850898 
+L 137.923145 232.549454 
+L 137.404534 232.549454 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2243"><title>proj-safety: 109.31</title>
+    <path d="M 132.218431 236.850898 
+L 132.737042 236.850898 
+L 132.737042 232.59308 
+L 132.218431 232.59308 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2244"><title>proj-benchmark: 75.13</title>
+    <path d="M 130.14399 236.850898 
+L 130.6626 236.850898 
+L 130.6626 233.924452 
+L 130.14399 233.924452 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2245"><title>proj-batteries: 70.32</title>
+    <path d="M 123.920666 236.850898 
+L 124.439277 236.850898 
+L 124.439277 234.11181 
+L 123.920666 234.11181 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2246"><title>proj-manufacturing: 67.38</title>
+    <path d="M 120.809005 236.850898 
+L 121.327615 236.850898 
+L 121.327615 234.226328 
+L 120.809005 234.226328 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2247"><title>proj-proteomics: 60.43</title>
+    <path d="M 131.181211 236.850898 
+L 131.699821 236.850898 
+L 131.699821 234.497043 
+L 131.181211 234.497043 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2248"><title>proj-cell-models: 58.70</title>
+    <path d="M 80.3574 236.850898 
+L 80.876011 236.850898 
+L 80.876011 234.564429 
+L 80.3574 234.564429 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2249"><title>proj-anomaly: 57.40</title>
+    <path d="M 127.032328 236.850898 
+L 127.550939 236.850898 
+L 127.550939 234.615067 
+L 127.032328 234.615067 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2250"><title>proj-edge-ai: 47.60</title>
+    <path d="M 124.957887 236.850898 
+L 125.476497 236.850898 
+L 125.476497 234.996794 
+L 124.957887 234.996794 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2251"><title>proj-robotics: 47.15</title>
+    <path d="M 72.059636 236.850898 
+L 72.578246 236.850898 
+L 72.578246 235.014322 
+L 72.059636 235.014322 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2252"><title>proj-retrieval: 39.57</title>
+    <path d="M 111.474019 236.850898 
+L 111.992629 236.850898 
+L 111.992629 235.309577 
+L 111.474019 235.309577 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2253"><title>proj-vaccines: 37.42</title>
+    <path d="M 100.064592 236.850898 
+L 100.583203 236.850898 
+L 100.583203 235.393323 
+L 100.064592 235.393323 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2254"><title>proj-mlops: 30.35</title>
+    <path d="M 139.478976 236.850898 
+L 139.997586 236.850898 
+L 139.997586 235.668712 
+L 139.478976 235.668712 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2255"><title>proj-microbiome: 25.65</title>
+    <path d="M 107.325137 236.850898 
+L 107.843747 236.850898 
+L 107.843747 235.851785 
+L 107.325137 235.851785 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2256"><title>proj-phylogenetics: 8.46</title>
+    <path d="M 119.771784 236.850898 
+L 120.290394 236.850898 
+L 120.290394 236.521366 
+L 119.771784 236.521366 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2257"><title>proj-genomics: 2,940.02</title>
+    <path d="M 66.873532 236.850898 
+L 67.392143 236.850898 
+L 67.392143 122.331902 
+L 66.873532 122.331902 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2258"><title>proj-climate: 2,789.05</title>
+    <path d="M 69.985194 236.850898 
+L 70.503805 236.850898 
+L 70.503805 128.212451 
+L 69.985194 128.212451 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2259"><title>proj-cfd: 2,664.87</title>
+    <path d="M 67.910753 236.850898 
+L 68.429363 236.850898 
+L 68.429363 133.049483 
+L 67.910753 133.049483 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2260"><title>proj-vision: 1,817.14</title>
+    <path d="M 75.171297 236.850898 
+L 75.689908 236.850898 
+L 75.689908 166.070071 
+L 75.171297 166.070071 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2261"><title>proj-crispr: 1,393.01</title>
+    <path d="M 71.022415 236.850898 
+L 71.541025 236.850898 
+L 71.541025 182.590687 
+L 71.022415 182.590687 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2262"><title>proj-crash-sim: 1,229.89</title>
+    <path d="M 78.282959 236.850898 
+L 78.80157 236.850898 
+L 78.80157 188.9445 
+L 78.282959 188.9445 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2263"><title>proj-single-cell: 871.58</title>
+    <path d="M 81.394621 236.850898 
+L 81.913231 236.850898 
+L 81.913231 202.901311 
+L 81.394621 202.901311 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2264"><title>proj-materials: 800.33</title>
+    <path d="M 73.096856 236.850898 
+L 73.615466 236.850898 
+L 73.615466 205.676625 
+L 73.096856 205.676625 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2265"><title>proj-polymers: 678.36</title>
+    <path d="M 74.134077 236.850898 
+L 74.652687 236.850898 
+L 74.652687 210.427573 
+L 74.134077 210.427573 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2266"><title>proj-hydrology: 639.40</title>
+    <path d="M 76.208518 236.850898 
+L 76.727128 236.850898 
+L 76.727128 211.945134 
+L 76.208518 211.945134 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2267"><title>proj-epigenetics: 580.83</title>
+    <path d="M 89.692386 236.850898 
+L 90.210996 236.850898 
+L 90.210996 214.226539 
+L 89.692386 214.226539 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2268"><title>proj-agriculture: 525.43</title>
+    <path d="M 106.287916 236.850898 
+L 106.806526 236.850898 
+L 106.806526 216.384467 
+L 106.287916 216.384467 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2269"><title>proj-electronics: 524.21</title>
+    <path d="M 77.245739 236.850898 
+L 77.764349 236.850898 
+L 77.764349 216.431989 
+L 77.245739 216.431989 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2270"><title>proj-glaciers: 450.58</title>
+    <path d="M 92.804048 236.850898 
+L 93.322658 236.850898 
+L 93.322658 219.300008 
+L 92.804048 219.300008 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2271"><title>proj-biomarkers: 406.95</title>
+    <path d="M 84.506283 236.850898 
+L 85.024893 236.850898 
+L 85.024893 220.999474 
+L 84.506283 220.999474 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2272"><title>proj-paleoclimate: 400.26</title>
+    <path d="M 110.436798 236.850898 
+L 110.955409 236.850898 
+L 110.955409 221.260061 
+L 110.436798 221.260061 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2273"><title>proj-acoustics: 366.87</title>
+    <path d="M 102.139033 236.850898 
+L 102.657644 236.850898 
+L 102.657644 222.560661 
+L 102.139033 222.560661 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2274"><title>proj-soil: 354.76</title>
+    <path d="M 82.431842 236.850898 
+L 82.950452 236.850898 
+L 82.950452 223.032367 
+L 82.431842 223.032367 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2275"><title>proj-phylogenetics: 346.54</title>
+    <path d="M 119.771784 236.850898 
+L 120.290394 236.850898 
+L 120.290394 223.35255 
+L 119.771784 223.35255 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2276"><title>proj-antibodies: 341.02</title>
+    <path d="M 129.106769 236.850898 
+L 129.62538 236.850898 
+L 129.62538 223.567564 
+L 129.106769 223.567564 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2277"><title>proj-nlp: 312.04</title>
+    <path d="M 79.32018 236.850898 
+L 79.83879 236.850898 
+L 79.83879 224.696387 
+L 79.32018 224.696387 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2278"><title>proj-coatings: 294.80</title>
+    <path d="M 85.543504 236.850898 
+L 86.062114 236.850898 
+L 86.062114 225.367915 
+L 85.543504 225.367915 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2279"><title>proj-remote-sensing: 279.58</title>
+    <path d="M 109.399578 236.850898 
+L 109.918188 236.850898 
+L 109.918188 225.960761 
+L 109.399578 225.960761 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2280"><title>proj-graph-ml: 277.15</title>
+    <path d="M 114.585681 236.850898 
+L 115.104291 236.850898 
+L 115.104291 226.055414 
+L 114.585681 226.055414 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2281"><title>proj-seismic: 263.21</title>
+    <path d="M 103.176254 236.850898 
+L 103.694864 236.850898 
+L 103.694864 226.598402 
+L 103.176254 226.598402 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2282"><title>proj-drug-screen: 261.57</title>
+    <path d="M 115.622901 236.850898 
+L 116.141512 236.850898 
+L 116.141512 226.662283 
+L 115.622901 226.662283 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2283"><title>proj-wildfire: 255.95</title>
+    <path d="M 95.91571 236.850898 
+L 96.43432 236.850898 
+L 96.43432 226.881192 
+L 95.91571 226.881192 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2284"><title>proj-pharmacokinetics: 255.44</title>
+    <path d="M 88.655165 236.850898 
+L 89.173776 236.850898 
+L 89.173776 226.901057 
+L 88.655165 226.901057 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2285"><title>proj-catalysis: 254.87</title>
+    <path d="M 86.580724 236.850898 
+L 87.099334 236.850898 
+L 87.099334 226.92326 
+L 86.580724 226.92326 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2286"><title>proj-proteins: 244.58</title>
+    <path d="M 94.878489 236.850898 
+L 95.397099 236.850898 
+L 95.397099 227.324073 
+L 94.878489 227.324073 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2287"><title>proj-batteries: 228.22</title>
+    <path d="M 123.920666 236.850898 
+L 124.439277 236.850898 
+L 124.439277 227.961324 
+L 123.920666 227.961324 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2288"><title>proj-cell-models: 219.65</title>
+    <path d="M 80.3574 236.850898 
+L 80.876011 236.850898 
+L 80.876011 228.295141 
+L 80.3574 228.295141 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2289"><title>proj-multimodal: 193.69</title>
+    <path d="M 134.292873 236.850898 
+L 134.811483 236.850898 
+L 134.811483 229.306329 
+L 134.292873 229.306329 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2290"><title>proj-generative: 172.86</title>
+    <path d="M 108.362357 236.850898 
+L 108.880967 236.850898 
+L 108.880967 230.117695 
+L 108.362357 230.117695 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2291"><title>proj-energy-grid: 169.42</title>
+    <path d="M 93.841268 236.850898 
+L 94.359879 236.850898 
+L 94.359879 230.251689 
+L 93.841268 230.251689 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2292"><title>proj-air-quality: 169.18</title>
+    <path d="M 68.947974 236.850898 
+L 69.466584 236.850898 
+L 69.466584 230.261037 
+L 68.947974 230.261037 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2293"><title>proj-imaging: 160.04</title>
+    <path d="M 112.51124 236.850898 
+L 113.02985 236.850898 
+L 113.02985 230.617056 
+L 112.51124 230.617056 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2294"><title>proj-manufacturing: 159.29</title>
+    <path d="M 120.809005 236.850898 
+L 121.327615 236.850898 
+L 121.327615 230.64627 
+L 120.809005 230.64627 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2295"><title>proj-volcanology: 157.90</title>
+    <path d="M 99.027372 236.850898 
+L 99.545982 236.850898 
+L 99.545982 230.700413 
+L 99.027372 230.700413 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2296"><title>proj-coastal: 156.86</title>
+    <path d="M 137.404534 236.850898 
+L 137.923145 236.850898 
+L 137.923145 230.740923 
+L 137.404534 230.740923 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2297"><title>proj-geochem: 147.24</title>
+    <path d="M 135.330093 236.850898 
+L 135.848703 236.850898 
+L 135.848703 231.115639 
+L 135.330093 231.115639 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2298"><title>proj-metabolomics: 140.43</title>
+    <path d="M 87.617945 236.850898 
+L 88.136555 236.850898 
+L 88.136555 231.380901 
+L 87.617945 231.380901 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2299"><title>proj-safety: 130.38</title>
+    <path d="M 132.218431 236.850898 
+L 132.737042 236.850898 
+L 132.737042 231.772366 
+L 132.218431 231.772366 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2300"><title>proj-ocean: 120.21</title>
+    <path d="M 83.469062 236.850898 
+L 83.987673 236.850898 
+L 83.987673 232.168506 
+L 83.469062 232.168506 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2301"><title>proj-process-sim: 116.55</title>
+    <path d="M 113.54846 236.850898 
+L 114.067071 236.850898 
+L 114.067071 232.311069 
+L 113.54846 232.311069 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2302"><title>proj-proteomics: 112.12</title>
+    <path d="M 131.181211 236.850898 
+L 131.699821 236.850898 
+L 131.699821 232.483625 
+L 131.181211 232.483625 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2303"><title>proj-toxicology: 110.87</title>
+    <path d="M 91.766827 236.850898 
+L 92.285438 236.850898 
+L 92.285438 232.532315 
+L 91.766827 232.532315 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2304"><title>proj-vaccines: 109.73</title>
+    <path d="M 100.064592 236.850898 
+L 100.583203 236.850898 
+L 100.583203 232.57672 
+L 100.064592 232.57672 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2305"><title>proj-code-models: 105.96</title>
+    <path d="M 122.883446 236.850898 
+L 123.402056 236.850898 
+L 123.402056 232.723568 
+L 122.883446 232.723568 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2306"><title>proj-clinical-stats: 104.06</title>
+    <path d="M 96.95293 236.850898 
+L 97.471541 236.850898 
+L 97.471541 232.797577 
+L 96.95293 232.797577 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2307"><title>proj-weather: 100.23</title>
+    <path d="M 118.734563 236.850898 
+L 119.253174 236.850898 
+L 119.253174 232.946762 
+L 118.734563 232.946762 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2308"><title>proj-reinforcement: 90.90</title>
+    <path d="M 133.255652 236.850898 
+L 133.774262 236.850898 
+L 133.774262 233.310182 
+L 133.255652 233.310182 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2309"><title>proj-thermal: 88.91</title>
+    <path d="M 117.697343 236.850898 
+L 118.215953 236.850898 
+L 118.215953 233.387696 
+L 117.697343 233.387696 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2310"><title>proj-mlops: 84.28</title>
+    <path d="M 139.478976 236.850898 
+L 139.997586 236.850898 
+L 139.997586 233.568043 
+L 139.478976 233.568043 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2311"><title>proj-optics: 77.47</title>
+    <path d="M 140.516196 236.850898 
+L 141.034807 236.850898 
+L 141.034807 233.833304 
+L 140.516196 233.833304 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2312"><title>proj-speech: 75.53</title>
+    <path d="M 104.213475 236.850898 
+L 104.732085 236.850898 
+L 104.732085 233.908871 
+L 104.213475 233.908871 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2313"><title>proj-recsys: 61</title>
+    <path d="M 90.729607 236.850898 
+L 91.248217 236.850898 
+L 91.248217 234.47484 
+L 90.729607 234.47484 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2314"><title>proj-structures: 53.33</title>
+    <path d="M 105.250695 236.850898 
+L 105.769306 236.850898 
+L 105.769306 234.7736 
+L 105.250695 234.7736 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2315"><title>proj-doc-ai: 50.21</title>
+    <path d="M 116.660122 236.850898 
+L 117.178732 236.850898 
+L 117.178732 234.89513 
+L 116.660122 234.89513 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2316"><title>proj-benchmark: 44.65</title>
+    <path d="M 130.14399 236.850898 
+L 130.6626 236.850898 
+L 130.6626 235.111702 
+L 130.14399 235.111702 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2317"><title>proj-anomaly: 40.66</title>
+    <path d="M 127.032328 236.850898 
+L 127.550939 236.850898 
+L 127.550939 235.267119 
+L 127.032328 235.267119 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2318"><title>proj-displays: 37.70</title>
+    <path d="M 97.990151 236.850898 
+L 98.508761 236.850898 
+L 98.508761 235.382417 
+L 97.990151 235.382417 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2319"><title>proj-tabular: 37.30</title>
+    <path d="M 136.367314 236.850898 
+L 136.885924 236.850898 
+L 136.885924 235.397997 
+L 136.367314 235.397997 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2320"><title>proj-sensors: 29.76</title>
+    <path d="M 125.995108 236.850898 
+L 126.513718 236.850898 
+L 126.513718 235.691694 
+L 125.995108 235.691694 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2321"><title>proj-forecasting: 24.54</title>
+    <path d="M 138.441755 236.850898 
+L 138.960365 236.850898 
+L 138.960365 235.895022 
+L 138.441755 235.895022 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2322"><title>proj-microbiome: 23.26</title>
+    <path d="M 107.325137 236.850898 
+L 107.843747 236.850898 
+L 107.843747 235.94488 
+L 107.325137 235.94488 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2323"><title>proj-biodiversity: 16.91</title>
+    <path d="M 101.101813 236.850898 
+L 101.620423 236.850898 
+L 101.620423 236.192224 
+L 101.101813 236.192224 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2324"><title>proj-robotics: 15.52</title>
+    <path d="M 72.059636 236.850898 
+L 72.578246 236.850898 
+L 72.578246 236.246367 
+L 72.059636 236.246367 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2325"><title>proj-carbon-capture: 10.97</title>
+    <path d="M 121.846225 236.850898 
+L 122.364835 236.850898 
+L 122.364835 236.423597 
+L 121.846225 236.423597 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2326"><title>proj-retrieval: 10.85</title>
+    <path d="M 111.474019 236.850898 
+L 111.992629 236.850898 
+L 111.992629 236.428272 
+L 111.474019 236.428272 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2327"><title>proj-edge-ai: 1.84</title>
+    <path d="M 124.957887 236.850898 
+L 125.476497 236.850898 
+L 125.476497 236.779227 
+L 124.957887 236.779227 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2328"><title>proj-genomics: 4,129.44</title>
+    <path d="M 66.873532 236.850898 
+L 67.392143 236.850898 
+L 67.392143 76.001882 
+L 66.873532 76.001882 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2329"><title>proj-cfd: 2,676.17</title>
+    <path d="M 67.910753 236.850898 
+L 68.429363 236.850898 
+L 68.429363 132.609328 
+L 67.910753 132.609328 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2330"><title>proj-crispr: 2,117.38</title>
+    <path d="M 71.022415 236.850898 
+L 71.541025 236.850898 
+L 71.541025 154.37519 
+L 71.022415 154.37519 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2331"><title>proj-climate: 1,860.88</title>
+    <path d="M 69.985194 236.850898 
+L 70.503805 236.850898 
+L 70.503805 164.36632 
+L 69.985194 164.36632 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2332"><title>proj-crash-sim: 1,361.10</title>
+    <path d="M 78.282959 236.850898 
+L 78.80157 236.850898 
+L 78.80157 183.833638 
+L 78.282959 183.833638 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2333"><title>proj-materials: 1,131.39</title>
+    <path d="M 73.096856 236.850898 
+L 73.615466 236.850898 
+L 73.615466 192.78125 
+L 73.096856 192.78125 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2334"><title>proj-vision: 1,046.03</title>
+    <path d="M 75.171297 236.850898 
+L 75.689908 236.850898 
+L 75.689908 196.106174 
+L 75.171297 196.106174 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2335"><title>proj-polymers: 1,026.70</title>
+    <path d="M 74.134077 236.850898 
+L 74.652687 236.850898 
+L 74.652687 196.859111 
+L 74.134077 196.859111 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2336"><title>proj-soil: 958.60</title>
+    <path d="M 82.431842 236.850898 
+L 82.950452 236.850898 
+L 82.950452 199.511727 
+L 82.431842 199.511727 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2337"><title>proj-seismic: 904.68</title>
+    <path d="M 103.176254 236.850898 
+L 103.694864 236.850898 
+L 103.694864 201.612007 
+L 103.176254 201.612007 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2338"><title>proj-electronics: 846.92</title>
+    <path d="M 77.245739 236.850898 
+L 77.764349 236.850898 
+L 77.764349 203.861861 
+L 77.245739 203.861861 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2339"><title>proj-hydrology: 753.40</title>
+    <path d="M 76.208518 236.850898 
+L 76.727128 236.850898 
+L 76.727128 207.504631 
+L 76.208518 207.504631 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2340"><title>proj-ocean: 727.66</title>
+    <path d="M 83.469062 236.850898 
+L 83.987673 236.850898 
+L 83.987673 208.50725 
+L 83.469062 208.50725 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2341"><title>proj-single-cell: 707.89</title>
+    <path d="M 81.394621 236.850898 
+L 81.913231 236.850898 
+L 81.913231 209.277327 
+L 81.394621 209.277327 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2342"><title>proj-clinical-stats: 684.24</title>
+    <path d="M 96.95293 236.850898 
+L 97.471541 236.850898 
+L 97.471541 210.198536 
+L 96.95293 210.198536 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2343"><title>proj-pharmacokinetics: 674.75</title>
+    <path d="M 88.655165 236.850898 
+L 89.173776 236.850898 
+L 89.173776 210.568188 
+L 88.655165 210.568188 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2344"><title>proj-paleoclimate: 666.22</title>
+    <path d="M 110.436798 236.850898 
+L 110.955409 236.850898 
+L 110.955409 210.900447 
+L 110.436798 210.900447 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2345"><title>proj-cell-models: 527.39</title>
+    <path d="M 80.3574 236.850898 
+L 80.876011 236.850898 
+L 80.876011 216.308122 
+L 80.3574 216.308122 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2346"><title>proj-doc-ai: 499.24</title>
+    <path d="M 116.660122 236.850898 
+L 117.178732 236.850898 
+L 117.178732 217.404614 
+L 116.660122 217.404614 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2347"><title>proj-toxicology: 458.35</title>
+    <path d="M 91.766827 236.850898 
+L 92.285438 236.850898 
+L 92.285438 218.997353 
+L 91.766827 218.997353 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2348"><title>proj-microbiome: 447.68</title>
+    <path d="M 107.325137 236.850898 
+L 107.843747 236.850898 
+L 107.843747 219.412968 
+L 107.325137 219.412968 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2349"><title>proj-coatings: 412.28</title>
+    <path d="M 85.543504 236.850898 
+L 86.062114 236.850898 
+L 86.062114 220.791861 
+L 85.543504 220.791861 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2350"><title>proj-recsys: 383.85</title>
+    <path d="M 90.729607 236.850898 
+L 91.248217 236.850898 
+L 91.248217 221.89926 
+L 90.729607 221.89926 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2351"><title>proj-sensors: 347.25</title>
+    <path d="M 125.995108 236.850898 
+L 126.513718 236.850898 
+L 126.513718 223.324895 
+L 125.995108 223.324895 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2352"><title>proj-drug-screen: 338.34</title>
+    <path d="M 115.622901 236.850898 
+L 116.141512 236.850898 
+L 116.141512 223.671955 
+L 115.622901 223.671955 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2353"><title>proj-biodiversity: 330.30</title>
+    <path d="M 101.101813 236.850898 
+L 101.620423 236.850898 
+L 101.620423 223.985127 
+L 101.101813 223.985127 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2354"><title>proj-acoustics: 325.75</title>
+    <path d="M 102.139033 236.850898 
+L 102.657644 236.850898 
+L 102.657644 224.162358 
+L 102.139033 224.162358 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2355"><title>proj-optics: 316.34</title>
+    <path d="M 140.516196 236.850898 
+L 141.034807 236.850898 
+L 141.034807 224.528894 
+L 140.516196 224.528894 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2356"><title>proj-metabolomics: 315.94</title>
+    <path d="M 87.617945 236.850898 
+L 88.136555 236.850898 
+L 88.136555 224.544475 
+L 87.617945 224.544475 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2357"><title>proj-volcanology: 299.79</title>
+    <path d="M 99.027372 236.850898 
+L 99.545982 236.850898 
+L 99.545982 225.173546 
+L 99.027372 225.173546 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2358"><title>proj-graph-ml: 293.59</title>
+    <path d="M 114.585681 236.850898 
+L 115.104291 236.850898 
+L 115.104291 225.415047 
+L 114.585681 225.415047 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2359"><title>proj-energy-grid: 276.78</title>
+    <path d="M 93.841268 236.850898 
+L 94.359879 236.850898 
+L 94.359879 226.069826 
+L 93.841268 226.069826 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2360"><title>proj-agriculture: 274.56</title>
+    <path d="M 106.287916 236.850898 
+L 106.806526 236.850898 
+L 106.806526 226.156299 
+L 106.287916 226.156299 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2361"><title>proj-wildfire: 261.74</title>
+    <path d="M 95.91571 236.850898 
+L 96.43432 236.850898 
+L 96.43432 226.655661 
+L 95.91571 226.655661 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2362"><title>proj-air-quality: 258.50</title>
+    <path d="M 68.947974 236.850898 
+L 69.466584 236.850898 
+L 69.466584 226.781865 
+L 68.947974 226.781865 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2363"><title>proj-generative: 239.24</title>
+    <path d="M 108.362357 236.850898 
+L 108.880967 236.850898 
+L 108.880967 227.532076 
+L 108.362357 227.532076 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2364"><title>proj-glaciers: 238.17</title>
+    <path d="M 92.804048 236.850898 
+L 93.322658 236.850898 
+L 93.322658 227.573754 
+L 92.804048 227.573754 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2365"><title>proj-thermal: 234.86</title>
+    <path d="M 117.697343 236.850898 
+L 118.215953 236.850898 
+L 118.215953 227.702685 
+L 117.697343 227.702685 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2366"><title>proj-remote-sensing: 230.52</title>
+    <path d="M 109.399578 236.850898 
+L 109.918188 236.850898 
+L 109.918188 227.871735 
+L 109.399578 227.871735 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2367"><title>proj-biomarkers: 224.88</title>
+    <path d="M 84.506283 236.850898 
+L 85.024893 236.850898 
+L 85.024893 228.091423 
+L 84.506283 228.091423 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2368"><title>proj-catalysis: 222.25</title>
+    <path d="M 86.580724 236.850898 
+L 87.099334 236.850898 
+L 87.099334 228.193867 
+L 86.580724 228.193867 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2369"><title>proj-nlp: 219.55</title>
+    <path d="M 79.32018 236.850898 
+L 79.83879 236.850898 
+L 79.83879 228.299036 
+L 79.32018 228.299036 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2370"><title>proj-proteins: 198.53</title>
+    <path d="M 94.878489 236.850898 
+L 95.397099 236.850898 
+L 95.397099 229.117803 
+L 94.878489 229.117803 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2371"><title>proj-forecasting: 180.84</title>
+    <path d="M 138.441755 236.850898 
+L 138.960365 236.850898 
+L 138.960365 229.80686 
+L 138.441755 229.80686 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2372"><title>proj-robotics: 177.31</title>
+    <path d="M 72.059636 236.850898 
+L 72.578246 236.850898 
+L 72.578246 229.944359 
+L 72.059636 229.944359 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2373"><title>proj-epigenetics: 171.68</title>
+    <path d="M 89.692386 236.850898 
+L 90.210996 236.850898 
+L 90.210996 230.163658 
+L 89.692386 230.163658 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2374"><title>proj-reinforcement: 165.26</title>
+    <path d="M 133.255652 236.850898 
+L 133.774262 236.850898 
+L 133.774262 230.413728 
+L 133.255652 230.413728 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2375"><title>proj-multimodal: 162.04</title>
+    <path d="M 134.292873 236.850898 
+L 134.811483 236.850898 
+L 134.811483 230.539153 
+L 134.292873 230.539153 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2376"><title>proj-phylogenetics: 154.90</title>
+    <path d="M 119.771784 236.850898 
+L 120.290394 236.850898 
+L 120.290394 230.817269 
+L 119.771784 230.817269 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2377"><title>proj-tabular: 152.09</title>
+    <path d="M 136.367314 236.850898 
+L 136.885924 236.850898 
+L 136.885924 230.926723 
+L 136.367314 230.926723 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2378"><title>proj-imaging: 150.12</title>
+    <path d="M 112.51124 236.850898 
+L 113.02985 236.850898 
+L 113.02985 231.003458 
+L 112.51124 231.003458 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2379"><title>proj-speech: 120.83</title>
+    <path d="M 104.213475 236.850898 
+L 104.732085 236.850898 
+L 104.732085 232.144356 
+L 104.213475 232.144356 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2380"><title>proj-manufacturing: 115.71</title>
+    <path d="M 120.809005 236.850898 
+L 121.327615 236.850898 
+L 121.327615 232.343789 
+L 120.809005 232.343789 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2381"><title>proj-carbon-capture: 92.82</title>
+    <path d="M 121.846225 236.850898 
+L 122.364835 236.850898 
+L 122.364835 233.235395 
+L 121.846225 233.235395 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2382"><title>proj-process-sim: 91.76</title>
+    <path d="M 113.54846 236.850898 
+L 114.067071 236.850898 
+L 114.067071 233.276684 
+L 113.54846 233.276684 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2383"><title>proj-coastal: 85.25</title>
+    <path d="M 137.404534 236.850898 
+L 137.923145 236.850898 
+L 137.923145 233.53026 
+L 137.404534 233.53026 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2384"><title>proj-benchmark: 77.62</title>
+    <path d="M 130.14399 236.850898 
+L 130.6626 236.850898 
+L 130.6626 233.827462 
+L 130.14399 233.827462 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2385"><title>proj-proteomics: 73.47</title>
+    <path d="M 131.181211 236.850898 
+L 131.699821 236.850898 
+L 131.699821 233.989112 
+L 131.181211 233.989112 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2386"><title>proj-geochem: 71.17</title>
+    <path d="M 135.330093 236.850898 
+L 135.848703 236.850898 
+L 135.848703 234.078701 
+L 135.330093 234.078701 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2387"><title>proj-mlops: 70.53</title>
+    <path d="M 139.478976 236.850898 
+L 139.997586 236.850898 
+L 139.997586 234.10363 
+L 139.478976 234.10363 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2388"><title>proj-structures: 66.31</title>
+    <path d="M 105.250695 236.850898 
+L 105.769306 236.850898 
+L 105.769306 234.268006 
+L 105.250695 234.268006 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2389"><title>proj-batteries: 61.44</title>
+    <path d="M 123.920666 236.850898 
+L 124.439277 236.850898 
+L 124.439277 234.457701 
+L 123.920666 234.457701 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2390"><title>proj-displays: 46.66</title>
+    <path d="M 97.990151 236.850898 
+L 98.508761 236.850898 
+L 98.508761 235.033409 
+L 97.990151 235.033409 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2391"><title>proj-weather: 43.55</title>
+    <path d="M 118.734563 236.850898 
+L 119.253174 236.850898 
+L 119.253174 235.154549 
+L 118.734563 235.154549 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2392"><title>proj-retrieval: 36.82</title>
+    <path d="M 111.474019 236.850898 
+L 111.992629 236.850898 
+L 111.992629 235.416694 
+L 111.474019 235.416694 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2393"><title>proj-safety: 34.96</title>
+    <path d="M 132.218431 236.850898 
+L 132.737042 236.850898 
+L 132.737042 235.489144 
+L 132.218431 235.489144 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2394"><title>proj-vaccines: 32.60</title>
+    <path d="M 100.064592 236.850898 
+L 100.583203 236.850898 
+L 100.583203 235.581071 
+L 100.064592 235.581071 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2395"><title>proj-antibodies: 32.35</title>
+    <path d="M 129.106769 236.850898 
+L 129.62538 236.850898 
+L 129.62538 235.590809 
+L 129.106769 235.590809 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2396"><title>proj-edge-ai: 31.13</title>
+    <path d="M 124.957887 236.850898 
+L 125.476497 236.850898 
+L 125.476497 235.63833 
+L 124.957887 235.63833 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2397"><title>proj-anomaly: 30.10</title>
+    <path d="M 127.032328 236.850898 
+L 127.550939 236.850898 
+L 127.550939 235.67845 
+L 127.032328 235.67845 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2398"><title>proj-code-models: 8.10</title>
+    <path d="M 122.883446 236.850898 
+L 123.402056 236.850898 
+L 123.402056 236.535389 
+L 122.883446 236.535389 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2399"><title>proj-translation: 4.72</title>
+    <path d="M 128.069549 236.850898 
+L 128.588159 236.850898 
+L 128.588159 236.667046 
+L 128.069549 236.667046 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2400"><title>proj-cfd: 3,404.32</title>
+    <path d="M 67.910753 236.850898 
+L 68.429363 236.850898 
+L 68.429363 104.246593 
+L 67.910753 104.246593 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2401"><title>proj-climate: 2,427.39</title>
+    <path d="M 69.985194 236.850898 
+L 70.503805 236.850898 
+L 70.503805 142.29975 
+L 69.985194 142.29975 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2402"><title>proj-crispr: 2,176.52</title>
+    <path d="M 71.022415 236.850898 
+L 71.541025 236.850898 
+L 71.541025 152.071582 
+L 71.022415 152.071582 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2403"><title>proj-genomics: 2,059.12</title>
+    <path d="M 66.873532 236.850898 
+L 67.392143 236.850898 
+L 67.392143 156.64452 
+L 66.873532 156.64452 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2404"><title>proj-electronics: 1,478.68</title>
+    <path d="M 77.245739 236.850898 
+L 77.764349 236.850898 
+L 77.764349 179.253688 
+L 77.245739 179.253688 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2405"><title>proj-single-cell: 978.48</title>
+    <path d="M 81.394621 236.850898 
+L 81.913231 236.850898 
+L 81.913231 198.737366 
+L 81.394621 198.737366 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2406"><title>proj-glaciers: 856.39</title>
+    <path d="M 92.804048 236.850898 
+L 93.322658 236.850898 
+L 93.322658 203.492988 
+L 92.804048 203.492988 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2407"><title>proj-polymers: 653.16</title>
+    <path d="M 74.134077 236.850898 
+L 74.652687 236.850898 
+L 74.652687 211.409157 
+L 74.134077 211.409157 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2408"><title>proj-coatings: 647.39</title>
+    <path d="M 85.543504 236.850898 
+L 86.062114 236.850898 
+L 86.062114 211.633909 
+L 85.543504 211.633909 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2409"><title>proj-materials: 611.62</title>
+    <path d="M 73.096856 236.850898 
+L 73.615466 236.850898 
+L 73.615466 213.027214 
+L 73.096856 213.027214 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2410"><title>proj-wildfire: 564.59</title>
+    <path d="M 95.91571 236.850898 
+L 96.43432 236.850898 
+L 96.43432 214.859116 
+L 95.91571 214.859116 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2411"><title>proj-crash-sim: 556.21</title>
+    <path d="M 78.282959 236.850898 
+L 78.80157 236.850898 
+L 78.80157 215.185532 
+L 78.282959 215.185532 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2412"><title>proj-toxicology: 507.61</title>
+    <path d="M 91.766827 236.850898 
+L 92.285438 236.850898 
+L 92.285438 217.078588 
+L 91.766827 217.078588 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2413"><title>proj-microbiome: 504.71</title>
+    <path d="M 107.325137 236.850898 
+L 107.843747 236.850898 
+L 107.843747 217.191548 
+L 107.325137 217.191548 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2414"><title>proj-soil: 490.55</title>
+    <path d="M 82.431842 236.850898 
+L 82.950452 236.850898 
+L 82.950452 217.743105 
+L 82.431842 217.743105 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2415"><title>proj-metabolomics: 479.40</title>
+    <path d="M 87.617945 236.850898 
+L 88.136555 236.850898 
+L 88.136555 218.177418 
+L 87.617945 218.177418 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2416"><title>proj-hydrology: 467.48</title>
+    <path d="M 76.208518 236.850898 
+L 76.727128 236.850898 
+L 76.727128 218.641723 
+L 76.208518 218.641723 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2417"><title>proj-thermal: 462.64</title>
+    <path d="M 117.697343 236.850898 
+L 118.215953 236.850898 
+L 118.215953 218.830249 
+L 117.697343 218.830249 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2418"><title>proj-phylogenetics: 456.67</title>
+    <path d="M 119.771784 236.850898 
+L 120.290394 236.850898 
+L 120.290394 219.062791 
+L 119.771784 219.062791 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2419"><title>proj-clinical-stats: 415.14</title>
+    <path d="M 96.95293 236.850898 
+L 97.471541 236.850898 
+L 97.471541 220.680459 
+L 96.95293 220.680459 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2420"><title>proj-geochem: 394.04</title>
+    <path d="M 135.330093 236.850898 
+L 135.848703 236.850898 
+L 135.848703 221.502341 
+L 135.330093 221.502341 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2421"><title>proj-nlp: 384.73</title>
+    <path d="M 79.32018 236.850898 
+L 79.83879 236.850898 
+L 79.83879 221.864982 
+L 79.32018 221.864982 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2422"><title>proj-speech: 384.01</title>
+    <path d="M 104.213475 236.850898 
+L 104.732085 236.850898 
+L 104.732085 221.893027 
+L 104.213475 221.893027 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2423"><title>proj-vision: 377.14</title>
+    <path d="M 75.171297 236.850898 
+L 75.689908 236.850898 
+L 75.689908 222.160626 
+L 75.171297 222.160626 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2424"><title>proj-catalysis: 367.85</title>
+    <path d="M 86.580724 236.850898 
+L 87.099334 236.850898 
+L 87.099334 222.522488 
+L 86.580724 222.522488 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2425"><title>proj-ocean: 363.84</title>
+    <path d="M 83.469062 236.850898 
+L 83.987673 236.850898 
+L 83.987673 222.678685 
+L 83.469062 222.678685 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2426"><title>proj-antibodies: 325.24</title>
+    <path d="M 129.106769 236.850898 
+L 129.62538 236.850898 
+L 129.62538 224.182223 
+L 129.106769 224.182223 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2427"><title>proj-cell-models: 303.38</title>
+    <path d="M 80.3574 236.850898 
+L 80.876011 236.850898 
+L 80.876011 225.033709 
+L 80.3574 225.033709 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2428"><title>proj-doc-ai: 301.37</title>
+    <path d="M 116.660122 236.850898 
+L 117.178732 236.850898 
+L 117.178732 225.112002 
+L 116.660122 225.112002 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2429"><title>proj-drug-screen: 299.75</title>
+    <path d="M 115.622901 236.850898 
+L 116.141512 236.850898 
+L 116.141512 225.175104 
+L 115.622901 225.175104 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2430"><title>proj-remote-sensing: 271.22</title>
+    <path d="M 109.399578 236.850898 
+L 109.918188 236.850898 
+L 109.918188 226.286398 
+L 109.399578 226.286398 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2431"><title>proj-paleoclimate: 255.90</title>
+    <path d="M 110.436798 236.850898 
+L 110.955409 236.850898 
+L 110.955409 226.883139 
+L 110.436798 226.883139 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2432"><title>proj-generative: 249.37</title>
+    <path d="M 108.362357 236.850898 
+L 108.880967 236.850898 
+L 108.880967 227.137494 
+L 108.362357 227.137494 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2433"><title>proj-proteins: 239.42</title>
+    <path d="M 94.878489 236.850898 
+L 95.397099 236.850898 
+L 95.397099 227.525065 
+L 94.878489 227.525065 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2434"><title>proj-air-quality: 239.14</title>
+    <path d="M 68.947974 236.850898 
+L 69.466584 236.850898 
+L 69.466584 227.535971 
+L 68.947974 227.535971 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2435"><title>proj-weather: 238.86</title>
+    <path d="M 118.734563 236.850898 
+L 119.253174 236.850898 
+L 119.253174 227.546878 
+L 118.734563 227.546878 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2436"><title>proj-seismic: 229.17</title>
+    <path d="M 103.176254 236.850898 
+L 103.694864 236.850898 
+L 103.694864 227.92432 
+L 103.176254 227.92432 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2437"><title>proj-imaging: 220.02</title>
+    <path d="M 112.51124 236.850898 
+L 113.02985 236.850898 
+L 113.02985 228.280729 
+L 112.51124 228.280729 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2438"><title>proj-biomarkers: 217.92</title>
+    <path d="M 84.506283 236.850898 
+L 85.024893 236.850898 
+L 85.024893 228.362528 
+L 84.506283 228.362528 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2439"><title>proj-sensors: 215.36</title>
+    <path d="M 125.995108 236.850898 
+L 126.513718 236.850898 
+L 126.513718 228.462244 
+L 125.995108 228.462244 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2440"><title>proj-safety: 211.17</title>
+    <path d="M 132.218431 236.850898 
+L 132.737042 236.850898 
+L 132.737042 228.625452 
+L 132.218431 228.625452 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2441"><title>proj-agriculture: 208.43</title>
+    <path d="M 106.287916 236.850898 
+L 106.806526 236.850898 
+L 106.806526 228.73218 
+L 106.287916 228.73218 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2442"><title>proj-structures: 181.81</title>
+    <path d="M 105.250695 236.850898 
+L 105.769306 236.850898 
+L 105.769306 229.769076 
+L 105.250695 229.769076 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2443"><title>proj-proteomics: 174.55</title>
+    <path d="M 131.181211 236.850898 
+L 131.699821 236.850898 
+L 131.699821 230.051866 
+L 131.181211 230.051866 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2444"><title>proj-volcanology: 151.95</title>
+    <path d="M 99.027372 236.850898 
+L 99.545982 236.850898 
+L 99.545982 230.932176 
+L 99.027372 230.932176 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2445"><title>proj-reinforcement: 144.82</title>
+    <path d="M 133.255652 236.850898 
+L 133.774262 236.850898 
+L 133.774262 231.209902 
+L 133.255652 231.209902 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2446"><title>proj-process-sim: 143</title>
+    <path d="M 113.54846 236.850898 
+L 114.067071 236.850898 
+L 114.067071 231.280795 
+L 113.54846 231.280795 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2447"><title>proj-batteries: 135.64</title>
+    <path d="M 123.920666 236.850898 
+L 124.439277 236.850898 
+L 124.439277 231.56748 
+L 123.920666 231.56748 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2448"><title>proj-benchmark: 126.17</title>
+    <path d="M 130.14399 236.850898 
+L 130.6626 236.850898 
+L 130.6626 231.936353 
+L 130.14399 231.936353 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2449"><title>proj-coastal: 121.51</title>
+    <path d="M 137.404534 236.850898 
+L 137.923145 236.850898 
+L 137.923145 232.117868 
+L 137.404534 232.117868 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2450"><title>proj-graph-ml: 115.61</title>
+    <path d="M 114.585681 236.850898 
+L 115.104291 236.850898 
+L 115.104291 232.347684 
+L 114.585681 232.347684 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2451"><title>proj-vaccines: 106.32</title>
+    <path d="M 100.064592 236.850898 
+L 100.583203 236.850898 
+L 100.583203 232.709546 
+L 100.064592 232.709546 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2452"><title>proj-biodiversity: 98.82</title>
+    <path d="M 101.101813 236.850898 
+L 101.620423 236.850898 
+L 101.620423 233.001684 
+L 101.101813 233.001684 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2453"><title>proj-forecasting: 96</title>
+    <path d="M 138.441755 236.850898 
+L 138.960365 236.850898 
+L 138.960365 233.111528 
+L 138.441755 233.111528 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2454"><title>proj-anomaly: 76.35</title>
+    <path d="M 127.032328 236.850898 
+L 127.550939 236.850898 
+L 127.550939 233.87693 
+L 127.032328 233.87693 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2455"><title>proj-displays: 73.61</title>
+    <path d="M 97.990151 236.850898 
+L 98.508761 236.850898 
+L 98.508761 233.983658 
+L 97.990151 233.983658 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2456"><title>proj-tabular: 69.98</title>
+    <path d="M 136.367314 236.850898 
+L 136.885924 236.850898 
+L 136.885924 234.125053 
+L 136.367314 234.125053 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2457"><title>proj-energy-grid: 69.86</title>
+    <path d="M 93.841268 236.850898 
+L 94.359879 236.850898 
+L 94.359879 234.129727 
+L 93.841268 234.129727 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2458"><title>proj-optics: 67.28</title>
+    <path d="M 140.516196 236.850898 
+L 141.034807 236.850898 
+L 141.034807 234.230223 
+L 140.516196 234.230223 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2459"><title>proj-manufacturing: 67</title>
+    <path d="M 120.809005 236.850898 
+L 121.327615 236.850898 
+L 121.327615 234.24113 
+L 120.809005 234.24113 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2460"><title>proj-epigenetics: 65.19</title>
+    <path d="M 89.692386 236.850898 
+L 90.210996 236.850898 
+L 90.210996 234.311632 
+L 89.692386 234.311632 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2461"><title>proj-pharmacokinetics: 60.92</title>
+    <path d="M 88.655165 236.850898 
+L 89.173776 236.850898 
+L 89.173776 234.477956 
+L 88.655165 234.477956 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2462"><title>proj-robotics: 54.52</title>
+    <path d="M 72.059636 236.850898 
+L 72.578246 236.850898 
+L 72.578246 234.727248 
+L 72.059636 234.727248 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2463"><title>proj-acoustics: 46.75</title>
+    <path d="M 102.139033 236.850898 
+L 102.657644 236.850898 
+L 102.657644 235.029903 
+L 102.139033 235.029903 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2464"><title>proj-recsys: 44.49</title>
+    <path d="M 90.729607 236.850898 
+L 91.248217 236.850898 
+L 91.248217 235.117934 
+L 90.729607 235.117934 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2465"><title>proj-retrieval: 38.44</title>
+    <path d="M 111.474019 236.850898 
+L 111.992629 236.850898 
+L 111.992629 235.353592 
+L 111.474019 235.353592 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2466"><title>proj-edge-ai: 37.88</title>
+    <path d="M 124.957887 236.850898 
+L 125.476497 236.850898 
+L 125.476497 235.375405 
+L 124.957887 235.375405 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2467"><title>proj-carbon-capture: 32.77</title>
+    <path d="M 121.846225 236.850898 
+L 122.364835 236.850898 
+L 122.364835 235.574449 
+L 121.846225 235.574449 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2468"><title>proj-multimodal: 28.64</title>
+    <path d="M 134.292873 236.850898 
+L 134.811483 236.850898 
+L 134.811483 235.73532 
+L 134.292873 235.73532 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2469"><title>proj-mlops: 21.46</title>
+    <path d="M 139.478976 236.850898 
+L 139.997586 236.850898 
+L 139.997586 236.014993 
+L 139.478976 236.014993 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2470"><title>proj-genomics: 3,721.11</title>
+    <path d="M 66.873532 236.850898 
+L 67.392143 236.850898 
+L 67.392143 91.90706 
+L 66.873532 91.90706 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2471"><title>proj-cfd: 3,407.43</title>
+    <path d="M 67.910753 236.850898 
+L 68.429363 236.850898 
+L 68.429363 104.125453 
+L 67.910753 104.125453 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2472"><title>proj-climate: 2,573.74</title>
+    <path d="M 69.985194 236.850898 
+L 70.503805 236.850898 
+L 70.503805 136.599158 
+L 69.985194 136.599158 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2473"><title>proj-crispr: 1,445.61</title>
+    <path d="M 71.022415 236.850898 
+L 71.541025 236.850898 
+L 71.541025 180.541823 
+L 71.022415 180.541823 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2474"><title>proj-polymers: 1,209.78</title>
+    <path d="M 74.134077 236.850898 
+L 74.652687 236.850898 
+L 74.652687 189.72782 
+L 74.134077 189.72782 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2475"><title>proj-vision: 1,031.66</title>
+    <path d="M 75.171297 236.850898 
+L 75.689908 236.850898 
+L 75.689908 196.665911 
+L 75.171297 196.665911 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2476"><title>proj-imaging: 884.06</title>
+    <path d="M 112.51124 236.850898 
+L 113.02985 236.850898 
+L 113.02985 202.415193 
+L 112.51124 202.415193 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2477"><title>proj-materials: 779.32</title>
+    <path d="M 73.096856 236.850898 
+L 73.615466 236.850898 
+L 73.615466 206.495001 
+L 73.096856 206.495001 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2478"><title>proj-hydrology: 725.36</title>
+    <path d="M 76.208518 236.850898 
+L 76.727128 236.850898 
+L 76.727128 208.596839 
+L 76.208518 208.596839 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2479"><title>proj-remote-sensing: 718.52</title>
+    <path d="M 109.399578 236.850898 
+L 109.918188 236.850898 
+L 109.918188 208.863269 
+L 109.399578 208.863269 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2480"><title>proj-single-cell: 707.70</title>
+    <path d="M 81.394621 236.850898 
+L 81.913231 236.850898 
+L 81.913231 209.284727 
+L 81.394621 209.284727 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2481"><title>proj-crash-sim: 696.90</title>
+    <path d="M 78.282959 236.850898 
+L 78.80157 236.850898 
+L 78.80157 209.705407 
+L 78.282959 209.705407 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2482"><title>proj-electronics: 684.34</title>
+    <path d="M 77.245739 236.850898 
+L 77.764349 236.850898 
+L 77.764349 210.194641 
+L 77.245739 210.194641 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2483"><title>proj-glaciers: 672.07</title>
+    <path d="M 92.804048 236.850898 
+L 93.322658 236.850898 
+L 93.322658 210.672579 
+L 92.804048 210.672579 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2484"><title>proj-soil: 613.04</title>
+    <path d="M 82.431842 236.850898 
+L 82.950452 236.850898 
+L 82.950452 212.971902 
+L 82.431842 212.971902 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2485"><title>proj-volcanology: 598.56</title>
+    <path d="M 99.027372 236.850898 
+L 99.545982 236.850898 
+L 99.545982 213.535924 
+L 99.027372 213.535924 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2486"><title>proj-proteins: 572.90</title>
+    <path d="M 94.878489 236.850898 
+L 95.397099 236.850898 
+L 95.397099 214.535427 
+L 94.878489 214.535427 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2487"><title>proj-coatings: 515.67</title>
+    <path d="M 85.543504 236.850898 
+L 86.062114 236.850898 
+L 86.062114 216.764637 
+L 85.543504 216.764637 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2488"><title>proj-cell-models: 450.12</title>
+    <path d="M 80.3574 236.850898 
+L 80.876011 236.850898 
+L 80.876011 219.317926 
+L 80.3574 219.317926 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2489"><title>proj-coastal: 449.92</title>
+    <path d="M 137.404534 236.850898 
+L 137.923145 236.850898 
+L 137.923145 219.325716 
+L 137.404534 219.325716 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2490"><title>proj-batteries: 446.60</title>
+    <path d="M 123.920666 236.850898 
+L 124.439277 236.850898 
+L 124.439277 219.455036 
+L 123.920666 219.455036 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2491"><title>proj-pharmacokinetics: 410.38</title>
+    <path d="M 88.655165 236.850898 
+L 89.173776 236.850898 
+L 89.173776 220.865869 
+L 88.655165 220.865869 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2492"><title>proj-ocean: 405.28</title>
+    <path d="M 83.469062 236.850898 
+L 83.987673 236.850898 
+L 83.987673 221.064523 
+L 83.469062 221.064523 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2493"><title>proj-nlp: 403.02</title>
+    <path d="M 79.32018 236.850898 
+L 79.83879 236.850898 
+L 79.83879 221.152554 
+L 79.32018 221.152554 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2494"><title>proj-air-quality: 401.15</title>
+    <path d="M 68.947974 236.850898 
+L 69.466584 236.850898 
+L 69.466584 221.225394 
+L 68.947974 221.225394 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2495"><title>proj-speech: 376.09</title>
+    <path d="M 104.213475 236.850898 
+L 104.732085 236.850898 
+L 104.732085 222.201525 
+L 104.213475 222.201525 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2496"><title>proj-epigenetics: 368.82</title>
+    <path d="M 89.692386 236.850898 
+L 90.210996 236.850898 
+L 90.210996 222.484705 
+L 89.692386 222.484705 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2497"><title>proj-tabular: 349.36</title>
+    <path d="M 136.367314 236.850898 
+L 136.885924 236.850898 
+L 136.885924 223.242706 
+L 136.367314 223.242706 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2498"><title>proj-seismic: 345.90</title>
+    <path d="M 103.176254 236.850898 
+L 103.694864 236.850898 
+L 103.694864 223.37748 
+L 103.176254 223.37748 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2499"><title>proj-thermal: 334.53</title>
+    <path d="M 117.697343 236.850898 
+L 118.215953 236.850898 
+L 118.215953 223.820361 
+L 117.697343 223.820361 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2500"><title>proj-manufacturing: 330.07</title>
+    <path d="M 120.809005 236.850898 
+L 121.327615 236.850898 
+L 121.327615 223.994086 
+L 120.809005 223.994086 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2501"><title>proj-antibodies: 325.81</title>
+    <path d="M 129.106769 236.850898 
+L 129.62538 236.850898 
+L 129.62538 224.160021 
+L 129.106769 224.160021 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2502"><title>proj-doc-ai: 294.85</title>
+    <path d="M 116.660122 236.850898 
+L 117.178732 236.850898 
+L 117.178732 225.365968 
+L 116.660122 225.365968 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2503"><title>proj-energy-grid: 293.16</title>
+    <path d="M 93.841268 236.850898 
+L 94.359879 236.850898 
+L 94.359879 225.431796 
+L 93.841268 225.431796 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2504"><title>proj-process-sim: 284.79</title>
+    <path d="M 113.54846 236.850898 
+L 114.067071 236.850898 
+L 114.067071 225.757823 
+L 113.54846 225.757823 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2505"><title>proj-toxicology: 247.19</title>
+    <path d="M 91.766827 236.850898 
+L 92.285438 236.850898 
+L 92.285438 227.222409 
+L 91.766827 227.222409 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2506"><title>proj-metabolomics: 246.65</title>
+    <path d="M 87.617945 236.850898 
+L 88.136555 236.850898 
+L 88.136555 227.243443 
+L 87.617945 227.243443 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2507"><title>proj-biodiversity: 233.69</title>
+    <path d="M 101.101813 236.850898 
+L 101.620423 236.850898 
+L 101.620423 227.748258 
+L 101.101813 227.748258 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2508"><title>proj-biomarkers: 226.06</title>
+    <path d="M 84.506283 236.850898 
+L 85.024893 236.850898 
+L 85.024893 228.04546 
+L 84.506283 228.04546 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2509"><title>proj-vaccines: 223.18</title>
+    <path d="M 100.064592 236.850898 
+L 100.583203 236.850898 
+L 100.583203 228.157641 
+L 100.064592 228.157641 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2510"><title>proj-reinforcement: 217.62</title>
+    <path d="M 133.255652 236.850898 
+L 133.774262 236.850898 
+L 133.774262 228.374213 
+L 133.255652 228.374213 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2511"><title>proj-catalysis: 215.78</title>
+    <path d="M 86.580724 236.850898 
+L 87.099334 236.850898 
+L 87.099334 228.445884 
+L 86.580724 228.445884 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2512"><title>proj-paleoclimate: 215.04</title>
+    <path d="M 110.436798 236.850898 
+L 110.955409 236.850898 
+L 110.955409 228.474709 
+L 110.436798 228.474709 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2513"><title>proj-wildfire: 213.41</title>
+    <path d="M 95.91571 236.850898 
+L 96.43432 236.850898 
+L 96.43432 228.5382 
+L 95.91571 228.5382 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2514"><title>proj-code-models: 213</title>
+    <path d="M 122.883446 236.850898 
+L 123.402056 236.850898 
+L 123.402056 228.55417 
+L 122.883446 228.55417 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2515"><title>proj-graph-ml: 207.34</title>
+    <path d="M 114.585681 236.850898 
+L 115.104291 236.850898 
+L 115.104291 228.774637 
+L 114.585681 228.774637 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2516"><title>proj-agriculture: 195.72</title>
+    <path d="M 106.287916 236.850898 
+L 106.806526 236.850898 
+L 106.806526 229.227257 
+L 106.287916 229.227257 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2517"><title>proj-sensors: 189.31</title>
+    <path d="M 125.995108 236.850898 
+L 126.513718 236.850898 
+L 126.513718 229.476938 
+L 125.995108 229.476938 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2518"><title>proj-robotics: 184.96</title>
+    <path d="M 72.059636 236.850898 
+L 72.578246 236.850898 
+L 72.578246 229.646378 
+L 72.059636 229.646378 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2519"><title>proj-clinical-stats: 179.28</title>
+    <path d="M 96.95293 236.850898 
+L 97.471541 236.850898 
+L 97.471541 229.867624 
+L 96.95293 229.867624 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2520"><title>proj-safety: 139.09</title>
+    <path d="M 132.218431 236.850898 
+L 132.737042 236.850898 
+L 132.737042 231.433096 
+L 132.218431 231.433096 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2521"><title>proj-drug-screen: 130.40</title>
+    <path d="M 115.622901 236.850898 
+L 116.141512 236.850898 
+L 116.141512 231.771587 
+L 115.622901 231.771587 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2522"><title>proj-generative: 129.29</title>
+    <path d="M 108.362357 236.850898 
+L 108.880967 236.850898 
+L 108.880967 231.814823 
+L 108.362357 231.814823 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2523"><title>proj-structures: 120.32</title>
+    <path d="M 105.250695 236.850898 
+L 105.769306 236.850898 
+L 105.769306 232.164221 
+L 105.250695 232.164221 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2524"><title>proj-benchmark: 119.12</title>
+    <path d="M 130.14399 236.850898 
+L 130.6626 236.850898 
+L 130.6626 232.210963 
+L 130.14399 232.210963 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2525"><title>proj-microbiome: 110.44</title>
+    <path d="M 107.325137 236.850898 
+L 107.843747 236.850898 
+L 107.843747 232.549064 
+L 107.325137 232.549064 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2526"><title>proj-recsys: 100.57</title>
+    <path d="M 90.729607 236.850898 
+L 91.248217 236.850898 
+L 91.248217 232.933518 
+L 90.729607 232.933518 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2527"><title>proj-mlops: 89.62</title>
+    <path d="M 139.478976 236.850898 
+L 139.997586 236.850898 
+L 139.997586 233.36004 
+L 139.478976 233.36004 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2528"><title>proj-acoustics: 89.33</title>
+    <path d="M 102.139033 236.850898 
+L 102.657644 236.850898 
+L 102.657644 233.371336 
+L 102.139033 233.371336 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2529"><title>proj-geochem: 89.29</title>
+    <path d="M 135.330093 236.850898 
+L 135.848703 236.850898 
+L 135.848703 233.372894 
+L 135.330093 233.372894 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2530"><title>proj-retrieval: 76.12</title>
+    <path d="M 111.474019 236.850898 
+L 111.992629 236.850898 
+L 111.992629 233.885889 
+L 111.474019 233.885889 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2531"><title>proj-multimodal: 60.01</title>
+    <path d="M 134.292873 236.850898 
+L 134.811483 236.850898 
+L 134.811483 234.513402 
+L 134.292873 234.513402 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2532"><title>proj-carbon-capture: 59.85</title>
+    <path d="M 121.846225 236.850898 
+L 122.364835 236.850898 
+L 122.364835 234.519635 
+L 121.846225 234.519635 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2533"><title>proj-proteomics: 57.57</title>
+    <path d="M 131.181211 236.850898 
+L 131.699821 236.850898 
+L 131.699821 234.608445 
+L 131.181211 234.608445 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2534"><title>proj-forecasting: 38.18</title>
+    <path d="M 138.441755 236.850898 
+L 138.960365 236.850898 
+L 138.960365 235.36372 
+L 138.441755 235.36372 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2535"><title>proj-optics: 37.13</title>
+    <path d="M 140.516196 236.850898 
+L 141.034807 236.850898 
+L 141.034807 235.404619 
+L 140.516196 235.404619 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2536"><title>proj-displays: 35.53</title>
+    <path d="M 97.990151 236.850898 
+L 98.508761 236.850898 
+L 98.508761 235.466942 
+L 97.990151 235.466942 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2537"><title>proj-translation: 18.95</title>
+    <path d="M 128.069549 236.850898 
+L 128.588159 236.850898 
+L 128.588159 236.112762 
+L 128.069549 236.112762 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2538"><title>proj-phylogenetics: 15.86</title>
+    <path d="M 119.771784 236.850898 
+L 120.290394 236.850898 
+L 120.290394 236.233123 
+L 119.771784 236.233123 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2539"><title>proj-edge-ai: 14.36</title>
+    <path d="M 124.957887 236.850898 
+L 125.476497 236.850898 
+L 125.476497 236.291551 
+L 124.957887 236.291551 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="tt2540"><title>proj-weather: 8.76</title>
+    <path d="M 118.734563 236.850898 
+L 119.253174 236.850898 
+L 119.253174 236.509681 
+L 118.734563 236.509681 
+z
+" clip-path="url(#pbe6b7d638b)" style="fill: #a7c7e7"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="m235dc6e855" d="M 0 0 
+L 0 3.5 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m235dc6e855" x="67.132838" y="236.850898" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 7px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(60.783619 250.632148)">proj</text>
+      <text style="font-size: 7px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(65.522838 259.101875)">-</text>
+      <text style="font-size: 7px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(51.019166 267.571602)">genomics</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#m235dc6e855" x="95.137794" y="236.850898" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 7px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(88.788576 250.632148)">proj</text>
+      <text style="font-size: 7px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(93.527794 259.101875)">-</text>
+      <text style="font-size: 7px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(81.721857 267.571602)">proteins</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#m235dc6e855" x="123.142751" y="236.850898" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 7px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(116.793532 250.632148)">proj</text>
+      <text style="font-size: 7px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(121.532751 259.101875)">-</text>
+      <text style="font-size: 7px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif" transform="translate(101.207595 267.571602)">code-models</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#m235dc6e855" x="151.147708" y="236.850898" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#m235dc6e855" x="179.152664" y="236.850898" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#m235dc6e855" x="207.157621" y="236.850898" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#m235dc6e855" x="235.162578" y="236.850898" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#m235dc6e855" x="263.167534" y="236.850898" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#m235dc6e855" x="291.172491" y="236.850898" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_10">
+     <g id="line2d_10">
+      <g>
+       <use xlink:href="#m235dc6e855" x="319.177448" y="236.850898" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#m235dc6e855" x="347.182404" y="236.850898" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m235dc6e855" x="375.187361" y="236.850898" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_13">
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#m235dc6e855" x="403.192318" y="236.850898" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m235dc6e855" x="431.197274" y="236.850898" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_15">
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#m235dc6e855" x="459.202231" y="236.850898" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="xtick_16">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m235dc6e855" x="487.207188" y="236.850898" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+    </g>
+    <g id="text_4">
+     <text style="font-size: 12px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="275.186328" y="292.885078" transform="rotate(-0 275.186328 292.885078)">Account</text>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_17">
+      <path d="M 63.165469 236.850898 
+L 487.207188 236.850898 
+" clip-path="url(#pbe6b7d638b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_18">
+      <defs>
+       <path id="m7bd06425d3" d="M 0 0 
+L -3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m7bd06425d3" x="63.165469" y="236.850898" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="56.165469" y="242.179023" transform="rotate(-0 56.165469 242.179023)">0</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_19">
+      <path d="M 63.165469 197.899124 
+L 487.207188 197.899124 
+" clip-path="url(#pbe6b7d638b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#m7bd06425d3" x="63.165469" y="197.899124" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="56.165469" y="203.227249" transform="rotate(-0 56.165469 203.227249)">1,000</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_21">
+      <path d="M 63.165469 158.947349 
+L 487.207188 158.947349 
+" clip-path="url(#pbe6b7d638b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#m7bd06425d3" x="63.165469" y="158.947349" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="56.165469" y="164.275474" transform="rotate(-0 56.165469 164.275474)">2,000</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_23">
+      <path d="M 63.165469 119.995574 
+L 487.207188 119.995574 
+" clip-path="url(#pbe6b7d638b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#m7bd06425d3" x="63.165469" y="119.995574" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="56.165469" y="125.323699" transform="rotate(-0 56.165469 125.323699)">3,000</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_25">
+      <path d="M 63.165469 81.0438 
+L 487.207188 81.0438 
+" clip-path="url(#pbe6b7d638b)" style="fill: none; stroke: #b0b0b0; stroke-opacity: 0.3; stroke-width: 0.8; stroke-linecap: square"/>
+     </g>
+     <g id="line2d_26">
+      <g>
+       <use xlink:href="#m7bd06425d3" x="63.165469" y="81.0438" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: end" x="56.165469" y="86.371925" transform="rotate(-0 56.165469 86.371925)">4,000</text>
+     </g>
+    </g>
+    <g id="text_10">
+     <text style="font-size: 12px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="18.825" y="146.775449" transform="rotate(-90 18.825 146.775449)">CPU Hours</text>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 63.165469 236.850898 
+L 63.165469 56.7 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 487.207188 236.850898 
+L 487.207188 56.7 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 63.165469 236.850898 
+L 487.207188 236.850898 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 63.165469 56.7 
+L 487.207188 56.7 
+" style="fill: none; stroke: #000000; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_11">
+    <text style="font-size: 16px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="275.186328" y="22.7" transform="rotate(-0 275.186328 22.7)">Top accounts by burst CPU hours</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pbe6b7d638b">
+   <rect x="63.165469" y="56.7" width="424.041719" height="180.150898"/>
+  </clipPath>
+ </defs>
+</svg>
