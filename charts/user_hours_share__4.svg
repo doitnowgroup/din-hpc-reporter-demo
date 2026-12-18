@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="247.36pt" height="383.552187pt" viewBox="0 0 247.36 383.552187" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-18T13:02:09.120894</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 383.552187 
+L 247.36 383.552187 
+L 247.36 0 
+L 0 0 
+L 0 383.552187 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="tt2599"><title>user_94313df8: 136,033.42 (10.4%)</title>
+    <path d="M 123.68 38.99375 
+C 111.107674 38.99375 98.620309 41.059038 86.717475 45.10699 
+C 74.81464 49.154943 63.65721 55.130849 53.691549 62.795636 
+L 89.539292 109.404426 
+C 94.40059 105.665505 99.843239 102.750429 105.6495 100.775818 
+C 111.455761 98.801208 117.547158 97.79375 123.68 97.79375 
+z
+" style="fill: #a5c8a5; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2600"><title>user_02d97873: 126,725.17 (9.7%)</title>
+    <path d="M 53.691549 62.795636 
+C 44.410528 69.933853 36.275947 78.450117 29.570498 88.048472 
+C 22.865048 97.646828 17.667315 108.214785 14.157929 119.385089 
+L 70.254599 137.009037 
+C 71.966495 131.560109 74.501975 126.405007 77.772926 121.722883 
+C 81.043877 117.040758 85.011965 112.886483 89.539292 109.404426 
+z
+" style="fill: #ffb6c1; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2601"><title>user_507ef42b: 81,942.84 (6.3%)</title>
+    <path d="M 14.157929 119.385089 
+C 11.891248 126.599889 10.343019 134.021043 9.535821 141.540326 
+C 8.728623 149.059608 8.666399 156.640286 9.350057 164.171805 
+L 67.909296 158.856216 
+C 67.575804 155.182304 67.606158 151.484412 67.999913 147.81647 
+C 68.393668 144.148527 69.148901 140.528452 70.254599 137.009037 
+z
+" style="fill: #bdbded; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2602"><title>Others: 958,973.69 (73.6%)</title>
+    <path d="M 9.350057 164.171805 
+C 11.36243 186.341136 19.780184 207.453763 33.573209 224.926065 
+C 47.366234 242.398366 65.947971 255.487318 87.044511 262.591181 
+C 108.141051 269.695044 130.855246 270.511721 152.407484 264.941272 
+C 173.959722 259.370824 193.433476 247.650137 208.445679 231.213513 
+C 223.457882 214.776888 233.370127 194.323306 236.969419 172.35574 
+C 240.568712 150.388174 237.701989 127.840812 228.720061 107.472852 
+C 219.738133 87.104891 205.022964 69.782494 186.375298 57.625462 
+C 167.727633 45.46843 145.940478 38.99375 123.68 38.99375 
+L 123.68 97.79375 
+C 134.53877 97.79375 145.16665 100.952131 154.263072 106.88239 
+C 163.359495 112.81265 170.537626 121.262599 174.919054 131.19819 
+C 179.300482 141.13378 180.698884 152.132493 178.943131 162.848379 
+C 177.187379 173.564265 172.352138 183.541622 165.029112 191.559488 
+C 157.706086 199.577353 148.206693 205.294761 137.693407 208.012053 
+C 127.18012 210.729346 116.100025 210.330967 105.80903 206.865667 
+C 95.518035 203.400368 86.453773 197.015514 79.725468 188.49244 
+C 72.997163 179.969366 68.890941 169.670524 67.909296 158.856216 
+z
+" style="fill: #ffffff; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2"/>
+   <g id="text_1">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="94.84923" y="73.019542" transform="rotate(-0 94.84923 73.019542)">10.4%</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="50.274588" y="106.513898" transform="rotate(-0 50.274588 106.513898)">9.7%</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="34.64754" y="148.237544" transform="rotate(-0 34.64754 148.237544)">6.3%</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="189.79723" y="218.18263" transform="rotate(-0 189.79723 218.18263)">73.6%</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="123.68" y="19.79375" transform="rotate(-0 123.68 19.79375)">gpu · CPU-hours</text>
+   </g>
+   <g id="legend_1">
+    <g id="patch_2">
+     <path d="M 52.994063 376.352187 
+L 194.365938 376.352187 
+Q 196.365938 376.352187 196.365938 374.352187 
+L 196.365938 306.95375 
+Q 196.365938 304.95375 194.365938 304.95375 
+L 52.994063 304.95375 
+Q 50.994063 304.95375 50.994063 306.95375 
+L 50.994063 374.352187 
+Q 50.994063 376.352187 52.994063 376.352187 
+z
+" style="fill: #ffffff; opacity: 0.8; stroke: #cccccc; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_3">
+     <path d="M 54.994063 318.64125 
+L 74.994063 318.64125 
+L 74.994063 311.64125 
+L 54.994063 311.64125 
+z
+" style="fill: #a5c8a5; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_6">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="82.994063" y="318.64125" transform="rotate(-0 82.994063 318.64125)">user_94313df8 (10.4%)</text>
+    </g>
+    <g id="patch_4">
+     <path d="M 54.994063 335.740859 
+L 74.994063 335.740859 
+L 74.994063 328.740859 
+L 54.994063 328.740859 
+z
+" style="fill: #ffb6c1; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_7">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="82.994063" y="335.740859" transform="rotate(-0 82.994063 335.740859)">user_02d97873 (9.7%)</text>
+    </g>
+    <g id="patch_5">
+     <path d="M 54.994063 352.840469 
+L 74.994063 352.840469 
+L 74.994063 345.840469 
+L 54.994063 345.840469 
+z
+" style="fill: #bdbded; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_8">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="82.994063" y="352.840469" transform="rotate(-0 82.994063 352.840469)">user_507ef42b (6.3%)</text>
+    </g>
+    <g id="patch_6">
+     <path d="M 54.994063 369.940078 
+L 74.994063 369.940078 
+L 74.994063 362.940078 
+L 54.994063 362.940078 
+z
+" style="fill: #ffffff; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_9">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="82.994063" y="369.940078" transform="rotate(-0 82.994063 369.940078)">Others (73.6%)</text>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>

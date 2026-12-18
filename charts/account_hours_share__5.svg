@@ -1,0 +1,275 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="247.36pt" height="469.050234pt" viewBox="0 0 247.36 469.050234" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-18T13:02:19.184802</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 469.050234 
+L 247.36 469.050234 
+L 247.36 0 
+L 0 0 
+L 0 469.050234 
+z
+" style="fill: none"/>
+  </g>
+  <g id="axes_1">
+   <g id="tt2675"><title>proj-vision: 20,143.41 (12.4%)</title>
+    <path d="M 123.68 38.99375 
+C 108.77329 38.99375 94.008296 41.897191 80.211512 47.541547 
+C 66.414729 53.185904 53.848483 61.463856 43.216192 71.912032 
+L 84.429362 113.851449 
+C 89.615846 108.754777 95.745721 104.716752 102.47586 101.963407 
+C 109.205998 99.210063 116.408434 97.79375 123.68 97.79375 
+z
+" style="fill: #e0c6e0; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2676"><title>proj-nlp: 12,750.92 (7.8%)</title>
+    <path d="M 43.216192 71.912032 
+C 36.498451 78.513446 30.618558 85.916547 25.709206 93.954268 
+C 20.799854 101.99199 16.898254 110.603411 14.092453 119.594194 
+L 70.22266 137.11104 
+C 71.591343 132.725292 73.494563 128.524599 75.889369 124.603759 
+C 78.284175 120.682919 81.152415 117.07165 84.429362 113.851449 
+z
+" style="fill: #a1b8c0; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2677"><title>proj-proteins: 11,257.66 (6.9%)</title>
+    <path d="M 14.092453 119.594194 
+C 11.615926 127.52987 10.00869 135.711125 9.299044 143.993911 
+C 8.589398 152.276697 8.781532 160.612117 9.872062 168.853408 
+L 68.163933 161.139925 
+C 67.631967 157.119783 67.538243 153.053724 67.884412 149.013341 
+C 68.23058 144.972957 69.014598 140.982101 70.22266 137.11104 
+z
+" style="fill: #bcdac8; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2678"><title>proj-speech: 10,332.34 (6.3%)</title>
+    <path d="M 9.872062 168.853408 
+C 10.872803 176.416147 12.624893 183.860337 15.102332 191.075515 
+C 17.579771 198.290693 20.770245 205.240993 24.62641 211.823279 
+L 75.361175 182.100837 
+C 73.480119 178.889966 71.923791 175.499576 70.715284 171.979977 
+C 69.506777 168.460378 68.652099 164.829066 68.163933 161.139925 
+z
+" style="fill: #b4cdd7; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2679"><title>proj-graph-ml: 9,732.77 (6.0%)</title>
+    <path d="M 24.62641 211.823279 
+C 28.258469 218.023028 32.464582 223.868113 37.189352 229.281549 
+C 41.914122 234.694986 47.136714 239.652903 52.788343 244.090001 
+L 89.098704 197.840702 
+C 86.341812 195.676264 83.794206 193.257768 81.48944 190.617067 
+C 79.184674 187.976366 77.132912 185.125105 75.361175 182.100837 
+z
+" style="fill: #ffff9f; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2680"><title>proj-generative: 9,558.63 (5.9%)</title>
+    <path d="M 52.788343 244.090001 
+C 58.33871 248.447598 64.279056 252.284171 70.533911 255.550977 
+C 76.788766 258.817782 83.331528 261.500927 90.079074 263.566323 
+L 107.289304 207.341347 
+C 103.997819 206.333837 100.806227 205.024985 97.755078 203.431422 
+C 94.70393 201.837858 91.8062 199.966359 89.098704 197.840702 
+z
+" style="fill: #e0c6e0; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2681"><title>proj-drug-screen: 9,002.88 (5.5%)</title>
+    <path d="M 90.079074 263.566323 
+C 96.433801 265.511478 102.945451 266.901153 109.540615 267.719681 
+C 116.13578 268.538209 122.789584 268.782503 129.427015 268.449809 
+L 126.483422 209.723535 
+C 123.245651 209.885825 119.999893 209.766657 116.782739 209.367375 
+C 113.565586 208.968093 110.389171 208.290203 107.289304 207.341347 
+z
+" style="fill: #ffffd5; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2682"><title>proj-doc-ai: 8,177.00 (5.0%)</title>
+    <path d="M 129.427015 268.449809 
+C 135.454899 268.147667 141.449579 267.370635 147.355288 266.125939 
+C 153.260997 264.881244 159.059363 263.172758 164.696444 261.016375 
+L 143.688021 206.09747 
+C 140.938226 207.149364 138.109755 207.982771 135.228921 208.58994 
+C 132.348087 209.197108 129.423853 209.576149 126.483422 209.723535 
+z
+" style="fill: #b4cdd7; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="tt2683"><title>Others: 72,003.78 (44.2%)</title>
+    <path d="M 164.696444 261.016375 
+C 189.748848 251.432945 210.66722 233.365911 223.793763 209.974481 
+C 236.920306 186.583052 241.44256 159.315026 236.569763 132.938503 
+C 231.696967 106.56198 217.730717 82.70952 197.113159 65.551973 
+C 176.495601 48.394426 150.502847 38.99375 123.68 38.99375 
+L 123.68 97.79375 
+C 136.764315 97.79375 149.443708 102.379446 159.501053 110.748981 
+C 169.558399 119.118516 176.371203 130.753862 178.748177 143.620459 
+C 181.125151 156.487055 178.919173 169.788531 172.515982 181.198985 
+C 166.11279 192.609438 155.908706 201.422626 143.688021 206.09747 
+z
+" style="fill: #ffffff; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+   </g>
+   <g id="matplotlib.axis_1"/>
+   <g id="matplotlib.axis_2"/>
+   <g id="text_1">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="89.77458" y="74.918497" transform="rotate(-0 89.77458 74.918497)">12.4%</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="47.262781" y="111.120419" transform="rotate(-0 47.262781 111.120419)">7.8%</text>
+   </g>
+   <g id="text_3">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="34.462854" y="150.15134" transform="rotate(-0 34.462854 150.15134)">6.9%</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="38.989419" y="186.874992" transform="rotate(-0 38.989419 186.874992)">6.3%</text>
+   </g>
+   <g id="text_5">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="56.217295" y="216.675698" transform="rotate(-0 56.217295 216.675698)">6.0%</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="82.226051" y="237.165852" transform="rotate(-0 82.226051 237.165852)">5.9%</text>
+   </g>
+   <g id="text_7">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="112.65128" y="246.657441" transform="rotate(-0 112.65128 246.657441)">5.5%</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="142.146725" y="245.414322" transform="rotate(-0 142.146725 245.414322)">5.0%</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 11px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="211.734015" y="141.528122" transform="rotate(-0 211.734015 141.528122)">44.2%</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: middle" x="123.68" y="19.79375" transform="rotate(-0 123.68 19.79375)">gpu · GPU-hours</text>
+   </g>
+   <g id="legend_1">
+    <g id="patch_2">
+     <path d="M 49.834688 461.850234 
+L 197.525313 461.850234 
+Q 199.525313 461.850234 199.525313 459.850234 
+L 199.525313 306.95375 
+Q 199.525313 304.95375 197.525313 304.95375 
+L 49.834688 304.95375 
+Q 47.834688 304.95375 47.834688 306.95375 
+L 47.834688 459.850234 
+Q 47.834688 461.850234 49.834688 461.850234 
+z
+" style="fill: #ffffff; opacity: 0.8; stroke: #cccccc; stroke-linejoin: miter"/>
+    </g>
+    <g id="patch_3">
+     <path d="M 51.834688 318.64125 
+L 71.834688 318.64125 
+L 71.834688 311.64125 
+L 51.834688 311.64125 
+z
+" style="fill: #e0c6e0; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_11">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="79.834688" y="318.64125" transform="rotate(-0 79.834688 318.64125)">proj-vision (12.4%)</text>
+    </g>
+    <g id="patch_4">
+     <path d="M 51.834688 335.740859 
+L 71.834688 335.740859 
+L 71.834688 328.740859 
+L 51.834688 328.740859 
+z
+" style="fill: #a1b8c0; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_12">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="79.834688" y="335.740859" transform="rotate(-0 79.834688 335.740859)">proj-nlp (7.8%)</text>
+    </g>
+    <g id="patch_5">
+     <path d="M 51.834688 352.840469 
+L 71.834688 352.840469 
+L 71.834688 345.840469 
+L 51.834688 345.840469 
+z
+" style="fill: #bcdac8; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_13">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="79.834688" y="352.840469" transform="rotate(-0 79.834688 352.840469)">proj-proteins (6.9%)</text>
+    </g>
+    <g id="patch_6">
+     <path d="M 51.834688 369.940078 
+L 71.834688 369.940078 
+L 71.834688 362.940078 
+L 51.834688 362.940078 
+z
+" style="fill: #b4cdd7; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_14">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="79.834688" y="369.940078" transform="rotate(-0 79.834688 369.940078)">proj-speech (6.3%)</text>
+    </g>
+    <g id="patch_7">
+     <path d="M 51.834688 387.039687 
+L 71.834688 387.039687 
+L 71.834688 380.039687 
+L 51.834688 380.039687 
+z
+" style="fill: #ffff9f; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_15">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="79.834688" y="387.039687" transform="rotate(-0 79.834688 387.039687)">proj-graph-ml (6.0%)</text>
+    </g>
+    <g id="patch_8">
+     <path d="M 51.834688 404.139297 
+L 71.834688 404.139297 
+L 71.834688 397.139297 
+L 51.834688 397.139297 
+z
+" style="fill: #e0c6e0; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_16">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="79.834688" y="404.139297" transform="rotate(-0 79.834688 404.139297)">proj-generative (5.9%)</text>
+    </g>
+    <g id="patch_9">
+     <path d="M 51.834688 421.238906 
+L 71.834688 421.238906 
+L 71.834688 414.238906 
+L 51.834688 414.238906 
+z
+" style="fill: #ffffd5; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_17">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="79.834688" y="421.238906" transform="rotate(-0 79.834688 421.238906)">proj-drug-screen (5.5%)</text>
+    </g>
+    <g id="patch_10">
+     <path d="M 51.834688 438.338516 
+L 71.834688 438.338516 
+L 71.834688 431.338516 
+L 51.834688 431.338516 
+z
+" style="fill: #b4cdd7; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_18">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="79.834688" y="438.338516" transform="rotate(-0 79.834688 438.338516)">proj-doc-ai (5.0%)</text>
+    </g>
+    <g id="patch_11">
+     <path d="M 51.834688 455.438125 
+L 71.834688 455.438125 
+L 71.834688 448.438125 
+L 51.834688 448.438125 
+z
+" style="fill: #ffffff; stroke: #808080; stroke-width: 0.5; stroke-linejoin: miter"/>
+    </g>
+    <g id="text_19">
+     <text style="font-size: 10px; font-family: 'Inter', 'Arial', 'DejaVu Sans', sans-serif; text-anchor: start" x="79.834688" y="455.438125" transform="rotate(-0 79.834688 455.438125)">Others (44.2%)</text>
+    </g>
+   </g>
+  </g>
+ </g>
+</svg>
